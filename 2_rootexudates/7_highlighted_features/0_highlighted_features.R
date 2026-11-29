@@ -118,7 +118,13 @@ p_vals_dt <- melt(
 p_vals_dt <- p_vals_dt[Feature %in% highlighted_features_Lj]
 
 # Adding significance indicator (*)
-p_vals_dt[,text:=ifelse(p_adj < 0.05, "*", "")]
+# p_vals_dt[, text := ifelse(p_adj < 0.05, "*", "")]
+p_vals_dt[,
+  text := fcase(
+    p_adj < 0.05 , "*" , between(p_adj, 0.05, 0.1) , "✖" ,
+    default = ""
+  )
+]
 p_vals_dt[, Genotype := gsub("Genotype", "", Genotype)]
 
 # Adding y-position for significance indicator
@@ -166,8 +172,11 @@ p_vals_dt[p_adj > 0.05 & diff != 0, text := "▲"]
 p_vals_dt[, y_pos := y_pos * 1.05]
 
 # Manually adjusting y-position of some labels for aesthetic reasons
-p_vals_dt[p_adj > 0.05 & diff != 0 & grepl("F848", Feature), y_pos := 900]
-p_vals_dt[p_adj > 0.05 & diff != 0 & grepl("F439", Feature), y_pos := 700]
+p_vals_dt[p_adj > 0.05 & diff != 0 & grepl("F848", Feature), y_pos := 1100]
+p_vals_dt[p_adj > 0.05 & diff != 0 & grepl("F439", Feature), y_pos := 800]
+p_vals_dt[Genotype == "nsp1" & grepl("F441", Feature), y_pos := 0]
+p_vals_dt[Genotype == "nsp2" & grepl("F903", Feature), y_pos := 700]
+p_vals_dt[Genotype == "nsp2" & grepl("F270", Feature), y_pos := 14000]
 
 # Setting factor level
 metabolite_long_Lj[,
@@ -182,17 +191,18 @@ box_plot_highlighted_Lj <- ggplot(
   metabolite_long_Lj,
   aes(x = Genotype, y = Intensity, fill = Genotype)
 ) +
-  geom_boxplot(linewidth = 0.2, outlier.size = 0.5, outlier.color = "red") +
+  # geom_boxplot(linewidth = 0.2, outlier.size = 0.5, outlier.color = "red") +
+  geom_boxplot(linewidth = 0.2, outliers = FALSE) +
   facet_wrap(~Feature, scales = "free", ncol = 3) +
   geom_label(
-    data = p_vals_dt[text != "▲"],
+    data = p_vals_dt[text == "*"],
     aes(y = y_pos, label = text),
     linewidth = NA,
     alpha = 0,
     size = 12 / .pt
   ) +
   geom_label(
-    data = p_vals_dt[text == "▲"],
+    data = p_vals_dt[text != "*"],
     aes(y = y_pos, label = text),
     linewidth = NA,
     alpha = 0,
@@ -221,17 +231,17 @@ box_plot_highlighted_Lj <- ggplot(
 ## Hordeum --------------------------------------------------------------------
 highlighted_features_Hv <- paste0(
   "Feature",
-  c(2320, 1541, 494, 2970, 3094, 3287)
+  c(2320, 1541, 2155, 494, 2970, 3094)
 )
 
 # Setting more instructive names for highlighted features
 name_change <- c(
-  "Feature2320" = "Gibberellin\n (F2320)",
-  "Feature1541" = "Epidihydropha-\nseic Acid (F1541)",
+  "Feature2320" = "Gibberellin A11\n (F2320)",
+  "Feature1541" = "Epidihydro-\nphaseic Acid \n(F1541)",
   "Feature494" = "Esculetin\n (F494)",
+  "Feature2155" = "Trihydroxy-\noctadeconoic \nacid (F2155)",
   "Feature2970" = "Symplocoside\n (F2970)",
-  "Feature3094" = "Tetracentron-\nside A (F3094)",
-  "Feature3287" = "Saponarin\n (F3287)"
+  "Feature3094" = "Tetracentron-\nside A (F3094)"
 )
 
 # Setting factor levels
@@ -273,7 +283,13 @@ p_vals_dt <- p_vals_dt[Feature %in% highlighted_features_Hv]
 p_vals_dt[, Genotype := gsub("Genotype", "", Genotype)]
 
 # Adding significance indicator (*)
-p_vals_dt[, text := ifelse(p_adj < 0.05, "*", "")]
+# p_vals_dt[, text := ifelse(p_adj < 0.05, "*", "")]
+p_vals_dt[,
+  text := fcase(
+    p_adj < 0.05 , "*" , between(p_adj, 0.05, 0.1) , "✖" ,
+    default = ""
+  )
+]
 
 # Adding y-position for significance indicator
 y_pos <- metabolite_long_Hv[,
@@ -323,7 +339,11 @@ p_vals_dt[p_adj > 0.05 & diff != 0, text := "▲"]
 p_vals_dt[, y_pos := y_pos * 1.05]
 
 # Manually adjusting y-position of some labels for aesthetic reasons
-p_vals_dt[p_adj > 0.05 & diff != 0, y_pos := 45]
+p_vals_dt[p_adj > 0.05 & diff != 0, y_pos := 75]
+p_vals_dt[Genotype %in% c("nsp1", "nsp2") & grepl("F1541", Feature), y_pos := c(160, 130)]
+p_vals_dt[Genotype == "ccamk" & grepl("F2970", Feature), y_pos := 750]
+p_vals_dt[Genotype == "symrk" & grepl("F3094", Feature), y_pos := 1900]
+p_vals_dt[Genotype == "nsp1" & grepl("F2155", Feature), y_pos := 22000]
 
 # Setting factor level
 metabolite_long_Hv[,
@@ -338,17 +358,18 @@ box_plot_highlighted_Hv <- ggplot(
   metabolite_long_Hv,
   aes(x = Genotype, y = Intensity, fill = Genotype)
 ) +
-  geom_boxplot(linewidth = 0.2, outlier.size = 0.5, outlier.color = "red") +
+  # geom_boxplot(linewidth = 0.2, outlier.size = 0.5, outlier.color = "red") +
+  geom_boxplot(linewidth = 0.2, outliers = FALSE) +
   facet_wrap(~Feature, scales = "free", ncol = 3) +
   geom_label(
-    data = p_vals_dt[text != "▲"],
+    data = p_vals_dt[text == "*"],
     aes(y = y_pos, label = text),
     linewidth = NA,
     alpha = 0,
     size = 12 / .pt
   ) +
   geom_label(
-    data = p_vals_dt[text == "▲"],
+    data = p_vals_dt[text != "*"],
     aes(y = y_pos, label = text),
     linewidth = NA,
     alpha = 0,
@@ -383,7 +404,7 @@ box_plot_highlighted_Hv <- ggplot(
 box_plot_highlighted <- plot_grid(
   box_plot_highlighted_Lj, box_plot_highlighted_Hv,
   ncol = 1,
-  rel_heights = c(0.58, 0.42)
+  rel_heights = c(0.54, 0.46)
 )
 
 saveRDS(
