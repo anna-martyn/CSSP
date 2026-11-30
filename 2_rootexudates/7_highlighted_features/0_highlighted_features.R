@@ -1,4 +1,4 @@
-# Setup -----------------------------------------------------------------------
+# Setup ------------------------------------------------------------------------
 pkg <- c("data.table", "ggplot2", "ggh4x", "cowplot")
 for(pk in pkg){
   library(pk, character.only = TRUE)
@@ -17,7 +17,7 @@ cols <- c(
   "control" = "#cecece"
 )
 
-## Loading Lotus data ---------------------------------------------------------
+## Loading Lotus data ----------------------------------------------------------
 # Lotus feature table filtered for background features
 metabolite_data_Lj <- fread(
   "../2_background_removal/1_tables/feature_table_Lotus_filtered_pqn.csv"
@@ -42,7 +42,7 @@ metabolite_data_Lj <- metabolite_data_Lj[,
   with = FALSE
 ]
 
-## Loading Hordeum data -------------------------------------------------------
+## Loading Hordeum data --------------------------------------------------------
 metabolite_data_Hv <- fread(
   "../2_background_removal/1_tables/feature_table_Hordeum_filtered_pqn.csv"
 )
@@ -60,8 +60,8 @@ design_Hv <- design_Hv[ Sample_ID %in% colnames(metabolite_data_Hv)]
 # Adding plant variable to hordeum metadata
 design_Hv[,Plant := "Hordeum"]
 
-# Boxplots for highlighted features -------------------------------------------
-## Lotus ----------------------------------------------------------------------
+# Boxplots for highlighted features --------------------------------------------
+## Lotus -----------------------------------------------------------------------
 highlighted_features_Lj <- paste0(
   "Feature",
   c(270, 441, 848, 928, 1783, 1130, 903, 932, 439)
@@ -228,7 +228,7 @@ box_plot_highlighted_Lj <- ggplot(
   labs(x = NULL, title = "Lotus") +
   guides(fill = "none")
 
-## Hordeum --------------------------------------------------------------------
+## Hordeum ---------------------------------------------------------------------
 highlighted_features_Hv <- paste0(
   "Feature",
   c(2320, 1541, 2155, 494, 2970, 3094)
@@ -237,9 +237,9 @@ highlighted_features_Hv <- paste0(
 # Setting more instructive names for highlighted features
 name_change <- c(
   "Feature2320" = "Gibberellin A11\n (F2320)",
-  "Feature1541" = "Epidihydro-\nphaseic Acid \n(F1541)",
+  "Feature1541" = "Epidihydro-\nphaseic acid \n(F1541)",
   "Feature494" = "Esculetin\n (F494)",
-  "Feature2155" = "Trihydroxy-\noctadeconoic \nacid (F2155)",
+  "Feature2155" = "Trihydroxy-\noctadecenoic \nacid (F2155)",
   "Feature2970" = "Symplocoside\n (F2970)",
   "Feature3094" = "Tetracentron-\nside A (F3094)"
 )

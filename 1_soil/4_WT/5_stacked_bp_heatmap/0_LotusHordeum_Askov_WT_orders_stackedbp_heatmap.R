@@ -1,4 +1,4 @@
-# Seup ------------------------------------------------------------------------
+# Setup ------------------------------------------------------------------------
 # Cleaning up
 options(warn = -1)
 rm(list = ls())
@@ -342,7 +342,7 @@ order_table_means <- order_table_means %>%
   left_join(letter_keep) %>%
   mutate(letter = ifelse(remove, NA, letter))
 
-# Removing "Uknown" and "Other" - these will not be included in heatmap
+# Removing "Unknown" and "Other" - these will not be included in heatmap
 order_table_means <- order_table_means %>% 
   filter(!(Order %in% c("Other", "Unknown"))) %>% 
   mutate(Order = droplevels(Order))

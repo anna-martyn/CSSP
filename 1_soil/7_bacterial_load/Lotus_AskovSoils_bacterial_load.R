@@ -115,7 +115,7 @@ sci_labels <- function(x) {
 base_plot <- function(d, ylab) {
   ggplot(d, aes(genotype, value, fill = genotype)) +
     geom_boxplot(outlier.shape = NA) +
-    geom_jitter(width = 0.15, size = 1.2) +
+    geom_jitter(width = 0.15, size = 1) +
     facet_grid(compartment ~ soil, scales = "free_y") +
     scale_y_log10(breaks = scales::breaks_log(n = 5), labels = sci_labels) +
     scale_fill_manual(values = colors) +
@@ -450,5 +450,5 @@ final_plot_soil <- plot_grid(
 )
 
 # Save supplementary figure.
-ggsave(filename = file.path("Suppl_Figure_spikein_soil.pdf"),
+ggsave(filename = file.path("Suppl_Figure5_spikein_soil.pdf"),
        plot = final_plot_soil, width = 18, height = 16, unit = "cm")

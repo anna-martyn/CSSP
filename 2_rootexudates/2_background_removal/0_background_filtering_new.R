@@ -1,4 +1,4 @@
-# Seup ------------------------------------------------------------------------
+# Setup ------------------------------------------------------------------------
 library(data.table)
 library(VGAM)
 library(logistf)
@@ -10,7 +10,7 @@ setwd(dirname(rstudioapi::getActiveDocumentContext()$path))
 # Loading Tobit regression function
 source("Tobit_function.R")
 
-# Loading Lotus data ----------------------------------------------------------
+# Loading Lotus data -----------------------------------------------------------
 
 metabolite_data_Lj <- fread(
   "../1_data/1_Lotus/LotusCSSP_RootEx_mzmine_featurelist.csv"
@@ -77,7 +77,7 @@ setnames(annotation_Lj, "mappingFeatureId", "Feature")
 setcolorder(annotation_Lj, "Feature")
 annotation_Lj[, Feature := paste0("Feature", Feature)]
 
-# Loading Hordeum data --------------------------------------------------------
+# Loading Hordeum data ---------------------------------------------------------
 metabolite_data_Hv <- fread(
   "../1_data/2_Hordeum/HordeumCSSP_RootEx_mzmine_featurelist.csv"
 )
@@ -159,7 +159,7 @@ metabolite_data_Hv <- metabolite_data_Hv[Feature %in% present_features]
 metabolite_data_Hv <- metabolite_data_Hv[Feature %in% annotation_Hv$Feature]
 
 # Filter based on sand control samples -----------------------------------------
-# Check which features has statistically significantly higher intensity in at
+# Check which features have statistically significantly higher intensity in at
 # least one plant genotype compared to sand control samples, and keep only those
 # features.
 

@@ -1,9 +1,9 @@
-# Seup ------------------------------------------------------------------------
+# Setup ------------------------------------------------------------------------
 # Cleaning up
 options(warn = -1)
 rm(list = ls())
 
-# Setting working directoryto source file location
+# Setting working directory to source file location
 setwd(dirname(rstudioapi::getActiveDocumentContext()$path))
 
 # Loading the required packages
@@ -180,7 +180,7 @@ bar_plot <- ggplot(df_long, aes(x = Soil_type, y = RA, fill = Isolate)) +
   geom_bar(stat = "identity", width = 0.7) +
   scale_fill_manual(values = fill_colors) +
   scale_y_continuous(limits = c(0, 1), expand = c(0,0))+
-  labs(x = "", y = "Relative Abundance", title = "Nodule ASVs (top20 ≥1% RA)") +
+  labs(x = "", y = "Relative Abundance", title = "Nodule ASVs (≥1% RA)") +
   main_theme +
   theme(
     plot.title = element_text(size = 6, face = "bold", hjust = 0),

@@ -1,4 +1,4 @@
-# Seup ------------------------------------------------------------------------
+# Setup ------------------------------------------------------------------------
 # Cleaning up
 options(warn = -1)
 rm(list = ls())
@@ -161,7 +161,7 @@ for(i in 1:length(cond)){
   assign( paste("CPCoA_plot", cond[i], sep = "_"), CPCoA_plot )
 }
 
-# PCoA plots ------------------------------------------------------------------
+# PCoA plots -------------------------------------------------------------------
 # Principal coordinate analysis (PCoA) with plot for each compartment-soil combination
 opt <- expand.grid(
   Compartment = c("Root", "Rhizosphere"),

@@ -1,4 +1,4 @@
-# Seup ------------------------------------------------------------------------
+# Setup ------------------------------------------------------------------------
 library(data.table)
 library(VGAM)
 library(ggplot2)
@@ -88,8 +88,8 @@ setnames(annotation_Hv, "mappingFeatureId", "Feature")
 setcolorder(annotation_Hv, "Feature")
 annotation_Hv[, Feature := paste0("Feature", Feature)]
 
-# Genotype effects ------------------------------------------------------------
-## Lotus ----------------------------------------------------------------------
+# Genotype effects -------------------------------------------------------------
+## Lotus -----------------------------------------------------------------------
 # Setting factor levels
 design_Lj[,
   Genotype := factor(
@@ -210,7 +210,7 @@ res_Lj <- merge(res_Lj, annotation_Lj, by = "Feature", all.x = TRUE)
 fwrite(res_Lj, "../10_suppl_tables/Lotus_metabolite_test_results_tobit.csv")
 fwrite(res_Lj, "1_tables/Lotus_metabolite_test_results_tobit.csv")
 
-## Hordeum --------------------------------------------------------------------
+## Hordeum ---------------------------------------------------------------------
 # Setting factor levels
 design_Hv[,
   Genotype := factor(

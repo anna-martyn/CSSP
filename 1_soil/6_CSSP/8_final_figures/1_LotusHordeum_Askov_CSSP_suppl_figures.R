@@ -23,13 +23,18 @@ genotype_labels <- c(
 # Loading plots for supplementary figures
 p1 <- readRDS("../3_nod_cts/1_rds_files/LotusCSSP_AskovSoils_nod_cts.rds")
 p2 <- readRDS(
-  "../2_shoot_fw_AMphenotyping_axenic/1_rds_files/HordeumCSSP_axenic_shoot_fw_highnutrients.rds"
+  "../2_shoot_root_fw_AMphenotyping_axenic/1_rds_files/HordeumCSSP_axenic_shoot_fw_highnutrients.rds"
 )
 p3 <- readRDS(
-  "../2_shoot_fw_AMphenotyping_axenic/1_rds_files/HordeumCSSP_axenic_shoot_fw_lownutrients.rds"
+  "../2_shoot_root_fw_AMphenotyping_axenic/1_rds_files/HordeumCSSP_axenic_shoot_fw_lownutrients.rds"
 )
+
+p3b <- readRDS(
+  "../2_shoot_root_fw_AMphenotyping_axenic/1_rds_files/HordeumCSSP_axenic_root_fw_lownutrients.rds"
+)
+
 p4 <- readRDS(
-  "../2_shoot_fw_AMphenotyping_axenic/1_rds_files/HordeumCSSP_axenic_AMphenotyping_boxplot.rds"
+  "../2_shoot_root_fw_AMphenotyping_axenic/1_rds_files/HordeumCSSP_axenic_AMphenotyping_boxplot.rds"
 )
 p5 <- readRDS(
   "../4_alpha_diversity/1_Lotus/1_rds_files/LotusCSSP_AskovSoils_Shannon_rfd.rds"
@@ -82,18 +87,33 @@ pcoa_legend <- ggpubr::get_legend(
 )
 
 # Individual rows for supplementary figure 2
+# row1 <- plot_grid(
+#   p1, p2, p3,
+#   ncol = 3,
+#   labels = c("A", "B", ""),
+#   label_size = 8,
+#   rel_widths = c(2/4, 1/4,1/4)
+# )
+# 
+# row2 <- plot_grid(
+#   p4,
+#   ncol = 1,
+#   labels = c("C"),
+#   label_size = 8
+# )
+
 row1 <- plot_grid(
-  p1, p2, p3,
-  ncol = 3,
-  labels = c("A", "B", ""),
+  p1, p2, p3, p3b,
+  ncol = 4,
+  labels = c("A", "B", "", "C"),
   label_size = 8,
-  rel_widths = c(2/4, 1/4,1/4)
+  rel_widths = c(2/5, 1/5, 1/5, 1/5)
 )
 
 row2 <- plot_grid(
   p4,
   ncol = 1,
-  labels = c("C"),
+  labels = c("D"),
   label_size = 8
 )
 
@@ -186,3 +206,4 @@ ggsave(
   height = 20,
   unit = "cm"
 )
+

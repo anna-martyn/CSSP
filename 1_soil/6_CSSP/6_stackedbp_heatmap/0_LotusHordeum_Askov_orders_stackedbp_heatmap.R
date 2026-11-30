@@ -1,4 +1,4 @@
-# Seup ------------------------------------------------------------------------
+# Setup ------------------------------------------------------------------------
 # Cleaning up
 options(warn = -1)
 rm(list = ls())
@@ -162,7 +162,7 @@ order_table_RA_long <- asv_table_RA_long %>%
   group_by(sampleID, Plant, Compartment, Soil, Genotype, Order) %>%
   summarise(RA = sum(RA), .groups = "drop")
 
-# factor levels
+# Factor levels
 non_orders <- c("Unknown", "Other")
 order_levels <- sort(setdiff(top_orders, non_orders))
 order_levels <- c(order_levels, non_orders)

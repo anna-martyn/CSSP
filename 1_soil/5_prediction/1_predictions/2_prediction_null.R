@@ -1,4 +1,4 @@
-# Seup ------------------------------------------------------------------------
+# Setup ------------------------------------------------------------------------
 # Loading packages
 pkg <- c("data.table", "codacore","tensorflow")
 for(pk in pkg){
@@ -74,13 +74,13 @@ convert_to_RA <- function(asv_table){
 }
 asv_table_RA <- lapply(asv_table, convert_to_RA)
 
-# Functions for nested classification model -----------------------------------
+# Functions for nested classification model ------------------------------------
 Nested_model <- function(asv_table, y, seed, lambda, overlap = T){
   # Setting up NPK vs non-NPK binary variable
   NPK_bin_var <- ifelse(y == "NPK", "NPK", "Non-NPK")
   NPK_bin_var <- relevel(factor(NPK_bin_var), ref = "NPK")
   
-  # Tranposing ASV table
+  # Transposing ASV table
   asv_table_transp <- transpose(
     l = asv_table,
     make.names = "ASVid",

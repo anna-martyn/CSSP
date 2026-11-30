@@ -1,4 +1,4 @@
-# Seup ------------------------------------------------------------------------
+# Setup ------------------------------------------------------------------------
 pkg <- c("data.table", "ggplot2", "ggtext", "ggh4x", "scales")
 for(pk in pkg){
   library(pk, character.only = TRUE)
@@ -25,7 +25,7 @@ legend_labels <- c(
   "control" = "control"
 )
 
-## Loading Lotus data ---------------------------------------------------------
+## Loading Lotus data ----------------------------------------------------------
 # Lotus feature table filtered for background features
 metabolite_data_Lj <- fread(
   "../2_background_removal/1_tables/feature_table_Lotus_filtered_pqn.csv"
@@ -64,7 +64,7 @@ metabolite_data_Lj <- metabolite_data_Lj[,
   with = FALSE
 ]
 
-## Loading Hordeum data -------------------------------------------------------
+## Loading Hordeum data --------------------------------------------------------
 metabolite_data_Hv <- fread(
   "../2_background_removal/1_tables/feature_table_Hordeum_filtered_pqn.csv"
 )
@@ -96,8 +96,8 @@ setnames(annotation_Hv, "mappingFeatureId", "Feature")
 setcolorder(annotation_Hv, "Feature")
 annotation_Hv[, Feature := paste0("Feature", Feature)]
 
-# Pathway-level boxplot -------------------------------------------------------
-## Lotus ----------------------------------------------------------------------
+# Pathway-level boxplot --------------------------------------------------------
+## Lotus -----------------------------------------------------------------------
 # Removing features from annotation not in feature table
 annotation_Lj <- annotation_Lj[Feature %in% metabolite_data_Lj$Feature]
 
@@ -152,7 +152,7 @@ for(i in 1:n_ptw){
 # Data table with p-values
 p_vals_Lj <- rbindlist(p_vals_lst)
 
-## Hordeum --------------------------------------------------------------------
+## Hordeum ---------------------------------------------------------------------
 # Removing features from annotation not in feature table
 annotation_Hv <- annotation_Hv[Feature %in% metabolite_data_Hv$Feature]
 
@@ -306,9 +306,9 @@ box_plot <- ggplot(
   expand_limits(y = 0)+
   NULL
 
-# Sving figure
+# Saving figure
 ggsave(
-  "../9_final_figures/Suppl_Fig5.pdf",
+  "../9_final_figures/Suppl_Fig6.pdf",
   box_plot,
   width = 18,
   height = 12,

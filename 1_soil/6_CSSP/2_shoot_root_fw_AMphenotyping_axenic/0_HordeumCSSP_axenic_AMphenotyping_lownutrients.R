@@ -85,7 +85,7 @@ am_percent <- am_rootpiece %>%
     Structure = factor(Structure, levels = structures)
   )
 
-# ANOVA + Tukey ---------------------------------------------------------------
+# ANOVA + Tukey ----------------------------------------------------------------
 letters_list <- list()
 
 for(struct in structures){
@@ -121,7 +121,7 @@ for(struct in structures){
 
 letters_df <- bind_rows(letters_list)
 
-# Labels ----------------------------------------------------------------------
+# Labels -----------------------------------------------------------------------
 label_positions <- am_percent %>%
   group_by(Structure, Genotype) %>%
   summarise(
@@ -144,7 +144,7 @@ anova_labels <- am_percent %>%
 label_positions$Structure <- factor(label_positions$Structure, levels = structures)
 anova_labels$Structure <- factor(anova_labels$Structure, levels = structures)
 
-# Theme -----------------------------------------------------------------------
+# Theme ------------------------------------------------------------------------
 main_theme <- theme(
   panel.background = element_blank(),
   panel.grid.major = element_line(color = "gray90"),

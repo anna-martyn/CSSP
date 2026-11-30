@@ -1,4 +1,4 @@
-# Two-step (hurdle) analysis of genotype effects and comparison with Tobit ----
+# Two-step (hurdle) analysis of genotype effects and comparison with Tobit -----
 #
 # For every feature, the genotype effect (each mutant vs. WT) is assessed with
 # a two-step model instead of the Tobit model used in 0_genotype_effects.R:
@@ -447,7 +447,7 @@ setorder(est_by_zero, Species, zero_class)
 fwrite(est_by_zero, "1_tables/tobit_vs_two_step_by_zeros.csv")
 print(est_by_zero)
 
-## Figures --------------------------------------------------------------------
+## Figures ---------------------------------------------------------------------
 # Log-fold-changes: Tobit vs. intensity step
 lfc_plot <- ggplot(
   comp[!tobit_fallback_pa & !is.na(int_lfc)],

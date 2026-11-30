@@ -33,7 +33,7 @@ weight$Genotype <- factor(
   levels = c("WT", "symrk", "ccamk", "nsp1", "nsp2")
 )
 
-# Hypothesis tests ------------------------------------------------------------
+# Hypothesis tests -------------------------------------------------------------
 # ANOVA and TukeyHSD
 aov_res <- aov(Shoot_fw ~ Genotype, data = weight)
 tukey <- TukeyHSD(aov_res)
@@ -61,7 +61,7 @@ weight_summary <- weight %>%
   summarise(y_pos = max(Shoot_fw, na.rm = TRUE), .groups = "drop") %>%
   left_join(letters_df, by = "Genotype")
 
-# Plot ------------------------------------------------------------------------
+# Plot -------------------------------------------------------------------------
 # Dummy points for plot limits
 upper_limit <- max(weight$Shoot_fw, na.rm=TRUE) * 1.2
 

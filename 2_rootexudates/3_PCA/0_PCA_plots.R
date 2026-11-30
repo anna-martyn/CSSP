@@ -1,4 +1,4 @@
-# Seup ------------------------------------------------------------------------
+# Setup ------------------------------------------------------------------------
 pkg <- c("data.table", "ggplot2", "cowplot", "ggtext")
 for(pk in pkg){
   library(pk, character.only = T)
@@ -17,7 +17,7 @@ cols <- c(
   "control" = "#cecece"
 )
 
-# Loading Lotus data ----------------------------------------------------------
+# Loading Lotus data -----------------------------------------------------------
 # Lotus feature table filtered for background features
 metabolite_data_Lj <- fread(
   "../2_background_removal/1_tables/feature_table_Lotus_filtered_pqn.csv"
@@ -42,7 +42,7 @@ metabolite_data_Lj <- metabolite_data_Lj[,
   with = FALSE
 ]
 
-# Loading Hordeum data --------------------------------------------------------
+# Loading Hordeum data ---------------------------------------------------------
 metabolite_data_Hv <- fread(
   "../2_background_removal/1_tables/feature_table_Hordeum_filtered_pqn.csv"
 )
@@ -57,7 +57,7 @@ design_Hv[, Sample_ID := paste0("Sample", Sample_ID)]
 # Removing samples not in feature table from metadata
 design_Hv <- design_Hv[ Sample_ID %in% colnames(metabolite_data_Hv)]
 
-# Principal Component Analysis ------------------------------------------------
+# Principal Component Analysis -------------------------------------------------
 # Lagend labels
 legend_labels <- c(
   "WT"     = "WT",

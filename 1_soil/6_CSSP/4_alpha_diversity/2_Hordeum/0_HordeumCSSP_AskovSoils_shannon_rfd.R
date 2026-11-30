@@ -1,4 +1,4 @@
-# Seup ------------------------------------------------------------------------
+# Setup ------------------------------------------------------------------------
 # Cleaning up
 options(warn = -1)
 rm(list = ls())
@@ -72,7 +72,7 @@ genotype_labels <- c(
   "nsp2" = "italic(nsp2)"
 )
 
-# Hypothesis testing ----------------------------------------------------------
+# Hypothesis testing -----------------------------------------------------------
 
 # Defining function for significance letters
 generate_label_df <- function(pairwise, variable){
@@ -91,7 +91,7 @@ for(s in levels(index_filtered$Soil)){
   for(c in levels(index_filtered$Compartment)){
     sub_df <- subset(index_filtered, Soil == s & Compartment == c)
 
-    # Skip if fewer than 2 genotypes present (this is the case for the nodule compartment)
+    # Skip if fewer than 2 genotypes present
     if (length(unique(sub_df$Genotype)) < 2) {
       next
     }

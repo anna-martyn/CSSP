@@ -1,4 +1,4 @@
-# Seup ------------------------------------------------------------------------
+# Setup ------------------------------------------------------------------------
 pkg <- c("data.table", "ggplot2", "cowplot")
 for(pk in pkg){
   library(pk, character.only = TRUE)
@@ -26,7 +26,7 @@ legend_labels <- c(
   "control" = "control"
 )
 
-## Loading Lotus data ---------------------------------------------------------
+## Loading Lotus data ----------------------------------------------------------
 # Lotus feature table filtered for background features
 metabolite_data_Lj <- fread(
   "../2_background_removal/1_tables/feature_table_Lotus_filtered_pqn.csv"
@@ -51,7 +51,7 @@ metabolite_data_Lj <- metabolite_data_Lj[,
   with = FALSE
 ]
 
-## Loading Hordeum data -------------------------------------------------------
+## Loading Hordeum data --------------------------------------------------------
 metabolite_data_Hv <- fread(
   "../2_background_removal/1_tables/feature_table_Hordeum_filtered_pqn.csv"
 )
