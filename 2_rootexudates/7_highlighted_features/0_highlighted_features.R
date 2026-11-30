@@ -341,8 +341,8 @@ p_vals_dt[, y_pos := y_pos * 1.05]
 # Manually adjusting y-position of some labels for aesthetic reasons
 p_vals_dt[p_adj > 0.05 & diff != 0, y_pos := 50]
 p_vals_dt[Genotype %in% c("nsp1", "nsp2") & grepl("F1541", Feature), y_pos := c(160, 130)]
-p_vals_dt[Genotype == "ccamk" & grepl("F2970", Feature), y_pos := 750]
-p_vals_dt[Genotype == "symrk" & grepl("F3094", Feature), y_pos := 1900]
+# p_vals_dt[Genotype == "ccamk" & grepl("F2970", Feature), y_pos := 750]
+# p_vals_dt[Genotype == "symrk" & grepl("F3094", Feature), y_pos := 1900]
 p_vals_dt[Genotype == "nsp1" & grepl("F2155", Feature), y_pos := 22000]
 
 # Setting factor level
@@ -395,8 +395,8 @@ box_plot_highlighted_Hv <- ggplot(
   guides(fill = "none") +
   facetted_pos_scales(
     y = list(
-      Feature == "Abscisic \nacid (F2889)" ~
-        scale_y_continuous(limits = c(0, 2500))
+      Feature == "Trihydroxy-\noctadecenoic \nacid (F2155)" ~
+        scale_y_continuous(limits = c(0, 30000))
     )
   ) +
   NULL
