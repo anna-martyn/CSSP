@@ -145,7 +145,9 @@ colnames(p_adj_Lj) <- colnames(p_vals_Lj)[-1]
 
 # Residual plot
 set.seed(1793694715)
-all_res <- unlist(tobit_fit_Lj$resid)
+resid_dt <- rbindlist(tobit_fit_Lj$resid)
+all_res <- resid_dt$Residuals
+# all_res <- unlist(tobit_fit_Lj$resid)
 dt <- data.table(
   resid = c(all_res, rnorm(length(all_res))),
   Density = rep(c("Tobit residuals", "Simulated\nstd. normal"), each = length(all_res))
@@ -267,7 +269,8 @@ colnames(p_adj_Hv) <- colnames(p_vals_Hv)[-1]
 
 # Residual plot
 set.seed(1793694715)
-all_res <- unlist(tobit_fit_Hv$resid)
+resid_dt <- rbindlist(tobit_fit_Hv$resid)
+all_res <- resid_dt$Residuals
 dt <- data.table(
   resid = c(all_res, rnorm(length(all_res))),
   Density = rep(c("Tobit residuals", "Simulated\nstd. normal"), each = length(all_res))

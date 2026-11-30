@@ -339,7 +339,7 @@ p_vals_dt[p_adj > 0.05 & diff != 0, text := "▲"]
 p_vals_dt[, y_pos := y_pos * 1.05]
 
 # Manually adjusting y-position of some labels for aesthetic reasons
-p_vals_dt[p_adj > 0.05 & diff != 0, y_pos := 75]
+p_vals_dt[p_adj > 0.05 & diff != 0, y_pos := 50]
 p_vals_dt[Genotype %in% c("nsp1", "nsp2") & grepl("F1541", Feature), y_pos := c(160, 130)]
 p_vals_dt[Genotype == "ccamk" & grepl("F2970", Feature), y_pos := 750]
 p_vals_dt[Genotype == "symrk" & grepl("F3094", Feature), y_pos := 1900]

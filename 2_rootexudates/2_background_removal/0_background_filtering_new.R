@@ -8,7 +8,7 @@ library(pmp)
 setwd(dirname(rstudioapi::getActiveDocumentContext()$path))
 
 # Loading Tobit regression function
-source("Tobit_function.R")
+source("../4_genotype_effects/Tobit_function.R")
 
 # Loading Lotus data -----------------------------------------------------------
 
@@ -246,12 +246,12 @@ design_Hv_df$Genotype <- factor(
 metabolites_Hv[metabolites_Hv == 0] <- NA
 metabolites_Hv <- pqn_normalisation(
   df = metabolites_Hv,
-  classes = design_Hv_df$Genotype,
-  qc_label = "control",
-  sample_frac = 0.1
+  classes = ifelse(design_Hv_df$Genotype == "control", "control", "biological"),
+  qc_label = "biological",
+  sample_frac = 0.1,
+  ref_method = "median"
 )
 metabolites_Hv[is.na(metabolites_Hv)] <- 0
-
 
 all(colnames(metabolites_Hv) == rownames(design_Hv_df))
 p_vals_pa <- matrix(NA, ncol = 5, nrow = nrow(metabolites_Hv))
