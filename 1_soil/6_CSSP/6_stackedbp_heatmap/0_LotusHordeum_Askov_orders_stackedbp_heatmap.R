@@ -308,8 +308,6 @@ for(i in 1:nrow(opt)){
 df_pvals <- bind_rows(df_list)
 
 # Correction for multiple testing
-## Note: Before this used BH. Changed to bonferroni to be consistent with ANOVA 
-# and Tukey used elsewhere. However we really need to change this so it's done properly.
 df_pvals <- df_pvals %>%
   group_by(Plant, Compartment, Soil, Order) %>%
   mutate(p.adj = p.adjust(p.value, method = "bonferroni")) %>%
