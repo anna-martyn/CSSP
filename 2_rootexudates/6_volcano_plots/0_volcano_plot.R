@@ -129,12 +129,12 @@ res_table[, ":="(
 # Tallying the number of significant features by plant-genotype combination
 text_data <- res_table[, .(N_diff = sum(Sig)), list(Plant, Genotype)]
 text_data[, ":="(
-  x_pos = ifelse(
-    Plant == "Lotus" & Genotype %in% c("nsp1", "nsp2"),
-    5.75,
-    -5.75
+  x_pos = fcase(
+    Plant == "Lotus" & Genotype %in% c("nsp1", "nsp2")   , 5.75 ,
+    Plant == "Hordeum" & Genotype %in% c("nsp1", "nsp2") , 0    ,
+    default = -5.75
   ),
-  y_pos = ifelse(Plant == "Lotus", 4.5, 5.5)
+  y_pos = ifelse(Plant == "Lotus", 4.5, 3.7)
 )]
 
 # Plot
