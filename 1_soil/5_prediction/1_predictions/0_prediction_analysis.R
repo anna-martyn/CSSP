@@ -407,29 +407,11 @@ fwrite(
   file = "1_tables/LotusHordeum_Askov_prediction_ratios_summary.csv"
 )
 
-# Collecting information on the amount of ASVs used for predictions in all 
-# plant-compartment combinations and their accuracies
-ratio_amount <- rbindlist(ratio_amount_list)
-ratio_amount[, ":="(
-  Accuracy = paste0(round(Accuracy * 100, 1), "%"),
-  Compartment = relevel(Compartment, ref = "Rhizosphere")
-)]
-
-# CI_print <- apply(CI*100, 1, function(x) paste0("(", x[1], ", ", x[2], ")"))
-# ratio_amount[, Accuracy := paste(Accuracy, CI_print)]
-ratio_amount <- merge(ratio_amount, res_summary[,-3], by = c("Host", "Compartment"))
-ratio_amount <- ratio_amount[order(Host, Compartment)]
-fwrite(ratio_amount, "1_tables/Pred_accuracy_summary.csv")
-
 # Collecting information on the observed vs. predicted soils in all
 # samples in the test data
 fwrite(res, "1_tables/Prediction_results.csv")
 
 # Creating supplementary table
-res
-ratio_summary
-res_summary
-
 res_summary <- res[,
   .(
     Accuracy = mean(Obs == Pred),
@@ -447,6 +429,19 @@ res_summary_by_soil <- res[,
   ),
   .(Host, Compartment, Obs)
 ]
+
+# Collecting information on the amount of ASVs used for predictions in all 
+# plant-compartment combinations and their accuracies
+ratio_amount <- rbindlist(ratio_amount_list)
+ratio_amount[, ":="(
+  Accuracy = paste0(round(Accuracy * 100, 1), "%"),
+  Compartment = relevel(Compartment, ref = "Rhizosphere")
+)]
+
+ratio_amount <- merge(ratio_amount, res_summary[,-3], by = c("Host", "Compartment"))
+ratio_amount <- ratio_amount[order(Host, Compartment)]
+fwrite(ratio_amount, "1_tables/Pred_accuracy_summary.csv")
+
 
 cm <- list()
 for (i in 1:4) {
