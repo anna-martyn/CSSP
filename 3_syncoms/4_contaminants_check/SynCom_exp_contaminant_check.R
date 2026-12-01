@@ -27,34 +27,47 @@ library(tidyr)
 library(readr)
 library(ggplot2)
 library(vegan)
-library(readxl)
 library(cowplot)
 
 # Settings ---------------------------------------------------------------------
 
 # Input files per host ---------------------------------------------------------
+# SynCom members are identified by their ASV ID, as in all other SynCom
+# analyses (matched ASVs are named after the isolate: "Lj..." in Lotus, and
+# contain "_" in Hordeum; unmatched ASVs have hash IDs).
 cfg_lotus <- list(
-  host          = "Lotus",
-  feature_file  = "../1_Lotus/1_data/LotusSC_ASVtable.tsv",
-  metadata_file = "../1_Lotus/1_data/LotusSC_metadata.txt",
-  taxonomy_file = "../1_Lotus/1_data/LjSC_taxonomy.txt",
-  spike_ids     = c("85fa8bb918a926d97659d9b64ca6fedd"))
+  host           = "Lotus",
+  feature_file   = "../1_Lotus/1_data/LotusSC_ASVtable.tsv",
+  metadata_file  = "../1_Lotus/1_data/LotusSC_metadata.txt",
+  taxonomy_file  = "../1_Lotus/1_data/LjSC_taxonomy.txt",
+  syncom_pattern = "Lj",
+  spike_ids      = c("85fa8bb918a926d97659d9b64ca6fedd"))
 
 cfg_hordeum <- list(
-  host          = "Hordeum",
-  feature_file  = "../2_Hordeum/1_data/HordeumSC_ASVtable.tsv",
-  metadata_file = "../2_Hordeum/1_data/HordeumSC_metadata.txt",
-  taxonomy_file = "../2_Hordeum/1_data/CerealSC_taxonomy_May23.txt",
-  spike_ids     = c())
+  host           = "Hordeum",
+  feature_file   = "../2_Hordeum/1_data/HordeumSC_ASVtable.tsv",
+  metadata_file  = "../2_Hordeum/1_data/HordeumSC_metadata.txt",
+  taxonomy_file  = "../2_Hordeum/1_data/CerealSC_taxonomy_May23.txt",
+  syncom_pattern = "_",
+  spike_ids      = c())
 
-# Differential abundance results of the Hordeum SynCom experiment (MaAsLin2;
-# one sheet per compartment)
-da_file <- "../2_Hordeum/7_DA_maaslin2/3_tables/DA_SynCom_Hordeum.xlsx"
+# Differential abundance results of the Hordeum SynCom experiment (MaAsLin2 and
+# structural zeros; output of 0_SC_analysis_Hordeum.R, one file per compartment)
+da_files <- c(
+  Rhizosphere = "../2_Hordeum/7_DA_maaslin2/3_tables/DA_SynCom_Hordeum_rhizo.csv",
+  Root        = "../2_Hordeum/7_DA_maaslin2/3_tables/DA_SynCom_Hordeum_root.csv")
 
 # Enterobacter ASV detected in part of the Hordeum wild-type plants, and the
 # share of reads above which a sample is considered to carry it
 entero_id        <- "931ceae7b121c3a084311d252fdda9a5"
 entero_threshold <- 5
+
+# Pseudocount added to mean relative abundances before calculating log2 fold
+# changes, and the value at which log2 fold changes are capped for plotting
+# (isolates absent from one group, i.e. structural zeros, otherwise reach
+# values of about +/-15).
+pseudo  <- 1e-5
+lfc_cap <- 8
 
 out_dir <- "Results"
 dir.create(out_dir, showWarnings = FALSE)
@@ -70,16 +83,23 @@ colors <- c("WT" = "#A9C289", "symrk" = "#FEDA8B", "ccamk" = "#FDB366",
 
 # Functions --------------------------------------------------------------------
 
-# Load ASV table, metadata and SynCom taxonomy of one host ----------------------
+# Load ASV table and metadata of one host ---------------------------------------
 # Returns the counts in long format (rhizosphere and root only, spike-in removed)
 # with a column indicating whether an ASV is a SynCom member.
 load_host <- function(cfg) {
   feat <- read_tsv(cfg$feature_file, skip = 1, show_col_types = FALSE)
   colnames(feat)[1] <- "ASV"
+  feat <- feat %>% filter(!ASV %in% cfg$spike_ids)
   
-  # All ASVs listed in the taxonomy file are SynCom members
-  tax <- read_tsv(cfg$taxonomy_file, show_col_types = FALSE)
-  syncom_ids <- tax[[1]]
+  # Check that the ID-based definition of SynCom members agrees with the
+  # taxonomy file (both lists should be empty)
+  tax_ids    <- read_tsv(cfg$taxonomy_file, show_col_types = FALSE)[[1]]
+  matched    <- feat$ASV[grepl(cfg$syncom_pattern, feat$ASV)]
+  in_table   <- feat$ASV[rowSums(feat[, -1]) > 0]
+  cat(cfg$host, "- matched ASVs missing from taxonomy file:",
+      paste(setdiff(matched, tax_ids), collapse = ", "), "\n")
+  cat(cfg$host, "- taxonomy-file ASVs in table but not matched by ID:",
+      paste(setdiff(intersect(tax_ids, in_table), matched), collapse = ", "), "\n")
   
   meta <- read_tsv(cfg$metadata_file, show_col_types = FALSE) %>%
     dplyr::rename(sample_id = SampleID, genotype = Genotype, compartment = Compartment) %>%
@@ -90,8 +110,8 @@ load_host <- function(cfg) {
   
   feat %>%
     pivot_longer(-ASV, names_to = "sample_id", values_to = "count") %>%
-    filter(sample_id %in% meta$sample_id, !ASV %in% cfg$spike_ids) %>%
-    mutate(syncom = ASV %in% syncom_ids, host = cfg$host) %>%
+    filter(sample_id %in% meta$sample_id) %>%
+    mutate(syncom = grepl(cfg$syncom_pattern, ASV), host = cfg$host) %>%
     left_join(meta %>% dplyr::select(sample_id, genotype, compartment), by = "sample_id")
 }
 
@@ -141,6 +161,11 @@ low_samples <- non_syncom$sample_id[non_syncom$total_reads < min_reads]
 non_syncom  <- non_syncom %>% filter(!sample_id %in% low_samples)
 counts      <- counts %>% filter(!sample_id %in% low_samples)
 write_tsv(non_syncom, file.path(out_dir, "Non_SynCom_share_per_sample.tsv"))
+
+# Number of samples per host, compartment and genotype after filtering
+non_syncom %>% count(host, compartment, genotype) %>%
+  pivot_wider(names_from = genotype, values_from = n) %>%
+  as.data.frame() %>% print(row.names = FALSE)
 
 # Overview per host and compartment
 non_syncom %>%
@@ -262,8 +287,16 @@ entero %>%
   as.data.frame() %>% print(row.names = FALSE)
 
 # Wild-type samples with and without Enterobacter
+wt_all    <- entero$sample_id[entero$genotype == "WT"]
 wt_entero <- entero$sample_id[entero$genotype == "WT" & entero$entero]
 wt_clean  <- entero$sample_id[entero$genotype == "WT" & !entero$entero]
+
+# Check which wild-type plants are without Enterobacter in each compartment
+entero %>%
+  filter(genotype == "WT") %>%
+  mutate(entero_pct = round(entero_pct, 1)) %>%
+  arrange(compartment, entero, sample_id) %>%
+  as.data.frame() %>% print(row.names = FALSE)
 
 # 3b) PCoA of SynCom members with Enterobacter-carrying samples marked ---------
 # As in Fig. 6C: relative abundance of SynCom ASVs only, Bray-Curtis, PCoA per
@@ -290,7 +323,7 @@ pcoa %>% filter(genotype == "WT") %>%
 p_pcoa <- ggplot(pcoa, aes(PCo1, PCo2, colour = genotype, shape = entero)) +
   geom_point(size = 2) +
   facet_wrap(~ compartment, scales = "free") +
-  scale_colour_manual(values = colors) +
+  scale_colour_manual(values = colors, name = "Genotype") +
   scale_shape_manual(values = c("FALSE" = 16, "TRUE" = 17),
                      labels = c("FALSE" = "no", "TRUE" = "yes"),
                      name = "Enterobacter") +
@@ -300,83 +333,165 @@ print(p_pcoa)
 
 # 3c) Differential abundance compared with wild-type plants without Enterobacter
 # For each isolate with significant differential abundance (DA) in a mutant, we
-# check whether the difference also holds when the mutant is compared with
-# wild-type plants without Enterobacter only (same direction and at least
-# 1.4-fold, i.e. |log2 fold change| > 0.5). With only two such plants, this is a
-# descriptive plausibility check, not a statistical test.
+# compare the log2 fold change (mutant vs. wild-type, based on mean relative
+# abundances) calculated against all wild-type plants with that calculated
+# against wild-type plants without Enterobacter only. Isolates close to the
+# diagonal are unaffected by the presence of Enterobacter. With only two
+# wild-type plants without Enterobacter, this is a descriptive check, not a
+# statistical test.
 ra_hv <- counts %>%
   filter(host == "Hordeum", syncom) %>%
   group_by(sample_id) %>%
   mutate(ra = count / sum(count)) %>%
   ungroup()
 
+# Mean relative abundance of an isolate in a set of samples of one compartment
+mean_ra <- function(asv, comp, samples) {
+  mean(ra_hv$ra[ra_hv$ASV == asv & ra_hv$compartment == comp &
+                  ra_hv$sample_id %in% samples])
+}
+
 da_check <- bind_rows(lapply(compartment_order, function(comp) {
-  da <- read_excel(da_file, sheet = comp, na = "NA")
+  da <- read.csv(da_files[[comp]], check.names = FALSE)
   bind_rows(lapply(setdiff(genotype_order, "WT"), function(m) {
     da %>%
-      dplyr::select(ASV = ASVid, Genus, DA = all_of(paste0("DA_", m))) %>%
-      mutate(DA = as.numeric(DA)) %>%
+      dplyr::select(ASV = ASVid, Genus,
+                    DA = all_of(paste0("DA_", m)), Lfc = all_of(paste0("Lfc_", m))) %>%
+      mutate(DA = as.numeric(DA), Lfc = as.numeric(Lfc)) %>%
       filter(!is.na(DA), DA != 0) %>%
-      mutate(compartment = comp, mutant = m)
+      mutate(compartment = comp, mutant = m,
+             structural_zero = is.infinite(Lfc))
   }))
 })) %>%
   rowwise() %>%
   mutate(
-    ra_mut      = mean(ra_hv$ra[ra_hv$ASV == ASV & ra_hv$compartment == compartment &
-                                  ra_hv$genotype == mutant]),
-    ra_wt_clean = mean(ra_hv$ra[ra_hv$ASV == ASV & ra_hv$compartment == compartment &
-                                  ra_hv$sample_id %in% wt_clean]),
-    lfc_clean   = log2((ra_mut + 1e-5) / (ra_wt_clean + 1e-5))) %>%
+    mut_samples = list(entero$sample_id[entero$genotype == mutant]),
+    ra_mut      = mean_ra(ASV, compartment, mut_samples),
+    ra_wt_all   = mean_ra(ASV, compartment, wt_all),
+    ra_wt_clean = mean_ra(ASV, compartment, wt_clean),
+    lfc_all     = log2((ra_mut + pseudo) / (ra_wt_all + pseudo)),
+    lfc_clean   = log2((ra_mut + pseudo) / (ra_wt_clean + pseudo))) %>%
   ungroup() %>%
-  mutate(consistent = sign(lfc_clean) == sign(DA) & abs(lfc_clean) > 0.5)
+  dplyr::select(-mut_samples) %>%
+  mutate(same_sign  = sign(lfc_clean) == sign(DA),
+         consistent = same_sign & abs(lfc_clean) > 0.5)
 write_tsv(da_check, file.path(out_dir, "Hordeum_DA_check_WT_without_Enterobacter.tsv"))
 
-# Summary: number of DA isolates per mutant and how many are consistent
+# Summary per compartment: number of DA isolates, number with the same
+# direction compared with wild-type without Enterobacter, number with the same
+# direction and at least 1.4-fold difference, and Spearman correlation of the
+# two log2 fold changes
+da_summary <- da_check %>%
+  group_by(compartment) %>%
+  summarise(n_DA         = n(),
+            n_same_sign  = sum(same_sign),
+            n_consistent = sum(consistent),
+            rho          = round(cor(lfc_all, lfc_clean, method = "spearman"), 2),
+            .groups = "drop")
+write_tsv(da_summary, file.path(out_dir, "Hordeum_DA_check_summary.tsv"))
+print(da_summary)
+
+# Same per compartment and mutant
 da_check %>%
   group_by(compartment, mutant) %>%
-  summarise(n_DA = n(), n_consistent = sum(consistent), .groups = "drop") %>%
+  summarise(n_DA = n(), n_same_sign = sum(same_sign),
+            n_consistent = sum(consistent), .groups = "drop") %>%
   as.data.frame() %>% print(row.names = FALSE)
 
 # Isolates whose difference does not hold
 da_check %>% filter(!consistent) %>%
-  dplyr::select(compartment, mutant, ASV, Genus, DA, lfc_clean) %>%
-  mutate(lfc_clean = round(lfc_clean, 2)) %>%
+  dplyr::select(compartment, mutant, ASV, Genus, DA, lfc_all, lfc_clean) %>%
+  mutate(across(c(lfc_all, lfc_clean), ~ round(.x, 2))) %>%
   as.data.frame() %>% print(row.names = FALSE)
 
-# Plot: number of DA isolates per mutant, coloured by whether the difference
-# also holds compared with wild-type plants without Enterobacter
+# Plot: log2 fold change vs. all wild-type (x) and vs. wild-type without
+# Enterobacter (y). Values are capped at +/- lfc_cap for display.
+cap <- function(x) pmax(pmin(x, lfc_cap), -lfc_cap)
+
 p_da <- da_check %>%
-  mutate(mutant      = factor(mutant, levels = genotype_order),
+  mutate(mutant      = factor(mutant, levels = setdiff(genotype_order, "WT")),
          compartment = factor(compartment, levels = compartment_order),
-         consistent  = factor(ifelse(consistent, "yes", "no"), levels = c("no", "yes"))) %>%
-  ggplot(aes(mutant, fill = consistent)) +
-  geom_bar() +
+         DA          = factor(DA, levels = c(-1, 1)),
+         lfc_all     = cap(lfc_all),
+         lfc_clean   = cap(lfc_clean)) %>%
+  ggplot(aes(lfc_all, lfc_clean, colour = DA, shape = mutant)) +
+  geom_hline(yintercept = 0, colour = "grey80") +
+  geom_vline(xintercept = 0, colour = "grey80") +
+  geom_abline(slope = 1, intercept = 0, linetype = "dashed", colour = "grey50") +
+  geom_point(size = 1.5, alpha = 0.8) +
   facet_wrap(~ compartment) +
-  scale_fill_manual(values = c("yes" = "grey40", "no" = "grey85"),
-                    name = "Consistent vs. wild-type\nwithout Enterobacter") +
-  labs(x = NULL, y = "Differentially abundant isolates", title = "Hordeum") +
-  theme_bw() +
-  theme(axis.text.x = element_text(angle = 45, hjust = 1))
+  scale_colour_manual(values = c("-1" = "darkblue", "1" = "red"),
+                      labels = c("-1" = "Depleted", "1" = "Enriched"),
+                      name = "Differential\nabundance") +
+  scale_shape_manual(values = c(symrk = 16, ccamk = 17, nsp1 = 15, nsp2 = 18),
+                     name = "Mutant") +
+  coord_equal(xlim = c(-lfc_cap, lfc_cap), ylim = c(-lfc_cap, lfc_cap)) +
+  labs(x = expression(log[2]~"FC mutant vs. all WT"),
+       y = expression(log[2]~"FC mutant vs. WT without "*italic(Enterobacter)),
+       title = "Hordeum") +
+  theme_bw()
 print(p_da)
 
 
 # Supplementary figure ---------------------------------------------------------
-p_share_si <- p_share + facet_wrap(~ host + compartment, scales = "free_y",
-                                   nrow = 2, dir = "v")
-
-# Same text size (6 pt) for all panels, including plot titles and legends
 small_text <- theme(text = element_text(size = 6),
-                    axis.text = element_text(size = 6),
+                    axis.text = element_text(size = 6, colour = "black"),
                     strip.text = element_text(size = 6),
-                    plot.title = element_text(size = 6),
+                    plot.title = element_text(size = 6, face = "bold"),
                     legend.text = element_text(size = 6),
-                    legend.title = element_text(size = 6))
+                    legend.title = element_text(size = 6),
+                    legend.key.size = unit(0.3, "cm"),
+                    legend.margin = margin(0, 0, 0, 0))
+
+mut_labels <- c(symrk = "symrk", ccamk = "ccamk", nsp1 = "nsp1", nsp2 = "nsp2")
+
+# (A) Non-SynCom share: one strip per panel ("Lotus - Rhizosphere"), free y-axes
+p_share_si <- p_share +
+  facet_wrap(~ host + compartment, scales = "free_y", nrow = 2, dir = "v",
+             labeller = labeller(.multi_line = FALSE)) +
+  scale_x_discrete(labels = c(WT = "WT", symrk = expression(italic(symrk)),
+                              ccamk = expression(italic(ccamk)),
+                              nsp1 = expression(italic(nsp1)),
+                              nsp2 = expression(italic(nsp2)))) +
+  small_text
 p_share_si$layers[[3]]$aes_params$size <- 6 / .pt
 
-fig_si <- plot_grid(p_share_si + small_text,
-                    plot_grid(p_pcoa + small_text, p_da + small_text,
-                              ncol = 2, labels = c("B", "C"), label_size = 8),
+# (B) PCoA: no title, legends at the bottom
+p_pcoa_si <- p_pcoa +
+  scale_shape_manual(values = c("FALSE" = 16, "TRUE" = 17),
+                     labels = c("FALSE" = "no", "TRUE" = "yes"),
+                     name = expression(italic(Enterobacter))) +
+  scale_colour_manual(values = colors, name = "Genotype",
+                      labels = c(WT = "WT", symrk = expression(italic(symrk)),
+                                 ccamk = expression(italic(ccamk)),
+                                 nsp1 = expression(italic(nsp1)),
+                                 nsp2 = expression(italic(nsp2)))) +
+  labs(title = NULL) +
+  small_text +
+  theme(legend.position = "bottom", legend.box = "vertical",
+        legend.spacing.y = unit(0, "cm"))
+
+# (C) Fold-change comparison: no title, legends at the bottom
+p_da_si <- p_da +
+  scale_shape_manual(values = c(symrk = 16, ccamk = 17, nsp1 = 15, nsp2 = 18),
+                     labels = c(symrk = expression(italic(symrk)),
+                                ccamk = expression(italic(ccamk)),
+                                nsp1 = expression(italic(nsp1)),
+                                nsp2 = expression(italic(nsp2))),
+                     name = "Mutant") +
+  labs(title = NULL) +
+  small_text +
+  theme(legend.position = "bottom", legend.box = "vertical",
+        legend.spacing.y = unit(0, "cm"))
+
+# Second row: B and C side by side, aligned at the top and bottom
+row2 <- plot_grid(p_pcoa_si, p_da_si,
+                  ncol = 2, labels = c("B", "C"), label_size = 8,
+                  align = "h", axis = "tb", rel_widths = c(1, 1))
+
+fig_si <- plot_grid(p_share_si, row2,
                     ncol = 1, labels = c("A", ""), label_size = 8,
-                    rel_heights = c(1.2, 1))
-ggsave(file.path(out_dir, "Suppl_Figure_contaminants.pdf"), fig_si,
-       width = 18, height = 20, units = "cm")
+                    rel_heights = c(1, 1))
+
+ggsave(file.path(out_dir, "Suppl_Figure10_contaminants.pdf"), fig_si,
+       width = 18, height = 18, units = "cm")

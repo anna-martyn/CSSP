@@ -113,7 +113,7 @@ final_plot2 <- plot_grid(
 
 # Saving supplementary figures
 ggsave(
-  filename = "Suppl_Figure6_SynCom.pdf",
+  filename = "Suppl_Figure7_SynCom.pdf",
   plot = final_plot1,
   width = 18,
   height = 22,
@@ -121,7 +121,7 @@ ggsave(
 )
 
 ggsave(
-  filename = "Suppl_Figure7_SynCom.pdf",
+  filename = "Suppl_Figure8_SynCom.pdf",
   plot = final_plot2,
   width = 18,
   height = 20,

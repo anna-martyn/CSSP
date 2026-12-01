@@ -160,7 +160,7 @@ annotation_Hv <- annotation_Hv[Feature %in% metabolite_data_Hv$Feature]
 pathway_Hv <- merge(metabolite_data_Hv, annotation_Hv, by = "Feature")
 
 # Removing features with pathway probability less than 60%
-# pathway_Hv <- pathway_Hv[`NPC#pathway Probability` < 0.6]
+pathway_Hv <- pathway_Hv[`NPC#pathway Probability` > 0.6]
 
 # Aggregating on pathway level
 sample_names_Hv <- colnames(metabolite_data_Hv)[-1]
@@ -189,7 +189,7 @@ pathway_Hv[,
 ]
 
 # Linear regression on log-intensity for each pathway with Genotype as covariate
-pathways <- unique(pathway_Lj$Pathway)
+pathways <- unique(pathway_Hv$Pathway)
 n_ptw <- length(pathways)
 p_vals_lst <- list()
 for(i in 1:n_ptw){
@@ -211,7 +211,7 @@ p_vals_Hv <- rbindlist(p_vals_lst)
 p_vals_dt <- rbind(p_vals_Lj, p_vals_Hv)
 
 # Correcting p-values for multiple testing
-p_vals_dt[Genotype != "WT", p_adj := p.adjust(p_val)]
+p_vals_dt[Genotype != "WT", p_adj := p.adjust(p_val,method = "BH")]
 p_vals_dt[is.na(p_adj), p_adj := 1]
 p_vals_dt[, Label := ifelse(p_adj < 0.05, "*", "")]
 p_vals_dt[,

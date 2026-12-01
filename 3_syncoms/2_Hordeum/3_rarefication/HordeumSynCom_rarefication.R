@@ -1,4 +1,4 @@
-# Seup ------------------------------------------------------------------------
+# Setup ------------------------------------------------------------------------
 # Cleaning up
 options(warn = -1)
 rm(list = ls())
@@ -20,7 +20,7 @@ asv_table <- read.table(
 # Loading packages
 library(phyloseq)
 
-# Filtering low-depth samples -------------------------------------------------
+# Filtering low-depth samples --------------------------------------------------
 # Checking minimum sequencing depth ASV table
 min_depth <- min(colSums(asv_table))
 cat("Lowest sequencing depth in the dataset:", min_depth, "\n")
@@ -51,7 +51,7 @@ phs_matched <- phyloseq(otu_table(asv_table_matched, taxa_are_rows = TRUE))
 min_depth <- min(sample_sums(phs_matched))
 cat("Lowest sequencing depth in the dataset:", min_depth, "\n")
 
-# Rarefying -------------------------------------------------------------------
+# Rarefying --------------------------------------------------------------------
 # Rarefying both full ASV table and matched ASVs only
 set.seed(1673967505)
 phs_rare <- rarefy_even_depth(phs_all)

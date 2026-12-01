@@ -46,7 +46,7 @@ if(length(missing_asvs) == 0){
   print(missing_asvs)
 }
 
-# Plot ------------------------------------------------------------------------
+# Plot -------------------------------------------------------------------------
 # Converting ASV reads to relative abundances and adding order level taxonomy
 asv_table_norm <- sweep(asv_table_matched, 2, colSums(asv_table_matched), "/")
 df <- as.data.frame(asv_table_norm) %>%
@@ -168,7 +168,7 @@ saveRDS(
   file = "1_rds_files/HordeumSC_order_RA_stackedbp.rds"
 )
 
-# Order level differential abundance analysis ---------------------------------
+# Order level differential abundance analysis ----------------------------------
 df_summary$Genotype <- factor(
   df_summary$Genotype, levels = c("WT", "symrk", "ccamk", "nsp1", "nsp2")
 )

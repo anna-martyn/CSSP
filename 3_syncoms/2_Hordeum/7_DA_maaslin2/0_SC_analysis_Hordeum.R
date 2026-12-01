@@ -1,6 +1,4 @@
-## Original script by Ib Thorsgaard Jensen (Aalborg University), modified and extended by Anna Martyn (amartyn@mpipz.mpg.de)
-
-# Seup ------------------------------------------------------------------------
+# Setup ------------------------------------------------------------------------
 # Cleaning up
 options(warn = -1)
 rm(list = ls())

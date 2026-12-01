@@ -349,7 +349,7 @@ resid_plot <- ggpubr::ggarrange(
 )
 
 ggsave(
-  "../9_final_figures/Suppl_Figure_X_tobit_resid.pdf",
+  "../9_final_figures/Suppl_Figure_12_tobit_resid.pdf",
   resid_plot,
   width = 160,
   height = 90,

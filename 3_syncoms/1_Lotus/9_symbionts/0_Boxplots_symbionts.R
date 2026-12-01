@@ -1,4 +1,4 @@
-# Seup ------------------------------------------------------------------------
+# Setup ------------------------------------------------------------------------
 # Cleaning up
 options(warn = -1)
 rm(list = ls())
@@ -101,7 +101,7 @@ main_theme <- theme(
   text = element_text(family = "sans", size = 6, color = "black")
 )
 
-# Hypothesis testing ----------------------------------------------------------
+# Hypothesis testing -----------------------------------------------------------
 # ANOVA and Tukey HSD for each ASVid-compartment combination
 df_letters <- list()
 df_anova <- list()
@@ -155,7 +155,7 @@ for(comp in unique(df.long_symbionts$Compartment)){
 df_letters <- bind_rows(df_letters)
 df_anova <- bind_rows(df_anova)
 
-# Plot ------------------------------------------------------------------------
+# Plot -------------------------------------------------------------------------
 # y positions for letters and asterisks
 y_positions <- df.long_symbionts %>%
   group_by(Compartment, ASVid) %>%

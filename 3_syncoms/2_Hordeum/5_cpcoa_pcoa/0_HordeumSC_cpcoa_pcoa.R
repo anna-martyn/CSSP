@@ -1,4 +1,4 @@
-# Seup ------------------------------------------------------------------------
+# Setup ------------------------------------------------------------------------
 # Cleaning up
 options(warn = -1)
 rm(list = ls())
@@ -58,7 +58,7 @@ main_theme <- theme(
   plot.title = element_text(size = 6, hjust = 0.9)
 )
 
-# CPCoA and PCoA --------------------------------------------------------------
+# CPCoA and PCoA ---------------------------------------------------------------
 # Function for CPCoA and PCoA plots
 run_beta_diversity <- function(asv_table, table_name) {
   # Relative abundances

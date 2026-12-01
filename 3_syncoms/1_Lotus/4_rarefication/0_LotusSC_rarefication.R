@@ -21,7 +21,7 @@ asv_table <- read.table(
 # Phyloseq object
 phs <- phyloseq(otu_table(asv_table, taxa_are_rows = TRUE))
 
-# Filtering low-depth samples -------------------------------------------------
+# Filtering low-depth samples --------------------------------------------------
 # Checking minimum sequencing depth ASV table
 min_depth <- min(sample_sums(phs))
 cat("Lowest sequencing depth in the dataset:", min_depth, "\n")
@@ -36,7 +36,7 @@ min_depth <- min(sample_sums(phs_filt))
 cat("Lowest sequencing depth in the dataset:", min_depth, "\n")
 # Minimum sequencing depth is still >5000, so no filtering required
 
-# Rarefying -------------------------------------------------------------------
+# Rarefying --------------------------------------------------------------------
 # Rarefying full and filtered ASV tables
 set.seed(1673967505)
 phs_rare <- rarefy_even_depth(phs)

@@ -1,4 +1,4 @@
-# Seup ------------------------------------------------------------------------
+# Setup ------------------------------------------------------------------------
 # Cleaning up
 options(warn = -1)
 rm(list = ls())
@@ -31,7 +31,7 @@ colors <- c(
   "nsp1"="#C0E4EF", "nsp2"="#6EA6CD"
 )
 
-# Hypothesis tests ------------------------------------------------------------
+# Hypothesis tests -------------------------------------------------------------
 # Hypothesis testing with ANOVA and TukeyHSD
 aov_res <- aov(Fresh_weight ~ Genotype, data = weight)
 tukey <- TukeyHSD(aov_res)
@@ -59,7 +59,7 @@ weight_summary <- weight %>%
   summarise(y_pos = max(Fresh_weight, na.rm = TRUE), .groups = "drop") %>%
   left_join(letters_df, by = "Genotype")
 
-# Plot ------------------------------------------------------------------------
+# Plot -------------------------------------------------------------------------
 # Setting dummy points for plot limits
 upper_limit <- max(weight$Fresh_weight, na.rm = TRUE) * 1.2
 

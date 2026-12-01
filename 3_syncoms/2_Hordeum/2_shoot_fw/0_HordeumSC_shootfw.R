@@ -1,4 +1,4 @@
-# Seup ------------------------------------------------------------------------
+# Setup ------------------------------------------------------------------------
 # Cleaning up
 options(warn = -1)
 rm(list = ls())
@@ -30,7 +30,7 @@ weight$Genotype <- factor(
   levels = c("WT", "symrk", "ccamk", "nsp1", "nsp2")
 )
 
-# Hypothesis testing ----------------------------------------------------------
+# Hypothesis testing -----------------------------------------------------------
 # ANOVA and TukeyHSD
 aov_res <- aov(Fresh_weight ~ Genotype, data = weight)
 tukey <- TukeyHSD(aov_res)
@@ -48,7 +48,7 @@ asterisk <- case_when(
   TRUE ~ NA_character_
 )
 
-# Plot ------------------------------------------------------------------------
+# Plot -------------------------------------------------------------------------
 # Summary for plotting letters
 weight_summary <- weight %>%
   group_by(Genotype) %>%

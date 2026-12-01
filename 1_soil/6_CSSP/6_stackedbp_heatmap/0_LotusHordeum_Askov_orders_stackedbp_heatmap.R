@@ -156,7 +156,7 @@ asv_table_RA_long <- bind_rows(
   hordeum_asv_table_RA_long
 )
 
-# Stacked barplot -------------------------------------------------------------
+# Stacked barplot --------------------------------------------------------------
 # Aggregating long-form ASV table at order-level
 order_table_RA_long <- asv_table_RA_long %>%
   group_by(sampleID, Plant, Compartment, Soil, Genotype, Order) %>%
@@ -260,7 +260,7 @@ saveRDS(
   file = "1_rds_files/LotusHordeum_Askov_stackedbp_top20_meanRA.rds"
 )
 
-# Heatmap - soil effects ------------------------------------------------------
+# Heatmap - soil effects -------------------------------------------------------
 # Remvoing 'Other' and 'unknown' orders and setting factor levels
 order_table_means <- order_table_RA_long %>%
   filter(!(Order %in% c("Other", "Unknown"))) %>%

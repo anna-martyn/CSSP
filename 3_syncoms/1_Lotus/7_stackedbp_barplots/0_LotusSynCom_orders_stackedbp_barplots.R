@@ -1,4 +1,4 @@
-# Seup ------------------------------------------------------------------------
+# Setup ------------------------------------------------------------------------
 # Cleaning up
 options(warn = -1)
 rm(list = ls())
@@ -180,7 +180,7 @@ ggsave(
 )
 saveRDS(object = bar_plot, file = "1_rds_files/LotusSC_order_RA_stackedbp.rds")
 
-# Order level comparisons with Maaslin2 ---------------------------------------
+# Order level comparisons with Maaslin2 ----------------------------------------
 df_summary$Genotype <- factor(
   df_summary$Genotype,
   levels = c("WT", "symrk", "ccamk", "nsp1", "nsp2")

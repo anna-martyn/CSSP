@@ -225,7 +225,7 @@ ggsave(
   units = "cm"
 )
 ggsave(
-  filename = "Suppl_Figure_X_Rarefaction_curves.pdf",
+  filename = "Suppl_Figure_11_Rarefaction_curves.pdf",
   plot = rare_plot_zoom,
   width = 18,
   height = 14,

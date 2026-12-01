@@ -45,7 +45,7 @@ dir.create(out_dir, showWarnings = FALSE)
 spike_ids    <- c("85fa8bb918a926d97659d9b64ca6fedd")
 spike_copies <- 1e4
 
-# Symbiont/nodule-ASV definition ----------------------------------------------------------
+# Symbiont/nodule-ASV definition -----------------------------------------------
 # To compare commensal levels, we need to define which ASVs are symbionts/nodule-ASVs.
 # We use two definitions:
 # 1) ASVs of the order Rhizobiales with a mean relative abundance (RA) of min. 1%
@@ -319,7 +319,7 @@ write_tsv(nodule_asv_check, file.path(out_dir, "Nodule_asvs_RA_by_compartment.ts
 
 nodule_asv_check %>% as.data.frame() %>% print(row.names = FALSE)
 
-# Symbiont/nodule-ASV definitions ---------------------------------------------------------
+# Symbiont/nodule-ASV definitions ----------------------------------------------
 # We use two definitions of symbionts/nodule-ASVs (= non-commensal ASVs):
 
 # 1) "rhizobiales" -> All Rhizobiales ASVs with min. mean RA in wild-type nodules.
