@@ -254,7 +254,6 @@ analyse_species <- function(metabolite_data, design, annotation, species) {
   design_df <- dat$design
 
   ### Tobit model (identical to 0_genotype_effects.R) ----
-  set.seed(1793694715)
   tobit_fit <- Tobit_model2(
     metabolites = metabolites,
     meta_data = design_df,
@@ -349,10 +348,10 @@ analyse_species <- function(metabolite_data, design, annotation, species) {
 
 # Running analyses ------------------------------------------------------------
 comp_Lj <- analyse_species(
-  metabolite_data_Lj,
-  design_Lj,
-  annotation_Lj,
-  "Lotus"
+  metabolite_data = metabolite_data_Lj,
+  design = design_Lj,
+  annotation = annotation_Lj,
+  species = "Lotus"
 )
 comp_Hv <- analyse_species(
   metabolite_data_Hv,
