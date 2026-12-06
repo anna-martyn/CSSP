@@ -91,7 +91,7 @@ p_sig <- ggplot(df_ord, aes(x = Order, y = mean_RA, fill = Genotype)) +
   scale_y_continuous(expand = expansion(mult = c(0, 0.05))) +
   labs(x = "", y = "Relative Abundance", fill = "Genotype") +
   main_theme +
-  force_panelsizes(cols = c(5, 4, 2), rows = 1) +
+  force_panelsizes(cols = c(5, 4, 4), rows = 1) +
   # force_panelsizes(cols = c(5, 4, 8, 5), rows = 1) +
   theme(
     axis.text.x = element_text(angle = 45, hjust = 1),

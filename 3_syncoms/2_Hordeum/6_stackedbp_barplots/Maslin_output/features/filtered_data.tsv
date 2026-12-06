@@ -1,7 +1,6 @@
 feature	Bacillales	Burkholderiales	Caulobacterales	Corynebacteriales	Enterobacterales	Micrococcales	Propionibacteriales	Pseudomonadales	Rhizobiales	Rhodobacterales	Rhodospirillales	Sphingobacteriales	Sphingomonadales	Xanthomonadales
 Hv_WT_HvSC_only_endo_1	23	33006	9653	11	12165	205	18	19868	15729	69	108	58751	1018	6045
 Hv_WT_HvSC_only_endo_2	0	20832	3390	0	3088	320	10	3426	6753	78	33	10064	581	2252
-Hv_WT_HvSC_only_endo_3	6	13171	1083	4	175	152	6	565	7146	21	50	7604	185	1087
 Hv_symrk_HvSC_only_endo_1	0	34725	5260	0	1374	340	8	3142	13063	48	31	24760	316	2112
 Hv_symrk_HvSC_only_endo_2	0	12379	3826	0	353	64	0	1001	3044	9	12	24755	41	589
 Hv_symrk_HvSC_only_endo_3	0	27612	3794	5	1441	522	7	2483	10090	42	42	31457	176	2150
