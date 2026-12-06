@@ -19,7 +19,7 @@ for(pk in pkg){
 asv_table <- fread(
   "../3_rarefication/1_tables/HordeumSC_rfd_nocontaminants.txt"
 )
-design <- fread("../1_data/HordeumSC_metadata.txt")
+design <- fread("../1_data/HordeumSC_metadata.txt", drop = 4:6)
 
 # Computing alpha diversity
 div <- diversity(asv_table[,-1], MARGIN = 2)

@@ -209,22 +209,26 @@ for(i in 1:2){
   # Summarising results
   res_sub <- order_test_sub$results
   res_sub <- res_sub[res_sub$qval<0.05, c("feature", "value")]
-  colnames(res_sub) <- c("Order", "Genotype")
-  res_sub$Sig <- "*"
-  res_sub$Compartment <- current_compartment
+  if (nrow(res_sub) == 0) {
+    summary_list[[i]] <- data.frame()
+  } else {
+    colnames(res_sub) <- c("Order", "Genotype")
+    res_sub$Sig <- "*"
+    res_sub$Compartment <- current_compartment
 
-  # Adding DAA results to long form summary table
-  df_ord_sub <- df_summary[df_summary$Compartment == current_compartment, ]
-  df_ord_sub <- merge(
-    df_ord_sub,
-    res_sub,
-    all.x = TRUE,
-    by = c("Order", "Compartment", "Genotype")
-  )
-  df_ord_sub$Sig[is.na(df_ord_sub$Sig)] <- ""
-  sub_sig_ord <- unique(df_ord_sub$Order[df_ord_sub$Sig == "*"])
-  df_ord_sub <- df_ord_sub[df_ord_sub$Order %in% sub_sig_ord, ]
-  summary_list[[i]] <- df_ord_sub
+    # Adding DAA results to long form summary table
+    df_ord_sub <- df_summary[df_summary$Compartment == current_compartment, ]
+    df_ord_sub <- merge(
+      df_ord_sub,
+      res_sub,
+      all.x = TRUE,
+      by = c("Order", "Compartment", "Genotype")
+    )
+    df_ord_sub$Sig[is.na(df_ord_sub$Sig)] <- ""
+    sub_sig_ord <- unique(df_ord_sub$Order[df_ord_sub$Sig == "*"])
+    df_ord_sub <- df_ord_sub[df_ord_sub$Order %in% sub_sig_ord, ]
+    summary_list[[i]] <- df_ord_sub
+  }
 }
 
 df_ord <- rbind(summary_list[[1]], summary_list[[2]])

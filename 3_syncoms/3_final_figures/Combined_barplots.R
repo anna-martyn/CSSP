@@ -72,7 +72,7 @@ p_sig <- ggplot(df_ord, aes(x = Order, y = mean_RA, fill = Genotype)) +
     data = df_ord,
     aes(
       x = Order,
-      y = mean_RA + 1.96 * se + 0.015,
+      y = mean_RA + 1.96 * se * 1.2,
       label = Sig,
       fill = Genotype
     ),
@@ -85,13 +85,14 @@ p_sig <- ggplot(df_ord, aes(x = Order, y = mean_RA, fill = Genotype)) +
     vars(Host, Compartment),
     strip = strip_nested(),
     nrow = 1,
-    scales = "free_x"
+    scales = "free"
   ) +
   scale_fill_manual(values = colors_geno, labels = genotype_labels_legend) +
   scale_y_continuous(expand = expansion(mult = c(0, 0.05))) +
   labs(x = "", y = "Relative Abundance", fill = "Genotype") +
   main_theme +
-  force_panelsizes(cols = c(5, 4, 8, 5), rows = 1) +
+  force_panelsizes(cols = c(5, 4, 2), rows = 1) +
+  # force_panelsizes(cols = c(5, 4, 8, 5), rows = 1) +
   theme(
     axis.text.x = element_text(angle = 45, hjust = 1),
     legend.text = element_markdown(),

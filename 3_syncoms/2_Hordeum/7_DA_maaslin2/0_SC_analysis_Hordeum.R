@@ -15,7 +15,9 @@ pkg <- c(
   "patchwork",
   "Maaslin2"
 )
-for(pk in pkg) library(pk, character.only = TRUE)
+for (pk in pkg) {
+  library(pk, character.only = TRUE)
+}
 
 # Setting working directory
 setwd(dirname(rstudioapi::getActiveDocumentContext()$path))
@@ -97,7 +99,7 @@ da_sz_rhizo <- Structural_zeros3(
   group = "Genotype",
   ref = "WT",
   min_reads = 20,
-  min_present_reps = 2
+  min_present_reps = 3
 )
 
 # Root
@@ -107,7 +109,7 @@ da_sz_root <- Structural_zeros3(
   group = "Genotype",
   ref = "WT",
   min_reads = 20,
-  min_present_reps = 2
+  min_present_reps = 3
 )
 
 # Differential abundance analysis ----------------------------------------------
