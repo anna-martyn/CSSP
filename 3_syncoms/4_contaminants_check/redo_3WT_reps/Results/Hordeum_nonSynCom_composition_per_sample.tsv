@@ -1,0 +1,372 @@
+sample_id	genotype	compartment	feature	pct	rep
+Hv_WT_HvSC_only_endo_1	WT	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	1
+Hv_WT_HvSC_only_endo_1	WT	Root	6196771f6564776cee7fed661af7468a	0.784885144732331	1
+Hv_WT_HvSC_only_endo_1	WT	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	1
+Hv_WT_HvSC_only_endo_1	WT	Root	Other non-SynCom	1.5471175980800311	1
+Hv_WT_HvSC_only_endo_1	WT	Root	a12b45349336a13ca6916ef5e121ed78	0.38570798844100507	1
+Hv_WT_HvSC_only_endo_1	WT	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	1.3640593622961257	1
+Hv_WT_HvSC_only_endo_1	WT	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	1
+Hv_WT_HvSC_only_endo_2	WT	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	2
+Hv_WT_HvSC_only_endo_2	WT	Root	6196771f6564776cee7fed661af7468a	0.9474916009210675	2
+Hv_WT_HvSC_only_endo_2	WT	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	2
+Hv_WT_HvSC_only_endo_2	WT	Root	Other non-SynCom	1.5873315465629831	2
+Hv_WT_HvSC_only_endo_2	WT	Root	a12b45349336a13ca6916ef5e121ed78	0.4963950020761768	2
+Hv_WT_HvSC_only_endo_2	WT	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	1.0362009739156695	2
+Hv_WT_HvSC_only_endo_2	WT	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	2
+Hv_WT_HvSC_only_endo_3	WT	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	2.3095117867488772	3
+Hv_WT_HvSC_only_endo_3	WT	Root	6196771f6564776cee7fed661af7468a	2.131448162223935	3
+Hv_WT_HvSC_only_endo_3	WT	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	7.380338586653201	3
+Hv_WT_HvSC_only_endo_3	WT	Root	Other non-SynCom	2.2350971376936783	3
+Hv_WT_HvSC_only_endo_3	WT	Root	a12b45349336a13ca6916ef5e121ed78	0.3694155792383129	3
+Hv_WT_HvSC_only_endo_3	WT	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	1.9852765301512212	3
+Hv_WT_HvSC_only_endo_3	WT	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0.5235602094240838	3
+Hv_WT_HvSC_only_rhizo_1	WT	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	1
+Hv_WT_HvSC_only_rhizo_1	WT	Rhizosphere	6196771f6564776cee7fed661af7468a	0.5177788344692767	1
+Hv_WT_HvSC_only_rhizo_1	WT	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	1
+Hv_WT_HvSC_only_rhizo_1	WT	Rhizosphere	Other non-SynCom	3.550483436360755	1
+Hv_WT_HvSC_only_rhizo_1	WT	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0	1
+Hv_WT_HvSC_only_rhizo_1	WT	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0	1
+Hv_WT_HvSC_only_rhizo_1	WT	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	1
+Hv_WT_HvSC_only_rhizo_2	WT	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	2
+Hv_WT_HvSC_only_rhizo_2	WT	Rhizosphere	6196771f6564776cee7fed661af7468a	0.6787040594186196	2
+Hv_WT_HvSC_only_rhizo_2	WT	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	2
+Hv_WT_HvSC_only_rhizo_2	WT	Rhizosphere	Other non-SynCom	2.7340248431297254	2
+Hv_WT_HvSC_only_rhizo_2	WT	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0	2
+Hv_WT_HvSC_only_rhizo_2	WT	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0.006402868485081316	2
+Hv_WT_HvSC_only_rhizo_2	WT	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	2
+Hv_WT_HvSC_only_rhizo_3	WT	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	7.858610768598438	3
+Hv_WT_HvSC_only_rhizo_3	WT	Rhizosphere	6196771f6564776cee7fed661af7468a	0.7973695026715989	3
+Hv_WT_HvSC_only_rhizo_3	WT	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	25.244554048499793	3
+Hv_WT_HvSC_only_rhizo_3	WT	Rhizosphere	Other non-SynCom	2.704480065762436	3
+Hv_WT_HvSC_only_rhizo_3	WT	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0	3
+Hv_WT_HvSC_only_rhizo_3	WT	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0	3
+Hv_WT_HvSC_only_rhizo_3	WT	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	4.948623099054665	3
+Hv_ccamk_HvSC_only_endo_1	ccamk	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	1
+Hv_ccamk_HvSC_only_endo_1	ccamk	Root	6196771f6564776cee7fed661af7468a	1.159649469592146	1
+Hv_ccamk_HvSC_only_endo_1	ccamk	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	1
+Hv_ccamk_HvSC_only_endo_1	ccamk	Root	Other non-SynCom	1.8317190485603212	1
+Hv_ccamk_HvSC_only_endo_1	ccamk	Root	a12b45349336a13ca6916ef5e121ed78	0.8697371021941095	1
+Hv_ccamk_HvSC_only_endo_1	ccamk	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	2.3996837319628384	1
+Hv_ccamk_HvSC_only_endo_1	ccamk	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	1
+Hv_ccamk_HvSC_only_endo_2	ccamk	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	2
+Hv_ccamk_HvSC_only_endo_2	ccamk	Root	6196771f6564776cee7fed661af7468a	2.415479572005211	2
+Hv_ccamk_HvSC_only_endo_2	ccamk	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	2
+Hv_ccamk_HvSC_only_endo_2	ccamk	Root	Other non-SynCom	2.8725199154261785	2
+Hv_ccamk_HvSC_only_endo_2	ccamk	Root	a12b45349336a13ca6916ef5e121ed78	0.8265168827285736	2
+Hv_ccamk_HvSC_only_endo_2	ccamk	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	1.9563035260448924	2
+Hv_ccamk_HvSC_only_endo_2	ccamk	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	2
+Hv_ccamk_HvSC_only_endo_3	ccamk	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	3
+Hv_ccamk_HvSC_only_endo_3	ccamk	Root	6196771f6564776cee7fed661af7468a	0.7763091852099716	3
+Hv_ccamk_HvSC_only_endo_3	ccamk	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	3
+Hv_ccamk_HvSC_only_endo_3	ccamk	Root	Other non-SynCom	1.7316379454575885	3
+Hv_ccamk_HvSC_only_endo_3	ccamk	Root	a12b45349336a13ca6916ef5e121ed78	2.0980424962355695	3
+Hv_ccamk_HvSC_only_endo_3	ccamk	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	1.9374268027438515	3
+Hv_ccamk_HvSC_only_endo_3	ccamk	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	3
+Hv_ccamk_HvSC_only_endo_4	ccamk	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	4
+Hv_ccamk_HvSC_only_endo_4	ccamk	Root	6196771f6564776cee7fed661af7468a	0.4699199586883553	4
+Hv_ccamk_HvSC_only_endo_4	ccamk	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	4
+Hv_ccamk_HvSC_only_endo_4	ccamk	Root	Other non-SynCom	2.2179189258972363	4
+Hv_ccamk_HvSC_only_endo_4	ccamk	Root	a12b45349336a13ca6916ef5e121ed78	1.675703588949135	4
+Hv_ccamk_HvSC_only_endo_4	ccamk	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	1.404595920475084	4
+Hv_ccamk_HvSC_only_endo_4	ccamk	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	4
+Hv_ccamk_HvSC_only_endo_5	ccamk	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	5
+Hv_ccamk_HvSC_only_endo_5	ccamk	Root	6196771f6564776cee7fed661af7468a	0.6258228578642667	5
+Hv_ccamk_HvSC_only_endo_5	ccamk	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	5
+Hv_ccamk_HvSC_only_endo_5	ccamk	Root	Other non-SynCom	1.6736703518675498	5
+Hv_ccamk_HvSC_only_endo_5	ccamk	Root	a12b45349336a13ca6916ef5e121ed78	1.0640792107778598	5
+Hv_ccamk_HvSC_only_endo_5	ccamk	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	0.6366440023806518	5
+Hv_ccamk_HvSC_only_endo_5	ccamk	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	5
+Hv_ccamk_HvSC_only_endo_6	ccamk	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	6
+Hv_ccamk_HvSC_only_endo_6	ccamk	Root	6196771f6564776cee7fed661af7468a	0.8178213459632118	6
+Hv_ccamk_HvSC_only_endo_6	ccamk	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	6
+Hv_ccamk_HvSC_only_endo_6	ccamk	Root	Other non-SynCom	1.8476704482872555	6
+Hv_ccamk_HvSC_only_endo_6	ccamk	Root	a12b45349336a13ca6916ef5e121ed78	1.599845797995374	6
+Hv_ccamk_HvSC_only_endo_6	ccamk	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	1.3768036127326797	6
+Hv_ccamk_HvSC_only_endo_6	ccamk	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	6
+Hv_ccamk_HvSC_only_rhizo_2	ccamk	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	2
+Hv_ccamk_HvSC_only_rhizo_2	ccamk	Rhizosphere	6196771f6564776cee7fed661af7468a	2.524940066506844	2
+Hv_ccamk_HvSC_only_rhizo_2	ccamk	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	2
+Hv_ccamk_HvSC_only_rhizo_2	ccamk	Rhizosphere	Other non-SynCom	5.1426803804810115	2
+Hv_ccamk_HvSC_only_rhizo_2	ccamk	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0.02706673884463692	2
+Hv_ccamk_HvSC_only_rhizo_2	ccamk	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0	2
+Hv_ccamk_HvSC_only_rhizo_2	ccamk	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	2
+Hv_ccamk_HvSC_only_rhizo_3	ccamk	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	3
+Hv_ccamk_HvSC_only_rhizo_3	ccamk	Rhizosphere	6196771f6564776cee7fed661af7468a	2.2365786391627944	3
+Hv_ccamk_HvSC_only_rhizo_3	ccamk	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	3
+Hv_ccamk_HvSC_only_rhizo_3	ccamk	Rhizosphere	Other non-SynCom	4.34092712229401	3
+Hv_ccamk_HvSC_only_rhizo_3	ccamk	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0	3
+Hv_ccamk_HvSC_only_rhizo_3	ccamk	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0.034002040122407345	3
+Hv_ccamk_HvSC_only_rhizo_3	ccamk	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	3
+Hv_ccamk_HvSC_only_rhizo_4	ccamk	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	4
+Hv_ccamk_HvSC_only_rhizo_4	ccamk	Rhizosphere	6196771f6564776cee7fed661af7468a	1.1809609339919174	4
+Hv_ccamk_HvSC_only_rhizo_4	ccamk	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	4
+Hv_ccamk_HvSC_only_rhizo_4	ccamk	Rhizosphere	Other non-SynCom	2.869330938482263	4
+Hv_ccamk_HvSC_only_rhizo_4	ccamk	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0.0224517287831163	4
+Hv_ccamk_HvSC_only_rhizo_4	ccamk	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0	4
+Hv_ccamk_HvSC_only_rhizo_4	ccamk	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	4
+Hv_ccamk_HvSC_only_rhizo_5	ccamk	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	5
+Hv_ccamk_HvSC_only_rhizo_5	ccamk	Rhizosphere	6196771f6564776cee7fed661af7468a	1.0581679293719868	5
+Hv_ccamk_HvSC_only_rhizo_5	ccamk	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	5
+Hv_ccamk_HvSC_only_rhizo_5	ccamk	Rhizosphere	Other non-SynCom	3.2997307620061367	5
+Hv_ccamk_HvSC_only_rhizo_5	ccamk	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0.05009078955607038	5
+Hv_ccamk_HvSC_only_rhizo_5	ccamk	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0	5
+Hv_ccamk_HvSC_only_rhizo_5	ccamk	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	5
+Hv_ccamk_HvSC_only_rhizo_6	ccamk	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	6
+Hv_ccamk_HvSC_only_rhizo_6	ccamk	Rhizosphere	6196771f6564776cee7fed661af7468a	1.2836301629405078	6
+Hv_ccamk_HvSC_only_rhizo_6	ccamk	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	6
+Hv_ccamk_HvSC_only_rhizo_6	ccamk	Rhizosphere	Other non-SynCom	3.0267146646456986	6
+Hv_ccamk_HvSC_only_rhizo_6	ccamk	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0	6
+Hv_ccamk_HvSC_only_rhizo_6	ccamk	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0	6
+Hv_ccamk_HvSC_only_rhizo_6	ccamk	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	6
+Hv_nsp1_HvSC_only_endo_1	nsp1	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	1
+Hv_nsp1_HvSC_only_endo_1	nsp1	Root	6196771f6564776cee7fed661af7468a	0.6211180124223602	1
+Hv_nsp1_HvSC_only_endo_1	nsp1	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	1
+Hv_nsp1_HvSC_only_endo_1	nsp1	Root	Other non-SynCom	1.7164228945435116	1
+Hv_nsp1_HvSC_only_endo_1	nsp1	Root	a12b45349336a13ca6916ef5e121ed78	0.6901311249137336	1
+Hv_nsp1_HvSC_only_endo_1	nsp1	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	1.7698524009884458	1
+Hv_nsp1_HvSC_only_endo_1	nsp1	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	1
+Hv_nsp1_HvSC_only_endo_2	nsp1	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	2
+Hv_nsp1_HvSC_only_endo_2	nsp1	Root	6196771f6564776cee7fed661af7468a	1.1204745539287229	2
+Hv_nsp1_HvSC_only_endo_2	nsp1	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	2
+Hv_nsp1_HvSC_only_endo_2	nsp1	Root	Other non-SynCom	2.1138364483781373	2
+Hv_nsp1_HvSC_only_endo_2	nsp1	Root	a12b45349336a13ca6916ef5e121ed78	0.9917926023570767	2
+Hv_nsp1_HvSC_only_endo_2	nsp1	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	1.4311943882114777	2
+Hv_nsp1_HvSC_only_endo_2	nsp1	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	2
+Hv_nsp1_HvSC_only_endo_3	nsp1	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	3
+Hv_nsp1_HvSC_only_endo_3	nsp1	Root	6196771f6564776cee7fed661af7468a	0.6893207976727518	3
+Hv_nsp1_HvSC_only_endo_3	nsp1	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	3
+Hv_nsp1_HvSC_only_endo_3	nsp1	Root	Other non-SynCom	1.6316033559593572	3
+Hv_nsp1_HvSC_only_endo_3	nsp1	Root	a12b45349336a13ca6916ef5e121ed78	1.3449133605969898	3
+Hv_nsp1_HvSC_only_endo_3	nsp1	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	2.3230321683038913	3
+Hv_nsp1_HvSC_only_endo_3	nsp1	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	3
+Hv_nsp1_HvSC_only_endo_4	nsp1	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	4
+Hv_nsp1_HvSC_only_endo_4	nsp1	Root	6196771f6564776cee7fed661af7468a	0.7229076358786262	4
+Hv_nsp1_HvSC_only_endo_4	nsp1	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	4
+Hv_nsp1_HvSC_only_endo_4	nsp1	Root	Other non-SynCom	2.1127042347449145	4
+Hv_nsp1_HvSC_only_endo_4	nsp1	Root	a12b45349336a13ca6916ef5e121ed78	1.005668556185395	4
+Hv_nsp1_HvSC_only_endo_4	nsp1	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	1.9873291097032344	4
+Hv_nsp1_HvSC_only_endo_4	nsp1	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	4
+Hv_nsp1_HvSC_only_endo_5	nsp1	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	5
+Hv_nsp1_HvSC_only_endo_5	nsp1	Root	6196771f6564776cee7fed661af7468a	0.7033074458263183	5
+Hv_nsp1_HvSC_only_endo_5	nsp1	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	5
+Hv_nsp1_HvSC_only_endo_5	nsp1	Root	Other non-SynCom	1.9456362352685597	5
+Hv_nsp1_HvSC_only_endo_5	nsp1	Root	a12b45349336a13ca6916ef5e121ed78	1.985010590343779	5
+Hv_nsp1_HvSC_only_endo_5	nsp1	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	2.927279639385217	5
+Hv_nsp1_HvSC_only_endo_5	nsp1	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	5
+Hv_nsp1_HvSC_only_endo_6	nsp1	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	6
+Hv_nsp1_HvSC_only_endo_6	nsp1	Root	6196771f6564776cee7fed661af7468a	0.9022767919940518	6
+Hv_nsp1_HvSC_only_endo_6	nsp1	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	6
+Hv_nsp1_HvSC_only_endo_6	nsp1	Root	Other non-SynCom	3.219259289030002	6
+Hv_nsp1_HvSC_only_endo_6	nsp1	Root	a12b45349336a13ca6916ef5e121ed78	3.9165645158049154	6
+Hv_nsp1_HvSC_only_endo_6	nsp1	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	2.7329542029218494	6
+Hv_nsp1_HvSC_only_endo_6	nsp1	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	6
+Hv_nsp1_HvSC_only_rhizo_1	nsp1	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	1
+Hv_nsp1_HvSC_only_rhizo_1	nsp1	Rhizosphere	6196771f6564776cee7fed661af7468a	0.607074569789675	1
+Hv_nsp1_HvSC_only_rhizo_1	nsp1	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	1
+Hv_nsp1_HvSC_only_rhizo_1	nsp1	Rhizosphere	Other non-SynCom	3.3795411089866123	1
+Hv_nsp1_HvSC_only_rhizo_1	nsp1	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0	1
+Hv_nsp1_HvSC_only_rhizo_1	nsp1	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0	1
+Hv_nsp1_HvSC_only_rhizo_1	nsp1	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	1
+Hv_nsp1_HvSC_only_rhizo_2	nsp1	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	2
+Hv_nsp1_HvSC_only_rhizo_2	nsp1	Rhizosphere	6196771f6564776cee7fed661af7468a	0.42299617142151413	2
+Hv_nsp1_HvSC_only_rhizo_2	nsp1	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	2
+Hv_nsp1_HvSC_only_rhizo_2	nsp1	Rhizosphere	Other non-SynCom	2.791157218722982	2
+Hv_nsp1_HvSC_only_rhizo_2	nsp1	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0	2
+Hv_nsp1_HvSC_only_rhizo_2	nsp1	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0.015437816475237742	2
+Hv_nsp1_HvSC_only_rhizo_2	nsp1	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	2
+Hv_nsp1_HvSC_only_rhizo_3	nsp1	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	3
+Hv_nsp1_HvSC_only_rhizo_3	nsp1	Rhizosphere	6196771f6564776cee7fed661af7468a	0.7580597078488991	3
+Hv_nsp1_HvSC_only_rhizo_3	nsp1	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	3
+Hv_nsp1_HvSC_only_rhizo_3	nsp1	Rhizosphere	Other non-SynCom	3.2920233380179713	3
+Hv_nsp1_HvSC_only_rhizo_3	nsp1	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0.029811336825518505	3
+Hv_nsp1_HvSC_only_rhizo_3	nsp1	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0	3
+Hv_nsp1_HvSC_only_rhizo_3	nsp1	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	3
+Hv_nsp1_HvSC_only_rhizo_4	nsp1	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	4
+Hv_nsp1_HvSC_only_rhizo_4	nsp1	Rhizosphere	6196771f6564776cee7fed661af7468a	0.6229442838632513	4
+Hv_nsp1_HvSC_only_rhizo_4	nsp1	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	4
+Hv_nsp1_HvSC_only_rhizo_4	nsp1	Rhizosphere	Other non-SynCom	3.80743546297219	4
+Hv_nsp1_HvSC_only_rhizo_4	nsp1	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0	4
+Hv_nsp1_HvSC_only_rhizo_4	nsp1	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0.02990132562543606	4
+Hv_nsp1_HvSC_only_rhizo_4	nsp1	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	4
+Hv_nsp1_HvSC_only_rhizo_5	nsp1	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	5
+Hv_nsp1_HvSC_only_rhizo_5	nsp1	Rhizosphere	6196771f6564776cee7fed661af7468a	0.8510097802616537	5
+Hv_nsp1_HvSC_only_rhizo_5	nsp1	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	5
+Hv_nsp1_HvSC_only_rhizo_5	nsp1	Rhizosphere	Other non-SynCom	3.842245649688812	5
+Hv_nsp1_HvSC_only_rhizo_5	nsp1	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0	5
+Hv_nsp1_HvSC_only_rhizo_5	nsp1	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0.025403277022735933	5
+Hv_nsp1_HvSC_only_rhizo_5	nsp1	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	5
+Hv_nsp1_HvSC_only_rhizo_6	nsp1	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	6
+Hv_nsp1_HvSC_only_rhizo_6	nsp1	Rhizosphere	6196771f6564776cee7fed661af7468a	0.5652272213429799	6
+Hv_nsp1_HvSC_only_rhizo_6	nsp1	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	6
+Hv_nsp1_HvSC_only_rhizo_6	nsp1	Rhizosphere	Other non-SynCom	3.8096314718516866	6
+Hv_nsp1_HvSC_only_rhizo_6	nsp1	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0	6
+Hv_nsp1_HvSC_only_rhizo_6	nsp1	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0	6
+Hv_nsp1_HvSC_only_rhizo_6	nsp1	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	6
+Hv_nsp2_HvSC_only_endo_1	nsp2	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	1
+Hv_nsp2_HvSC_only_endo_1	nsp2	Root	6196771f6564776cee7fed661af7468a	1.7244611059044048	1
+Hv_nsp2_HvSC_only_endo_1	nsp2	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0.06158789663944303	1
+Hv_nsp2_HvSC_only_endo_1	nsp2	Root	Other non-SynCom	2.570625251037623	1
+Hv_nsp2_HvSC_only_endo_1	nsp2	Root	a12b45349336a13ca6916ef5e121ed78	3.2721917257999733	1
+Hv_nsp2_HvSC_only_endo_1	nsp2	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	1.7057169634489222	1
+Hv_nsp2_HvSC_only_endo_1	nsp2	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	1
+Hv_nsp2_HvSC_only_endo_2	nsp2	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	2
+Hv_nsp2_HvSC_only_endo_2	nsp2	Root	6196771f6564776cee7fed661af7468a	1.4733683420855215	2
+Hv_nsp2_HvSC_only_endo_2	nsp2	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	2
+Hv_nsp2_HvSC_only_endo_2	nsp2	Root	Other non-SynCom	3.915978994748686	2
+Hv_nsp2_HvSC_only_endo_2	nsp2	Root	a12b45349336a13ca6916ef5e121ed78	1.0832708177044261	2
+Hv_nsp2_HvSC_only_endo_2	nsp2	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	1.323330832708177	2
+Hv_nsp2_HvSC_only_endo_2	nsp2	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	2
+Hv_nsp2_HvSC_only_endo_3	nsp2	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	3
+Hv_nsp2_HvSC_only_endo_3	nsp2	Root	6196771f6564776cee7fed661af7468a	2.019460253350468	3
+Hv_nsp2_HvSC_only_endo_3	nsp2	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	3
+Hv_nsp2_HvSC_only_endo_3	nsp2	Root	Other non-SynCom	3.2311364053607496	3
+Hv_nsp2_HvSC_only_endo_3	nsp2	Root	a12b45349336a13ca6916ef5e121ed78	1.17162074202647	3
+Hv_nsp2_HvSC_only_endo_3	nsp2	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	1.2433866849141313	3
+Hv_nsp2_HvSC_only_endo_3	nsp2	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	3
+Hv_nsp2_HvSC_only_endo_4	nsp2	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	4
+Hv_nsp2_HvSC_only_endo_4	nsp2	Root	6196771f6564776cee7fed661af7468a	1.436105476673428	4
+Hv_nsp2_HvSC_only_endo_4	nsp2	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	4
+Hv_nsp2_HvSC_only_endo_4	nsp2	Root	Other non-SynCom	2.791075050709939	4
+Hv_nsp2_HvSC_only_endo_4	nsp2	Root	a12b45349336a13ca6916ef5e121ed78	2.8843813387423936	4
+Hv_nsp2_HvSC_only_endo_4	nsp2	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	2.6044624746450302	4
+Hv_nsp2_HvSC_only_endo_4	nsp2	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	4
+Hv_nsp2_HvSC_only_endo_5	nsp2	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	5
+Hv_nsp2_HvSC_only_endo_5	nsp2	Root	6196771f6564776cee7fed661af7468a	2.2282468370772013	5
+Hv_nsp2_HvSC_only_endo_5	nsp2	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	5
+Hv_nsp2_HvSC_only_endo_5	nsp2	Root	Other non-SynCom	2.783372063000256	5
+Hv_nsp2_HvSC_only_endo_5	nsp2	Root	a12b45349336a13ca6916ef5e121ed78	0.6067647818228763	5
+Hv_nsp2_HvSC_only_endo_5	nsp2	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	1.6240640330493157	5
+Hv_nsp2_HvSC_only_endo_5	nsp2	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	5
+Hv_nsp2_HvSC_only_endo_6	nsp2	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	6
+Hv_nsp2_HvSC_only_endo_6	nsp2	Root	6196771f6564776cee7fed661af7468a	1.8275793140866388	6
+Hv_nsp2_HvSC_only_endo_6	nsp2	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	6
+Hv_nsp2_HvSC_only_endo_6	nsp2	Root	Other non-SynCom	2.692823895599531	6
+Hv_nsp2_HvSC_only_endo_6	nsp2	Root	a12b45349336a13ca6916ef5e121ed78	1.5791427510779863	6
+Hv_nsp2_HvSC_only_endo_6	nsp2	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	1.953225391930095	6
+Hv_nsp2_HvSC_only_endo_6	nsp2	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	6
+Hv_nsp2_HvSC_only_rhizo_1	nsp2	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	1
+Hv_nsp2_HvSC_only_rhizo_1	nsp2	Rhizosphere	6196771f6564776cee7fed661af7468a	0.49364763508342263	1
+Hv_nsp2_HvSC_only_rhizo_1	nsp2	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	1
+Hv_nsp2_HvSC_only_rhizo_1	nsp2	Rhizosphere	Other non-SynCom	2.7590693402724624	1
+Hv_nsp2_HvSC_only_rhizo_1	nsp2	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0	1
+Hv_nsp2_HvSC_only_rhizo_1	nsp2	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0.011480177560079597	1
+Hv_nsp2_HvSC_only_rhizo_1	nsp2	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	1
+Hv_nsp2_HvSC_only_rhizo_2	nsp2	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0.04290822407628129	2
+Hv_nsp2_HvSC_only_rhizo_2	nsp2	Rhizosphere	6196771f6564776cee7fed661af7468a	0.7914183551847438	2
+Hv_nsp2_HvSC_only_rhizo_2	nsp2	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0.133492252681764	2
+Hv_nsp2_HvSC_only_rhizo_2	nsp2	Rhizosphere	Other non-SynCom	3.599523241954706	2
+Hv_nsp2_HvSC_only_rhizo_2	nsp2	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0	2
+Hv_nsp2_HvSC_only_rhizo_2	nsp2	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0	2
+Hv_nsp2_HvSC_only_rhizo_2	nsp2	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	2
+Hv_nsp2_HvSC_only_rhizo_3	nsp2	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0.20785550458715596	3
+Hv_nsp2_HvSC_only_rhizo_3	nsp2	Rhizosphere	6196771f6564776cee7fed661af7468a	0.8744266055045872	3
+Hv_nsp2_HvSC_only_rhizo_3	nsp2	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0.48021788990825687	3
+Hv_nsp2_HvSC_only_rhizo_3	nsp2	Rhizosphere	Other non-SynCom	3.80590596330275	3
+Hv_nsp2_HvSC_only_rhizo_3	nsp2	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0	3
+Hv_nsp2_HvSC_only_rhizo_3	nsp2	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0	3
+Hv_nsp2_HvSC_only_rhizo_3	nsp2	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	3
+Hv_nsp2_HvSC_only_rhizo_4	nsp2	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	4
+Hv_nsp2_HvSC_only_rhizo_4	nsp2	Rhizosphere	6196771f6564776cee7fed661af7468a	0.6018456600240738	4
+Hv_nsp2_HvSC_only_rhizo_4	nsp2	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	4
+Hv_nsp2_HvSC_only_rhizo_4	nsp2	Rhizosphere	Other non-SynCom	4.09700860416388	4
+Hv_nsp2_HvSC_only_rhizo_4	nsp2	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0.013374348000534974	4
+Hv_nsp2_HvSC_only_rhizo_4	nsp2	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0	4
+Hv_nsp2_HvSC_only_rhizo_4	nsp2	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	4
+Hv_nsp2_HvSC_only_rhizo_5	nsp2	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	5
+Hv_nsp2_HvSC_only_rhizo_5	nsp2	Rhizosphere	6196771f6564776cee7fed661af7468a	0.5875169158662574	5
+Hv_nsp2_HvSC_only_rhizo_5	nsp2	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	5
+Hv_nsp2_HvSC_only_rhizo_5	nsp2	Rhizosphere	Other non-SynCom	2.5117998481697867	5
+Hv_nsp2_HvSC_only_rhizo_5	nsp2	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0.013202627322837245	5
+Hv_nsp2_HvSC_only_rhizo_5	nsp2	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0	5
+Hv_nsp2_HvSC_only_rhizo_5	nsp2	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	5
+Hv_nsp2_HvSC_only_rhizo_6	nsp2	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	6
+Hv_nsp2_HvSC_only_rhizo_6	nsp2	Rhizosphere	6196771f6564776cee7fed661af7468a	0.6365870002233639	6
+Hv_nsp2_HvSC_only_rhizo_6	nsp2	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	6
+Hv_nsp2_HvSC_only_rhizo_6	nsp2	Rhizosphere	Other non-SynCom	2.9074529074529085	6
+Hv_nsp2_HvSC_only_rhizo_6	nsp2	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0	6
+Hv_nsp2_HvSC_only_rhizo_6	nsp2	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0.011168192986374805	6
+Hv_nsp2_HvSC_only_rhizo_6	nsp2	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	6
+Hv_symrk_HvSC_only_endo_1	symrk	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	1
+Hv_symrk_HvSC_only_endo_1	symrk	Root	6196771f6564776cee7fed661af7468a	1.0607532464632254	1
+Hv_symrk_HvSC_only_endo_1	symrk	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	1
+Hv_symrk_HvSC_only_endo_1	symrk	Root	Other non-SynCom	1.7764825422347283	1
+Hv_symrk_HvSC_only_endo_1	symrk	Root	a12b45349336a13ca6916ef5e121ed78	0.4611485166203285	1
+Hv_symrk_HvSC_only_endo_1	symrk	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	1.592246452059536	1
+Hv_symrk_HvSC_only_endo_1	symrk	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	1
+Hv_symrk_HvSC_only_endo_2	symrk	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	2
+Hv_symrk_HvSC_only_endo_2	symrk	Root	6196771f6564776cee7fed661af7468a	0.35808938072791274	2
+Hv_symrk_HvSC_only_endo_2	symrk	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	2
+Hv_symrk_HvSC_only_endo_2	symrk	Root	Other non-SynCom	1.8835096805519025	2
+Hv_symrk_HvSC_only_endo_2	symrk	Root	a12b45349336a13ca6916ef5e121ed78	0.9164660422019463	2
+Hv_symrk_HvSC_only_endo_2	symrk	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	3.631471403427138	2
+Hv_symrk_HvSC_only_endo_2	symrk	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	2
+Hv_symrk_HvSC_only_endo_3	symrk	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0.015571846102247136	3
+Hv_symrk_HvSC_only_endo_3	symrk	Root	6196771f6564776cee7fed661af7468a	0.8899908964592017	3
+Hv_symrk_HvSC_only_endo_3	symrk	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0.03353936083560922	3
+Hv_symrk_HvSC_only_endo_3	symrk	Root	Other non-SynCom	1.396674811940013	3
+Hv_symrk_HvSC_only_endo_3	symrk	Root	a12b45349336a13ca6916ef5e121ed78	0.3593502946672416	3
+Hv_symrk_HvSC_only_endo_3	symrk	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	1.692539887882708	3
+Hv_symrk_HvSC_only_endo_3	symrk	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	3
+Hv_symrk_HvSC_only_endo_4	symrk	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0.02535111291385692	4
+Hv_symrk_HvSC_only_endo_4	symrk	Root	6196771f6564776cee7fed661af7468a	0.7541956091872433	4
+Hv_symrk_HvSC_only_endo_4	symrk	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0.12548800892359174	4
+Hv_symrk_HvSC_only_endo_4	symrk	Root	Other non-SynCom	1.445013436089844	4
+Hv_symrk_HvSC_only_endo_4	symrk	Root	a12b45349336a13ca6916ef5e121ed78	0.4411093647011104	4
+Hv_symrk_HvSC_only_endo_4	symrk	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	1.356284540891345	4
+Hv_symrk_HvSC_only_endo_4	symrk	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0.08112356132434213	4
+Hv_symrk_HvSC_only_endo_5	symrk	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	5
+Hv_symrk_HvSC_only_endo_5	symrk	Root	6196771f6564776cee7fed661af7468a	0.8289601688064344	5
+Hv_symrk_HvSC_only_endo_5	symrk	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	5
+Hv_symrk_HvSC_only_endo_5	symrk	Root	Other non-SynCom	2.3416412041160273	5
+Hv_symrk_HvSC_only_endo_5	symrk	Root	a12b45349336a13ca6916ef5e121ed78	0.8097776194456243	5
+Hv_symrk_HvSC_only_endo_5	symrk	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	2.7280325555266294	5
+Hv_symrk_HvSC_only_endo_5	symrk	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	5
+Hv_symrk_HvSC_only_endo_6	symrk	Root	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	6
+Hv_symrk_HvSC_only_endo_6	symrk	Root	6196771f6564776cee7fed661af7468a	0.7967486806134234	6
+Hv_symrk_HvSC_only_endo_6	symrk	Root	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	6
+Hv_symrk_HvSC_only_endo_6	symrk	Root	Other non-SynCom	2.8098182828238527	6
+Hv_symrk_HvSC_only_endo_6	symrk	Root	a12b45349336a13ca6916ef5e121ed78	1.2543309503969124	6
+Hv_symrk_HvSC_only_endo_6	symrk	Root	f2843dc1f1fc9ef7a2ece75f87b6b154	2.7030978173471922	6
+Hv_symrk_HvSC_only_endo_6	symrk	Root	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	6
+Hv_symrk_HvSC_only_rhizo_1	symrk	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	1
+Hv_symrk_HvSC_only_rhizo_1	symrk	Rhizosphere	6196771f6564776cee7fed661af7468a	0.4012070502709005	1
+Hv_symrk_HvSC_only_rhizo_1	symrk	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	1
+Hv_symrk_HvSC_only_rhizo_1	symrk	Rhizosphere	Other non-SynCom	2.2152115767094154	1
+Hv_symrk_HvSC_only_rhizo_1	symrk	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0	1
+Hv_symrk_HvSC_only_rhizo_1	symrk	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0	1
+Hv_symrk_HvSC_only_rhizo_1	symrk	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	1
+Hv_symrk_HvSC_only_rhizo_2	symrk	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	2
+Hv_symrk_HvSC_only_rhizo_2	symrk	Rhizosphere	6196771f6564776cee7fed661af7468a	0.5886896992621401	2
+Hv_symrk_HvSC_only_rhizo_2	symrk	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	2
+Hv_symrk_HvSC_only_rhizo_2	symrk	Rhizosphere	Other non-SynCom	2.6371167523507646	2
+Hv_symrk_HvSC_only_rhizo_2	symrk	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0	2
+Hv_symrk_HvSC_only_rhizo_2	symrk	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0.010655017181215205	2
+Hv_symrk_HvSC_only_rhizo_2	symrk	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	2
+Hv_symrk_HvSC_only_rhizo_3	symrk	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0.11336766754121724	3
+Hv_symrk_HvSC_only_rhizo_3	symrk	Rhizosphere	6196771f6564776cee7fed661af7468a	0.5312084993359893	3
+Hv_symrk_HvSC_only_rhizo_3	symrk	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0.33362485019272503	3
+Hv_symrk_HvSC_only_rhizo_3	symrk	Rhizosphere	Other non-SynCom	2.383960094581025	3
+Hv_symrk_HvSC_only_rhizo_3	symrk	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0	3
+Hv_symrk_HvSC_only_rhizo_3	symrk	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0	3
+Hv_symrk_HvSC_only_rhizo_3	symrk	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0.11660674375668059	3
+Hv_symrk_HvSC_only_rhizo_4	symrk	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0.2497377753358973	4
+Hv_symrk_HvSC_only_rhizo_4	symrk	Rhizosphere	6196771f6564776cee7fed661af7468a	0.649318215873333	4
+Hv_symrk_HvSC_only_rhizo_4	symrk	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0.6043654163128714	4
+Hv_symrk_HvSC_only_rhizo_4	symrk	Rhizosphere	Other non-SynCom	2.452424953798512	4
+Hv_symrk_HvSC_only_rhizo_4	symrk	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0	4
+Hv_symrk_HvSC_only_rhizo_4	symrk	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0	4
+Hv_symrk_HvSC_only_rhizo_4	symrk	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0.554417861245692	4
+Hv_symrk_HvSC_only_rhizo_5	symrk	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	5
+Hv_symrk_HvSC_only_rhizo_5	symrk	Rhizosphere	6196771f6564776cee7fed661af7468a	0.6406736225517116	5
+Hv_symrk_HvSC_only_rhizo_5	symrk	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	5
+Hv_symrk_HvSC_only_rhizo_5	symrk	Rhizosphere	Other non-SynCom	2.718286655683688	5
+Hv_symrk_HvSC_only_rhizo_5	symrk	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0	5
+Hv_symrk_HvSC_only_rhizo_5	symrk	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0	5
+Hv_symrk_HvSC_only_rhizo_5	symrk	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	5
+Hv_symrk_HvSC_only_rhizo_6	symrk	Rhizosphere	43345457cb99c4e2f14704a90367f918 (Enterobacterales (ASV 2))	0	6
+Hv_symrk_HvSC_only_rhizo_6	symrk	Rhizosphere	6196771f6564776cee7fed661af7468a	0.5941931127616475	6
+Hv_symrk_HvSC_only_rhizo_6	symrk	Rhizosphere	931ceae7b121c3a084311d252fdda9a5 (Enterobacterales (ASV 1))	0	6
+Hv_symrk_HvSC_only_rhizo_6	symrk	Rhizosphere	Other non-SynCom	2.8719333783479617	6
+Hv_symrk_HvSC_only_rhizo_6	symrk	Rhizosphere	a12b45349336a13ca6916ef5e121ed78	0	6
+Hv_symrk_HvSC_only_rhizo_6	symrk	Rhizosphere	f2843dc1f1fc9ef7a2ece75f87b6b154	0	6
+Hv_symrk_HvSC_only_rhizo_6	symrk	Rhizosphere	fe9bac93c378d88d9c0c7b6898f0116c (fe9bac93 (97% to P4_C7))	0	6
