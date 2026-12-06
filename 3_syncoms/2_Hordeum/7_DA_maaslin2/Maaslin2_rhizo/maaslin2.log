@@ -1,100 +1,100 @@
-2026-12-06 16:06:48.251347 INFO::Writing function arguments to log file
-2026-12-06 16:06:48.252084 DEBUG::Function arguments
-2026-12-06 16:06:48.252327 DEBUG::Output folder: Maaslin2_rhizo
-2026-12-06 16:06:48.252494 DEBUG::Min Abundance: 0.000000
-2026-12-06 16:06:48.252639 DEBUG::Min Prevalence: 0.100000
-2026-12-06 16:06:48.252773 DEBUG::Normalization: TSS
-2026-12-06 16:06:48.252903 DEBUG::Transform: LOG
-2026-12-06 16:06:48.253028 DEBUG::Analysis method: LM
-2026-12-06 16:06:48.253169 DEBUG::Max significance: 0.250000
-2026-12-06 16:06:48.2533 DEBUG::Random effects:
-2026-12-06 16:06:48.253434 DEBUG::Fixed effects: Genotype
-2026-12-06 16:06:48.253563 DEBUG::Correction method: BH
-2026-12-06 16:06:48.253685 DEBUG::Standardize: TRUE
-2026-12-06 16:06:48.253806 DEBUG::Cores: 1
-2026-12-06 16:06:48.253925 INFO::Verifying options selected are valid
-2026-12-06 16:06:48.254556 INFO::Determining format of input files
-2026-12-06 16:06:48.255088 INFO::Input format is data samples as columns and metadata samples as rows
-2026-12-06 16:06:48.255853 DEBUG::Transformed data so samples are rows
-2026-12-06 16:06:48.256226 DEBUG::A total of 27 samples were found in both the data and metadata
-2026-12-06 16:06:48.256398 DEBUG::Reordering data/metadata to use same sample ordering
-2026-12-06 16:06:48.257033 INFO::Formula for fixed effects: expr ~  Genotype
-2026-12-06 16:06:48.25759 INFO::Factor detected for categorial metadata 'Genotype'. Provide a reference argument or manually set factor ordering to change reference level.
-2026-12-06 16:06:48.258043 INFO::Filter data based on min abundance and min prevalence
-2026-12-06 16:06:48.258477 INFO::Total samples in data: 27
-2026-12-06 16:06:48.25888 INFO::Min samples required with min abundance for a feature not to be filtered: 2.700000
-2026-12-06 16:06:48.25979 INFO::Total filtered features: 18
-2026-12-06 16:06:48.260263 INFO::Filtered feature names from abundance and prevalence filtering: P2_H2, P2_F5, P1_D2, P5_D12, P5_A5, P2_D8, P4_H11, P1_C9, P5_A4, P4_B8, P4_G7, P2_E4, P5_D2, P4_D3, P4_F5, P5_A6, P2_B3, P4_A5
-2026-12-06 16:06:48.261241 INFO::Total filtered features with variance filtering: 0
-2026-12-06 16:06:48.261689 INFO::Filtered feature names from variance filtering:
-2026-12-06 16:06:48.262105 INFO::Running selected normalization method: TSS
-2026-12-06 16:06:48.262935 INFO::Applying z-score to standardize continuous metadata
-2026-12-06 16:06:48.264701 INFO::Running selected transform method: LOG
-2026-12-06 16:06:48.265749 INFO::Running selected analysis method: LM
-2026-12-06 16:06:48.26643 INFO::Fitting model to feature number 1, P2_H11
-2026-12-06 16:06:48.268332 INFO::Fitting model to feature number 2, P5_A1
-2026-12-06 16:06:48.27044 INFO::Fitting model to feature number 3, P4_H10
-2026-12-06 16:06:48.272535 INFO::Fitting model to feature number 4, P1_A1
-2026-12-06 16:06:48.274702 INFO::Fitting model to feature number 5, P1_A8
-2026-12-06 16:06:48.276614 INFO::Fitting model to feature number 6, P4_A8
-2026-12-06 16:06:48.27851 INFO::Fitting model to feature number 7, P1_F10
-2026-12-06 16:06:48.280472 INFO::Fitting model to feature number 8, P4_C7
-2026-12-06 16:06:48.282301 INFO::Fitting model to feature number 9, P1_E1
-2026-12-06 16:06:48.284129 INFO::Fitting model to feature number 10, P4_B4
-2026-12-06 16:06:48.286231 INFO::Fitting model to feature number 11, P1_C1
-2026-12-06 16:06:48.288403 INFO::Fitting model to feature number 12, P2_D12
-2026-12-06 16:06:48.290484 INFO::Fitting model to feature number 13, P5_B3.P4_C1
-2026-12-06 16:06:48.292487 INFO::Fitting model to feature number 14, P2_C12
-2026-12-06 16:06:48.294406 INFO::Fitting model to feature number 15, P1_E8
-2026-12-06 16:06:48.296286 INFO::Fitting model to feature number 16, P1_D3
-2026-12-06 16:06:48.298073 INFO::Fitting model to feature number 17, P5_A10
-2026-12-06 16:06:48.299864 INFO::Fitting model to feature number 18, P1_A6
-2026-12-06 16:06:48.301677 INFO::Fitting model to feature number 19, P4_B10
-2026-12-06 16:06:48.303459 INFO::Fitting model to feature number 20, P4_E5
-2026-12-06 16:06:48.305209 INFO::Fitting model to feature number 21, P4_B2
-2026-12-06 16:06:48.307035 INFO::Fitting model to feature number 22, P4_F10
-2026-12-06 16:06:48.309024 INFO::Fitting model to feature number 23, P4_D7
-2026-12-06 16:06:48.310965 INFO::Fitting model to feature number 24, P4_C9
-2026-12-06 16:06:48.313002 INFO::Fitting model to feature number 25, P4_G1
-2026-12-06 16:06:48.315055 INFO::Fitting model to feature number 26, P2_B12
-2026-12-06 16:06:48.317021 INFO::Fitting model to feature number 27, P4_G3
-2026-12-06 16:06:48.319035 INFO::Fitting model to feature number 28, P5_E7
-2026-12-06 16:06:48.320891 INFO::Fitting model to feature number 29, P5_B10
-2026-12-06 16:06:48.322787 INFO::Fitting model to feature number 30, P1_B10
-2026-12-06 16:06:48.3249 INFO::Fitting model to feature number 31, P4_B5
-2026-12-06 16:06:48.327035 INFO::Fitting model to feature number 32, P1_C2
-2026-12-06 16:06:48.32895 INFO::Fitting model to feature number 33, P2_A1
-2026-12-06 16:06:48.33081 INFO::Fitting model to feature number 34, P2_B1
-2026-12-06 16:06:48.332591 INFO::Fitting model to feature number 35, P2_C2.P4_E2
-2026-12-06 16:06:48.334411 INFO::Fitting model to feature number 36, P1_A9
-2026-12-06 16:06:48.336234 INFO::Fitting model to feature number 37, P5_C1
-2026-12-06 16:06:48.338011 INFO::Fitting model to feature number 38, P5_C5
-2026-12-06 16:06:48.33992 INFO::Fitting model to feature number 39, P3_A2
-2026-12-06 16:06:48.341742 INFO::Fitting model to feature number 40, P2_A8
-2026-12-06 16:06:48.343567 INFO::Fitting model to feature number 41, P4_E4
-2026-12-06 16:06:48.345485 INFO::Fitting model to feature number 42, P2_E10
-2026-12-06 16:06:48.347493 INFO::Fitting model to feature number 43, P5_D10
-2026-12-06 16:06:48.349273 INFO::Fitting model to feature number 44, P2_H12
-2026-12-06 16:06:48.350916 INFO::Fitting model to feature number 45, P3_C6
-2026-12-06 16:06:48.352654 INFO::Fitting model to feature number 46, P2_G8
-2026-12-06 16:06:48.354466 INFO::Fitting model to feature number 47, P5_D4.P4_F1
-2026-12-06 16:06:48.356321 INFO::Fitting model to feature number 48, P2_D3
-2026-12-06 16:06:48.358213 INFO::Fitting model to feature number 49, P4_B11
-2026-12-06 16:06:48.359938 INFO::Fitting model to feature number 50, P2_E3
-2026-12-06 16:06:48.361704 INFO::Fitting model to feature number 51, P4_H6
-2026-12-06 16:06:48.363384 INFO::Fitting model to feature number 52, P4_H7
-2026-12-06 16:06:48.364968 INFO::Fitting model to feature number 53, P4_G10
-2026-12-06 16:06:48.366656 INFO::Fitting model to feature number 54, P2_H3
-2026-12-06 16:06:48.368355 INFO::Fitting model to feature number 55, P2_D9
-2026-12-06 16:06:48.369986 INFO::Fitting model to feature number 56, P2_H9
-2026-12-06 16:06:48.371685 INFO::Fitting model to feature number 57, P4_D8
-2026-12-06 16:06:48.380229 INFO::Counting total values for each feature
-2026-12-06 16:06:48.384931 INFO::Writing filtered data to file Maaslin2_rhizo/features/filtered_data.tsv
-2026-12-06 16:06:48.386714 INFO::Writing filtered, normalized data to file Maaslin2_rhizo/features/filtered_data_norm.tsv
-2026-12-06 16:06:48.388272 INFO::Writing filtered, normalized, transformed data to file Maaslin2_rhizo/features/filtered_data_norm_transformed.tsv
-2026-12-06 16:06:48.389981 WARNING::Deleting existing residuals file: Maaslin2_rhizo/fits/residuals.rds
-2026-12-06 16:06:48.390721 INFO::Writing residuals to file Maaslin2_rhizo/fits/residuals.rds
-2026-12-06 16:06:48.391628 WARNING::Deleting existing fitted file: Maaslin2_rhizo/fits/fitted.rds
-2026-12-06 16:06:48.392318 INFO::Writing fitted values to file Maaslin2_rhizo/fits/fitted.rds
-2026-12-06 16:06:48.39297 INFO::Writing all results to file (ordered by increasing q-values): Maaslin2_rhizo/all_results.tsv
-2026-12-06 16:06:48.399891 INFO::Writing the significant results (those which are less than or equal to the threshold of 0.250000 ) to file (ordered by increasing q-values): Maaslin2_rhizo/significant_results.tsv
+2026-12-06 17:15:21.895223 INFO::Writing function arguments to log file
+2026-12-06 17:15:21.896066 DEBUG::Function arguments
+2026-12-06 17:15:21.896371 DEBUG::Output folder: Maaslin2_rhizo
+2026-12-06 17:15:21.896565 DEBUG::Min Abundance: 0.000000
+2026-12-06 17:15:21.896743 DEBUG::Min Prevalence: 0.100000
+2026-12-06 17:15:21.896899 DEBUG::Normalization: TSS
+2026-12-06 17:15:21.897048 DEBUG::Transform: LOG
+2026-12-06 17:15:21.897218 DEBUG::Analysis method: LM
+2026-12-06 17:15:21.897371 DEBUG::Max significance: 0.250000
+2026-12-06 17:15:21.897516 DEBUG::Random effects:
+2026-12-06 17:15:21.897656 DEBUG::Fixed effects: Genotype
+2026-12-06 17:15:21.897793 DEBUG::Correction method: BH
+2026-12-06 17:15:21.897931 DEBUG::Standardize: TRUE
+2026-12-06 17:15:21.898067 DEBUG::Cores: 1
+2026-12-06 17:15:21.898214 INFO::Verifying options selected are valid
+2026-12-06 17:15:21.898826 INFO::Determining format of input files
+2026-12-06 17:15:21.899462 INFO::Input format is data samples as columns and metadata samples as rows
+2026-12-06 17:15:21.900278 DEBUG::Transformed data so samples are rows
+2026-12-06 17:15:21.900684 DEBUG::A total of 26 samples were found in both the data and metadata
+2026-12-06 17:15:21.900884 DEBUG::Reordering data/metadata to use same sample ordering
+2026-12-06 17:15:21.901624 INFO::Formula for fixed effects: expr ~  Genotype
+2026-12-06 17:15:21.902349 INFO::Factor detected for categorial metadata 'Genotype'. Provide a reference argument or manually set factor ordering to change reference level.
+2026-12-06 17:15:21.902935 INFO::Filter data based on min abundance and min prevalence
+2026-12-06 17:15:21.903452 INFO::Total samples in data: 26
+2026-12-06 17:15:21.903927 INFO::Min samples required with min abundance for a feature not to be filtered: 2.600000
+2026-12-06 17:15:21.905105 INFO::Total filtered features: 18
+2026-12-06 17:15:21.905757 INFO::Filtered feature names from abundance and prevalence filtering: P2_H2, P2_F5, P1_D2, P5_D12, P5_A5, P2_D8, P4_H11, P1_C9, P5_A4, P4_B8, P4_G7, P2_E4, P5_D2, P4_D3, P4_F5, P5_A6, P2_B3, P4_A5
+2026-12-06 17:15:21.906976 INFO::Total filtered features with variance filtering: 0
+2026-12-06 17:15:21.907634 INFO::Filtered feature names from variance filtering:
+2026-12-06 17:15:21.90815 INFO::Running selected normalization method: TSS
+2026-12-06 17:15:21.90914 INFO::Applying z-score to standardize continuous metadata
+2026-12-06 17:15:21.910832 INFO::Running selected transform method: LOG
+2026-12-06 17:15:21.911807 INFO::Running selected analysis method: LM
+2026-12-06 17:15:21.912448 INFO::Fitting model to feature number 1, P2_H11
+2026-12-06 17:15:21.914318 INFO::Fitting model to feature number 2, P5_A1
+2026-12-06 17:15:21.916253 INFO::Fitting model to feature number 3, P4_H10
+2026-12-06 17:15:21.918083 INFO::Fitting model to feature number 4, P1_A1
+2026-12-06 17:15:21.920151 INFO::Fitting model to feature number 5, P1_A8
+2026-12-06 17:15:21.922305 INFO::Fitting model to feature number 6, P4_A8
+2026-12-06 17:15:21.924356 INFO::Fitting model to feature number 7, P1_F10
+2026-12-06 17:15:21.926303 INFO::Fitting model to feature number 8, P4_C7
+2026-12-06 17:15:21.928292 INFO::Fitting model to feature number 9, P1_E1
+2026-12-06 17:15:21.930317 INFO::Fitting model to feature number 10, P4_B4
+2026-12-06 17:15:21.93222 INFO::Fitting model to feature number 11, P1_C1
+2026-12-06 17:15:21.934088 INFO::Fitting model to feature number 12, P2_D12
+2026-12-06 17:15:21.936274 INFO::Fitting model to feature number 13, P5_B3.P4_C1
+2026-12-06 17:15:21.938183 INFO::Fitting model to feature number 14, P2_C12
+2026-12-06 17:15:21.940025 INFO::Fitting model to feature number 15, P1_E8
+2026-12-06 17:15:21.941887 INFO::Fitting model to feature number 16, P1_D3
+2026-12-06 17:15:21.943856 INFO::Fitting model to feature number 17, P5_A10
+2026-12-06 17:15:21.945967 INFO::Fitting model to feature number 18, P1_A6
+2026-12-06 17:15:21.948153 INFO::Fitting model to feature number 19, P4_B10
+2026-12-06 17:15:21.950183 INFO::Fitting model to feature number 20, P4_E5
+2026-12-06 17:15:21.952079 INFO::Fitting model to feature number 21, P4_B2
+2026-12-06 17:15:21.954258 INFO::Fitting model to feature number 22, P4_F10
+2026-12-06 17:15:21.956533 INFO::Fitting model to feature number 23, P4_D7
+2026-12-06 17:15:21.958707 INFO::Fitting model to feature number 24, P4_C9
+2026-12-06 17:15:21.960818 INFO::Fitting model to feature number 25, P4_G1
+2026-12-06 17:15:21.963052 INFO::Fitting model to feature number 26, P2_B12
+2026-12-06 17:15:21.965496 INFO::Fitting model to feature number 27, P4_G3
+2026-12-06 17:15:21.967677 INFO::Fitting model to feature number 28, P5_E7
+2026-12-06 17:15:21.969923 INFO::Fitting model to feature number 29, P5_B10
+2026-12-06 17:15:21.972042 INFO::Fitting model to feature number 30, P1_B10
+2026-12-06 17:15:21.974228 INFO::Fitting model to feature number 31, P4_B5
+2026-12-06 17:15:21.976331 INFO::Fitting model to feature number 32, P1_C2
+2026-12-06 17:15:21.978515 INFO::Fitting model to feature number 33, P2_A1
+2026-12-06 17:15:21.980637 INFO::Fitting model to feature number 34, P2_B1
+2026-12-06 17:15:21.982774 INFO::Fitting model to feature number 35, P2_C2.P4_E2
+2026-12-06 17:15:21.984913 INFO::Fitting model to feature number 36, P1_A9
+2026-12-06 17:15:21.987169 INFO::Fitting model to feature number 37, P5_C1
+2026-12-06 17:15:21.989476 INFO::Fitting model to feature number 38, P5_C5
+2026-12-06 17:15:21.991823 INFO::Fitting model to feature number 39, P3_A2
+2026-12-06 17:15:21.994279 INFO::Fitting model to feature number 40, P2_A8
+2026-12-06 17:15:21.996445 INFO::Fitting model to feature number 41, P4_E4
+2026-12-06 17:15:21.998462 INFO::Fitting model to feature number 42, P2_E10
+2026-12-06 17:15:22.000548 INFO::Fitting model to feature number 43, P5_D10
+2026-12-06 17:15:22.002609 INFO::Fitting model to feature number 44, P2_H12
+2026-12-06 17:15:22.004618 INFO::Fitting model to feature number 45, P3_C6
+2026-12-06 17:15:22.006625 INFO::Fitting model to feature number 46, P2_G8
+2026-12-06 17:15:22.008667 INFO::Fitting model to feature number 47, P5_D4.P4_F1
+2026-12-06 17:15:22.010855 INFO::Fitting model to feature number 48, P2_D3
+2026-12-06 17:15:22.012924 INFO::Fitting model to feature number 49, P4_B11
+2026-12-06 17:15:22.015259 INFO::Fitting model to feature number 50, P2_E3
+2026-12-06 17:15:22.017484 INFO::Fitting model to feature number 51, P4_H6
+2026-12-06 17:15:22.019749 INFO::Fitting model to feature number 52, P4_H7
+2026-12-06 17:15:22.022068 INFO::Fitting model to feature number 53, P4_G10
+2026-12-06 17:15:22.024387 INFO::Fitting model to feature number 54, P2_H3
+2026-12-06 17:15:22.026583 INFO::Fitting model to feature number 55, P2_D9
+2026-12-06 17:15:22.028723 INFO::Fitting model to feature number 56, P2_H9
+2026-12-06 17:15:22.030816 INFO::Fitting model to feature number 57, P4_D8
+2026-12-06 17:15:22.041678 INFO::Counting total values for each feature
+2026-12-06 17:15:22.047568 INFO::Writing filtered data to file Maaslin2_rhizo/features/filtered_data.tsv
+2026-12-06 17:15:22.049459 INFO::Writing filtered, normalized data to file Maaslin2_rhizo/features/filtered_data_norm.tsv
+2026-12-06 17:15:22.051139 INFO::Writing filtered, normalized, transformed data to file Maaslin2_rhizo/features/filtered_data_norm_transformed.tsv
+2026-12-06 17:15:22.053167 WARNING::Deleting existing residuals file: Maaslin2_rhizo/fits/residuals.rds
+2026-12-06 17:15:22.054017 INFO::Writing residuals to file Maaslin2_rhizo/fits/residuals.rds
+2026-12-06 17:15:22.055021 WARNING::Deleting existing fitted file: Maaslin2_rhizo/fits/fitted.rds
+2026-12-06 17:15:22.055805 INFO::Writing fitted values to file Maaslin2_rhizo/fits/fitted.rds
+2026-12-06 17:15:22.056628 INFO::Writing all results to file (ordered by increasing q-values): Maaslin2_rhizo/all_results.tsv
+2026-12-06 17:15:22.058256 INFO::Writing the significant results (those which are less than or equal to the threshold of 0.250000 ) to file (ordered by increasing q-values): Maaslin2_rhizo/significant_results.tsv

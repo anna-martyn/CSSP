@@ -47,6 +47,11 @@ taxonomy <- read.table(
   fill = TRUE
 )
 
+design <- design[
+  !design$SampleID %in% c("Hv_WT_HvSC_only_rhizo_3", "Hv_WT_HvSC_only_endo_3"),
+]
+asv_table <- asv_table[, design$SampleID]
+
 # Keep only matched ASVs in ASV table
 asv_table_matched <- asv_table[grepl("_", rownames(asv_table)), , drop = FALSE]
 
