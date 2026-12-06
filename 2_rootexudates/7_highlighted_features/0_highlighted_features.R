@@ -138,7 +138,9 @@ p_vals_dt[, Feature := name_change[as.character(Feature)]]
 p_vals_dt[, Feature := factor(Feature, levels = name_change)]
 
 # Loading non-significant results of interest
-no_test_dt <- fread("../4_genotype_effects/1_tables/non_sig_features_of_interest_Lotus.csv")
+no_test_dt <- fread(
+  "../4_genotype_effects/1_tables/non_sig_features_of_interest_Lotus.csv"
+)
 
 # Long format
 no_test_dt <- melt(
@@ -175,7 +177,8 @@ p_vals_dt[, y_pos := y_pos * 1.05]
 p_vals_dt[p_adj > 0.05 & diff != 0 & grepl("F848", Feature), y_pos := 1100]
 p_vals_dt[p_adj > 0.05 & diff != 0 & grepl("F439", Feature), y_pos := 800]
 p_vals_dt[Genotype == "nsp1" & grepl("F441", Feature), y_pos := 0]
-p_vals_dt[Genotype == "nsp2" & grepl("F903", Feature), y_pos := 700]
+p_vals_dt[Genotype == "nsp2" & grepl("F903", Feature), y_pos := 200]
+p_vals_dt[Genotype == "nsp1" & grepl("F932", Feature), y_pos := 50000]
 p_vals_dt[Genotype == "nsp2" & grepl("F270", Feature), y_pos := 14000]
 
 # Setting factor level
@@ -224,6 +227,14 @@ box_plot_highlighted_Lj <- ggplot(
     plot.title = element_text(size = 6, hjust = 0.5, face = "bold"),
     plot.margin = margin(l = 0.1, r = 0.1, t = 0.5, b = 0.5, unit = "line"),
     legend.margin = margin(t = 20, unit = "pt")
+  ) +
+  facetted_pos_scales(
+    y = list(
+      Feature == "Formonetin\n (F903)" ~
+        scale_y_continuous(limits = c(0, 5000)),
+      Feature == "Vestitol\n (F932)" ~
+        scale_y_continuous(limits = c(0, 2e+5))
+    )
   ) +
   labs(x = NULL, title = "Lotus") +
   guides(fill = "none")
