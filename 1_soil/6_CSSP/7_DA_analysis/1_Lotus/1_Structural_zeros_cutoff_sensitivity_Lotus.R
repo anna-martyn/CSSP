@@ -265,7 +265,8 @@ overlap <- merge(
   baseline_res,
   by = c("Soil", "Compartment", "Genotype", "ASVid"),
   all.x = TRUE
-)[,
+)
+overlap <- overlap[,
   .(Shared_with_baseline = sum(!is.na(in_baseline))),
   by = .(min_reads, min_present_reps, Soil, Compartment, Genotype)
 ]
@@ -327,8 +328,10 @@ order_comp <- struc_zero_res[,
     Depleted = sum(Direction == "Depleted"),
     WT_cum_RA = sum(WT_mean_RA)
   ),
-  by = .(min_reads, min_present_reps, Soil, Compartment, Genotype,
-         Order = Order_display)
+  by = .(
+    min_reads, min_present_reps, Soil,
+    Compartment, Genotype, Order = Order_display
+  )
 ]
 order_comp[,
   Prop_DA_ASVs := DA_ASVs / sum(DA_ASVs),

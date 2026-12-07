@@ -391,7 +391,6 @@ n_sig <- comp[,
 ]
 setorder(n_sig, Species, Genotype)
 fwrite(n_sig, "1_tables/tobit_vs_two_step_summary.csv")
-print(n_sig)
 
 ## Cross-tabulation of calls --------------------------------------------------
 crosstab <- comp[,
@@ -420,7 +419,6 @@ est_agreement <- comp[
 ]
 setorder(est_agreement, Species, Genotype)
 fwrite(est_agreement, "1_tables/tobit_vs_two_step_estimates.csv")
-print(est_agreement)
 
 # Same comparison, split by amount of zeros in the feature
 comp[,
@@ -444,7 +442,6 @@ est_by_zero <- comp[
 ]
 setorder(est_by_zero, Species, zero_class)
 fwrite(est_by_zero, "1_tables/tobit_vs_two_step_by_zeros.csv")
-print(est_by_zero)
 
 ## Figures ---------------------------------------------------------------------
 # Log-fold-changes: Tobit vs. intensity step
@@ -537,6 +534,7 @@ n_sig_plot <- ggplot(n_sig_long, aes(x = Genotype, y = n, fill = Method)) +
   facet_wrap(~Species, scales = "free_y") +
   scale_fill_manual(values = c("#a00000", "#1a80bb", "#8cc5e3", "#b8b8b8")) +
   labs(y = "Number of significant features (FDR < 0.05)", x = NULL) +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.02))) +
   theme_bw()
 
 ggsave(
