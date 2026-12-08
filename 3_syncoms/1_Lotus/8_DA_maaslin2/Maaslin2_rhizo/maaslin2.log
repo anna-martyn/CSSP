@@ -1,117 +1,117 @@
-2026-11-24 12:50:25.452134 INFO::Writing function arguments to log file
-2026-11-24 12:50:25.45294 DEBUG::Function arguments
-2026-11-24 12:50:25.45318 DEBUG::Output folder: Maaslin2_rhizo
-2026-11-24 12:50:25.45336 DEBUG::Min Abundance: 0.000000
-2026-11-24 12:50:25.453551 DEBUG::Min Prevalence: 0.100000
-2026-11-24 12:50:25.453706 DEBUG::Normalization: TSS
-2026-11-24 12:50:25.453863 DEBUG::Transform: LOG
-2026-11-24 12:50:25.454009 DEBUG::Analysis method: LM
-2026-11-24 12:50:25.454151 DEBUG::Max significance: 0.250000
-2026-11-24 12:50:25.454311 DEBUG::Random effects:
-2026-11-24 12:50:25.45451 DEBUG::Fixed effects: Genotype
-2026-11-24 12:50:25.454678 DEBUG::Correction method: BH
-2026-11-24 12:50:25.454828 DEBUG::Standardize: TRUE
-2026-11-24 12:50:25.454972 DEBUG::Cores: 1
-2026-11-24 12:50:25.45511 INFO::Verifying options selected are valid
-2026-11-24 12:50:25.455711 INFO::Determining format of input files
-2026-11-24 12:50:25.456316 INFO::Input format is data samples as columns and metadata samples as rows
-2026-11-24 12:50:25.457131 DEBUG::Transformed data so samples are rows
-2026-11-24 12:50:25.457508 DEBUG::A total of 20 samples were found in both the data and metadata
-2026-11-24 12:50:25.457703 DEBUG::Reordering data/metadata to use same sample ordering
-2026-11-24 12:50:25.458397 INFO::Formula for fixed effects: expr ~  Genotype
-2026-11-24 12:50:25.458973 INFO::Factor detected for categorial metadata 'Genotype'. Provide a reference argument or manually set factor ordering to change reference level.
-2026-11-24 12:50:25.459421 INFO::Filter data based on min abundance and min prevalence
-2026-11-24 12:50:25.45985 INFO::Total samples in data: 20
-2026-11-24 12:50:25.460286 INFO::Min samples required with min abundance for a feature not to be filtered: 2.000000
-2026-11-24 12:50:25.461294 INFO::Total filtered features: 4
-2026-11-24 12:50:25.46185 INFO::Filtered feature names from abundance and prevalence filtering: LjRoot224, LjRoot246, LjRoot153, LjRoot231
-2026-11-24 12:50:25.463013 INFO::Total filtered features with variance filtering: 0
-2026-11-24 12:50:25.463552 INFO::Filtered feature names from variance filtering:
-2026-11-24 12:50:25.463985 INFO::Running selected normalization method: TSS
-2026-11-24 12:50:25.465103 INFO::Applying z-score to standardize continuous metadata
-2026-11-24 12:50:25.467208 INFO::Running selected transform method: LOG
-2026-11-24 12:50:25.468654 INFO::Running selected analysis method: LM
-2026-11-24 12:50:25.469513 INFO::Fitting model to feature number 1, LjRoot221
-2026-11-24 12:50:25.471747 INFO::Fitting model to feature number 2, LjRoot149
-2026-11-24 12:50:25.474007 INFO::Fitting model to feature number 3, LjRoot223
-2026-11-24 12:50:25.476294 INFO::Fitting model to feature number 4, G37_LjNodule209
-2026-11-24 12:50:25.479156 INFO::Fitting model to feature number 5, G21_LjRoot111
-2026-11-24 12:50:25.482082 INFO::Fitting model to feature number 6, LjRoot228
-2026-11-24 12:50:25.484494 INFO::Fitting model to feature number 7, G3_LjRoot129
-2026-11-24 12:50:25.486732 INFO::Fitting model to feature number 8, LjRoot196
-2026-11-24 12:50:25.488919 INFO::Fitting model to feature number 9, G32_LjRoot291
-2026-11-24 12:50:25.491229 INFO::Fitting model to feature number 10, LjRoot259
-2026-11-24 12:50:25.493506 INFO::Fitting model to feature number 11, G11_LjRoot25
-2026-11-24 12:50:25.495802 INFO::Fitting model to feature number 12, G8_LjRoot126
-2026-11-24 12:50:25.498085 INFO::Fitting model to feature number 13, LjRoot17
-2026-11-24 12:50:25.500399 INFO::Fitting model to feature number 14, G2_LjRoot102
-2026-11-24 12:50:25.50251 INFO::Fitting model to feature number 15, G16_LjRoot125
-2026-11-24 12:50:25.504475 INFO::Fitting model to feature number 16, LjRoot82
-2026-11-24 12:50:25.506512 INFO::Fitting model to feature number 17, G20_LjRoot162
-2026-11-24 12:50:25.50843 INFO::Fitting model to feature number 18, LjRoot183
-2026-11-24 12:50:25.5104 INFO::Fitting model to feature number 19, G1_LjRoot134
-2026-11-24 12:50:25.512483 INFO::Fitting model to feature number 20, LjRoot71
-2026-11-24 12:50:25.514566 INFO::Fitting model to feature number 21, LjRoot289
-2026-11-24 12:50:25.516739 INFO::Fitting model to feature number 22, LjRoot3
-2026-11-24 12:50:25.518711 INFO::Fitting model to feature number 23, G4_LjRoot26
-2026-11-24 12:50:25.520577 INFO::Fitting model to feature number 24, LjRoot18
-2026-11-24 12:50:25.522472 INFO::Fitting model to feature number 25, G6_LjRoot130
-2026-11-24 12:50:25.52434 INFO::Fitting model to feature number 26, G17_LjRoot232
-2026-11-24 12:50:25.526161 INFO::Fitting model to feature number 27, LjRoot227
-2026-11-24 12:50:25.528124 INFO::Fitting model to feature number 28, LjRoot219
-2026-11-24 12:50:25.530151 INFO::Fitting model to feature number 29, LjRoot122
-2026-11-24 12:50:25.532301 INFO::Fitting model to feature number 30, LjRoot243
-2026-11-24 12:50:25.534303 INFO::Fitting model to feature number 31, G12_LjRoot70
-2026-11-24 12:50:25.53623 INFO::Fitting model to feature number 32, G29_LjRoot226
-2026-11-24 12:50:25.538145 INFO::Fitting model to feature number 33, G22_LjRoot238
-2026-11-24 12:50:25.540086 INFO::Fitting model to feature number 34, LjRoot237
-2026-11-24 12:50:25.541986 INFO::Fitting model to feature number 35, G7_LjRoot117
-2026-11-24 12:50:25.543751 INFO::Fitting model to feature number 36, LjRoot10
-2026-11-24 12:50:25.545477 INFO::Fitting model to feature number 37, LjRoot229
-2026-11-24 12:50:25.54729 INFO::Fitting model to feature number 38, G5_LjRoot105
-2026-11-24 12:50:25.549289 INFO::Fitting model to feature number 39, LjRoot11
-2026-11-24 12:50:25.551148 INFO::Fitting model to feature number 40, G36_LjRoot142
-2026-11-24 12:50:25.552941 INFO::Fitting model to feature number 41, G14_LjRoot22
-2026-11-24 12:50:25.55472 INFO::Fitting model to feature number 42, LjRoot285
-2026-11-24 12:50:25.55657 INFO::Fitting model to feature number 43, LjRoot240
-2026-11-24 12:50:25.558338 INFO::Fitting model to feature number 44, LjRoot248
-2026-11-24 12:50:25.560069 INFO::Fitting model to feature number 45, G35_LjRoot145
-2026-11-24 12:50:25.561788 INFO::Fitting model to feature number 46, LjRoot89
-2026-11-24 12:50:25.563548 INFO::Fitting model to feature number 47, LjRoot1
-2026-11-24 12:50:25.565563 INFO::Fitting model to feature number 48, G30_LjRoot2
-2026-11-24 12:50:25.567585 INFO::Fitting model to feature number 49, LjRoot277
-2026-11-24 12:50:25.569587 INFO::Fitting model to feature number 50, LjRoot152
-2026-11-24 12:50:25.571477 INFO::Fitting model to feature number 51, G33_LjRoot104
-2026-11-24 12:50:25.573422 INFO::Fitting model to feature number 52, G27_LjRoot78
-2026-11-24 12:50:25.575243 INFO::Fitting model to feature number 53, LjRoot30
-2026-11-24 12:50:25.576946 INFO::Fitting model to feature number 54, LjRoot295
-2026-11-24 12:50:25.578855 INFO::Fitting model to feature number 55, LjRoot296
-2026-11-24 12:50:25.580732 INFO::Fitting model to feature number 56, LjRoot257
-2026-11-24 12:50:25.582716 INFO::Fitting model to feature number 57, G9_LjRoot131
-2026-11-24 12:50:25.584754 INFO::Fitting model to feature number 58, G24_LjRoot12
-2026-11-24 12:50:25.586659 INFO::Fitting model to feature number 59, LjRoot244
-2026-11-24 12:50:25.588584 INFO::Fitting model to feature number 60, G15_LjRoot29
-2026-11-24 12:50:25.59047 INFO::Fitting model to feature number 61, LjRoot230
-2026-11-24 12:50:25.592246 INFO::Fitting model to feature number 62, LjRoot258
-2026-11-24 12:50:25.594038 INFO::Fitting model to feature number 63, LjRoot8
-2026-11-24 12:50:25.595806 INFO::Fitting model to feature number 64, LjRoot220
-2026-11-24 12:50:25.59764 INFO::Fitting model to feature number 65, G34_LjRoot233
-2026-11-24 12:50:25.599514 INFO::Fitting model to feature number 66, LjRoot80
-2026-11-24 12:50:25.601399 INFO::Fitting model to feature number 67, LjRoot247
-2026-11-24 12:50:25.603128 INFO::Fitting model to feature number 68, LjRoot58
-2026-11-24 12:50:25.604959 INFO::Fitting model to feature number 69, LjRoot261
-2026-11-24 12:50:25.606754 INFO::Fitting model to feature number 70, G31_LjRoot101
-2026-11-24 12:50:25.608575 INFO::Fitting model to feature number 71, LjRoot28
-2026-11-24 12:50:25.610373 INFO::Fitting model to feature number 72, G25_LjRoot27
-2026-11-24 12:50:25.61216 INFO::Fitting model to feature number 73, LjRoot288
-2026-11-24 12:50:25.614063 INFO::Fitting model to feature number 74, LjRoot100
-2026-11-24 12:50:25.624116 INFO::Counting total values for each feature
-2026-11-24 12:50:25.629798 INFO::Writing filtered data to file Maaslin2_rhizo/features/filtered_data.tsv
-2026-11-24 12:50:25.631751 INFO::Writing filtered, normalized data to file Maaslin2_rhizo/features/filtered_data_norm.tsv
-2026-11-24 12:50:25.633461 INFO::Writing filtered, normalized, transformed data to file Maaslin2_rhizo/features/filtered_data_norm_transformed.tsv
-2026-11-24 12:50:25.635222 WARNING::Deleting existing residuals file: Maaslin2_rhizo/fits/residuals.rds
-2026-11-24 12:50:25.635963 INFO::Writing residuals to file Maaslin2_rhizo/fits/residuals.rds
-2026-11-24 12:50:25.636866 WARNING::Deleting existing fitted file: Maaslin2_rhizo/fits/fitted.rds
-2026-11-24 12:50:25.637612 INFO::Writing fitted values to file Maaslin2_rhizo/fits/fitted.rds
-2026-11-24 12:50:25.638337 INFO::Writing all results to file (ordered by increasing q-values): Maaslin2_rhizo/all_results.tsv
-2026-11-24 12:50:25.640087 INFO::Writing the significant results (those which are less than or equal to the threshold of 0.250000 ) to file (ordered by increasing q-values): Maaslin2_rhizo/significant_results.tsv
+2026-12-08 18:46:25.27527 INFO::Writing function arguments to log file
+2026-12-08 18:46:25.280235 DEBUG::Function arguments
+2026-12-08 18:46:25.284336 DEBUG::Output folder: Maaslin2_rhizo
+2026-12-08 18:46:25.284601 DEBUG::Min Abundance: 0.000000
+2026-12-08 18:46:25.284792 DEBUG::Min Prevalence: 0.100000
+2026-12-08 18:46:25.284941 DEBUG::Normalization: TSS
+2026-12-08 18:46:25.285076 DEBUG::Transform: LOG
+2026-12-08 18:46:25.285204 DEBUG::Analysis method: LM
+2026-12-08 18:46:25.285336 DEBUG::Max significance: 0.250000
+2026-12-08 18:46:25.285466 DEBUG::Random effects:
+2026-12-08 18:46:25.285594 DEBUG::Fixed effects: Genotype
+2026-12-08 18:46:25.285729 DEBUG::Correction method: BH
+2026-12-08 18:46:25.285863 DEBUG::Standardize: TRUE
+2026-12-08 18:46:25.286037 DEBUG::Cores: 1
+2026-12-08 18:46:25.286212 INFO::Verifying options selected are valid
+2026-12-08 18:46:25.309358 INFO::Determining format of input files
+2026-12-08 18:46:25.310268 INFO::Input format is data samples as columns and metadata samples as rows
+2026-12-08 18:46:25.31118 DEBUG::Transformed data so samples are rows
+2026-12-08 18:46:25.31158 DEBUG::A total of 20 samples were found in both the data and metadata
+2026-12-08 18:46:25.311788 DEBUG::Reordering data/metadata to use same sample ordering
+2026-12-08 18:46:25.312479 INFO::Formula for fixed effects: expr ~  Genotype
+2026-12-08 18:46:25.313238 INFO::Factor detected for categorial metadata 'Genotype'. Provide a reference argument or manually set factor ordering to change reference level.
+2026-12-08 18:46:25.31375 INFO::Filter data based on min abundance and min prevalence
+2026-12-08 18:46:25.314214 INFO::Total samples in data: 20
+2026-12-08 18:46:25.314722 INFO::Min samples required with min abundance for a feature not to be filtered: 2.000000
+2026-12-08 18:46:25.315856 INFO::Total filtered features: 4
+2026-12-08 18:46:25.316434 INFO::Filtered feature names from abundance and prevalence filtering: LjRoot224, LjRoot246, LjRoot153, LjRoot231
+2026-12-08 18:46:25.317667 INFO::Total filtered features with variance filtering: 0
+2026-12-08 18:46:25.318199 INFO::Filtered feature names from variance filtering:
+2026-12-08 18:46:25.318632 INFO::Running selected normalization method: TSS
+2026-12-08 18:46:25.916098 INFO::Applying z-score to standardize continuous metadata
+2026-12-08 18:46:25.921093 INFO::Running selected transform method: LOG
+2026-12-08 18:46:25.922711 INFO::Running selected analysis method: LM
+2026-12-08 18:46:25.927174 INFO::Fitting model to feature number 1, LjRoot221
+2026-12-08 18:46:25.932248 INFO::Fitting model to feature number 2, LjRoot149
+2026-12-08 18:46:25.934499 INFO::Fitting model to feature number 3, LjRoot223
+2026-12-08 18:46:25.936527 INFO::Fitting model to feature number 4, G37_LjNodule209
+2026-12-08 18:46:25.938546 INFO::Fitting model to feature number 5, G21_LjRoot111
+2026-12-08 18:46:25.940595 INFO::Fitting model to feature number 6, LjRoot228
+2026-12-08 18:46:25.942645 INFO::Fitting model to feature number 7, G3_LjRoot129
+2026-12-08 18:46:25.94473 INFO::Fitting model to feature number 8, LjRoot196
+2026-12-08 18:46:25.946874 INFO::Fitting model to feature number 9, G32_LjRoot291
+2026-12-08 18:46:25.948894 INFO::Fitting model to feature number 10, LjRoot259
+2026-12-08 18:46:25.950955 INFO::Fitting model to feature number 11, G11_LjRoot25
+2026-12-08 18:46:25.952963 INFO::Fitting model to feature number 12, G8_LjRoot126
+2026-12-08 18:46:25.95499 INFO::Fitting model to feature number 13, LjRoot17
+2026-12-08 18:46:25.957059 INFO::Fitting model to feature number 14, G2_LjRoot102
+2026-12-08 18:46:25.968514 INFO::Fitting model to feature number 15, G16_LjRoot125
+2026-12-08 18:46:25.971142 INFO::Fitting model to feature number 16, LjRoot82
+2026-12-08 18:46:25.973055 INFO::Fitting model to feature number 17, G20_LjRoot162
+2026-12-08 18:46:25.974792 INFO::Fitting model to feature number 18, LjRoot183
+2026-12-08 18:46:25.976536 INFO::Fitting model to feature number 19, G1_LjRoot134
+2026-12-08 18:46:25.978402 INFO::Fitting model to feature number 20, LjRoot71
+2026-12-08 18:46:25.980177 INFO::Fitting model to feature number 21, LjRoot289
+2026-12-08 18:46:25.981861 INFO::Fitting model to feature number 22, LjRoot3
+2026-12-08 18:46:25.983763 INFO::Fitting model to feature number 23, G4_LjRoot26
+2026-12-08 18:46:25.985423 INFO::Fitting model to feature number 24, LjRoot18
+2026-12-08 18:46:25.987055 INFO::Fitting model to feature number 25, G6_LjRoot130
+2026-12-08 18:46:25.988709 INFO::Fitting model to feature number 26, G17_LjRoot232
+2026-12-08 18:46:25.990343 INFO::Fitting model to feature number 27, LjRoot227
+2026-12-08 18:46:25.991971 INFO::Fitting model to feature number 28, LjRoot219
+2026-12-08 18:46:25.994687 INFO::Fitting model to feature number 29, LjRoot122
+2026-12-08 18:46:25.996765 INFO::Fitting model to feature number 30, LjRoot243
+2026-12-08 18:46:25.998636 INFO::Fitting model to feature number 31, G12_LjRoot70
+2026-12-08 18:46:26.000464 INFO::Fitting model to feature number 32, G29_LjRoot226
+2026-12-08 18:46:26.002283 INFO::Fitting model to feature number 33, G22_LjRoot238
+2026-12-08 18:46:26.004022 INFO::Fitting model to feature number 34, LjRoot237
+2026-12-08 18:46:26.005748 INFO::Fitting model to feature number 35, G7_LjRoot117
+2026-12-08 18:46:26.007529 INFO::Fitting model to feature number 36, LjRoot10
+2026-12-08 18:46:26.009285 INFO::Fitting model to feature number 37, LjRoot229
+2026-12-08 18:46:26.011 INFO::Fitting model to feature number 38, G5_LjRoot105
+2026-12-08 18:46:26.012747 INFO::Fitting model to feature number 39, LjRoot11
+2026-12-08 18:46:26.014542 INFO::Fitting model to feature number 40, G36_LjRoot142
+2026-12-08 18:46:26.016342 INFO::Fitting model to feature number 41, G14_LjRoot22
+2026-12-08 18:46:26.01811 INFO::Fitting model to feature number 42, LjRoot285
+2026-12-08 18:46:26.019957 INFO::Fitting model to feature number 43, LjRoot240
+2026-12-08 18:46:26.021826 INFO::Fitting model to feature number 44, LjRoot248
+2026-12-08 18:46:26.023612 INFO::Fitting model to feature number 45, G35_LjRoot145
+2026-12-08 18:46:26.02534 INFO::Fitting model to feature number 46, LjRoot89
+2026-12-08 18:46:26.027041 INFO::Fitting model to feature number 47, LjRoot1
+2026-12-08 18:46:26.028744 INFO::Fitting model to feature number 48, G30_LjRoot2
+2026-12-08 18:46:26.030397 INFO::Fitting model to feature number 49, LjRoot277
+2026-12-08 18:46:26.032038 INFO::Fitting model to feature number 50, LjRoot152
+2026-12-08 18:46:26.033641 INFO::Fitting model to feature number 51, G33_LjRoot104
+2026-12-08 18:46:26.035265 INFO::Fitting model to feature number 52, G27_LjRoot78
+2026-12-08 18:46:26.036891 INFO::Fitting model to feature number 53, LjRoot30
+2026-12-08 18:46:26.038567 INFO::Fitting model to feature number 54, LjRoot295
+2026-12-08 18:46:26.040276 INFO::Fitting model to feature number 55, LjRoot296
+2026-12-08 18:46:26.041969 INFO::Fitting model to feature number 56, LjRoot257
+2026-12-08 18:46:26.043698 INFO::Fitting model to feature number 57, G9_LjRoot131
+2026-12-08 18:46:26.045471 INFO::Fitting model to feature number 58, G24_LjRoot12
+2026-12-08 18:46:26.047199 INFO::Fitting model to feature number 59, LjRoot244
+2026-12-08 18:46:26.048922 INFO::Fitting model to feature number 60, G15_LjRoot29
+2026-12-08 18:46:26.050587 INFO::Fitting model to feature number 61, LjRoot230
+2026-12-08 18:46:26.052326 INFO::Fitting model to feature number 62, LjRoot258
+2026-12-08 18:46:26.053952 INFO::Fitting model to feature number 63, LjRoot8
+2026-12-08 18:46:26.055591 INFO::Fitting model to feature number 64, LjRoot220
+2026-12-08 18:46:26.057205 INFO::Fitting model to feature number 65, G34_LjRoot233
+2026-12-08 18:46:26.058829 INFO::Fitting model to feature number 66, LjRoot80
+2026-12-08 18:46:26.060515 INFO::Fitting model to feature number 67, LjRoot247
+2026-12-08 18:46:26.062176 INFO::Fitting model to feature number 68, LjRoot58
+2026-12-08 18:46:26.063882 INFO::Fitting model to feature number 69, LjRoot261
+2026-12-08 18:46:26.065516 INFO::Fitting model to feature number 70, G31_LjRoot101
+2026-12-08 18:46:26.067181 INFO::Fitting model to feature number 71, LjRoot28
+2026-12-08 18:46:26.068894 INFO::Fitting model to feature number 72, G25_LjRoot27
+2026-12-08 18:46:26.070525 INFO::Fitting model to feature number 73, LjRoot288
+2026-12-08 18:46:26.072202 INFO::Fitting model to feature number 74, LjRoot100
+2026-12-08 18:46:26.084464 INFO::Counting total values for each feature
+2026-12-08 18:46:26.09019 INFO::Writing filtered data to file Maaslin2_rhizo/features/filtered_data.tsv
+2026-12-08 18:46:26.092462 INFO::Writing filtered, normalized data to file Maaslin2_rhizo/features/filtered_data_norm.tsv
+2026-12-08 18:46:26.094272 INFO::Writing filtered, normalized, transformed data to file Maaslin2_rhizo/features/filtered_data_norm_transformed.tsv
+2026-12-08 18:46:26.096256 WARNING::Deleting existing residuals file: Maaslin2_rhizo/fits/residuals.rds
+2026-12-08 18:46:26.097434 INFO::Writing residuals to file Maaslin2_rhizo/fits/residuals.rds
+2026-12-08 18:46:26.098377 WARNING::Deleting existing fitted file: Maaslin2_rhizo/fits/fitted.rds
+2026-12-08 18:46:26.099149 INFO::Writing fitted values to file Maaslin2_rhizo/fits/fitted.rds
+2026-12-08 18:46:26.099888 INFO::Writing all results to file (ordered by increasing q-values): Maaslin2_rhizo/all_results.tsv
+2026-12-08 18:46:26.101681 INFO::Writing the significant results (those which are less than or equal to the threshold of 0.250000 ) to file (ordered by increasing q-values): Maaslin2_rhizo/significant_results.tsv

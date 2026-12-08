@@ -204,14 +204,6 @@ feature_keep_pa <- rownames(metabolites_Lj)[keep_idx]
 
 feature_other <- setdiff(rownames(metabolites_Lj), feature_keep_pa)
 
-# cidx <- design_Lj[Genotype == "control", Sample_ID]
-# cidx <- which(colnames(metabolites_Lj) %in% cidx)
-# ct_all0 <- apply(metabolites_Lj[,cidx], 1, function(x) all(x == 0))
-# zcidx <- which(ct_all0)
-
-# pres_met <- apply(metabolites_Lj[,-cidx], 1, function(x) mean(x != 0) > 0.1)
-# feature_keep_pa <- names(ct_all0)[ct_all0 & pres_met]
-
 set.seed(1793694715)
 tobit_fit_Lj <- Tobit_model2(
   metabolites = metabolites_Lj[feature_other,],
@@ -335,9 +327,9 @@ colnames(metabolite_data_Hv) <- gsub("Sample", "", colnames(metabolite_data_Hv))
 
 fwrite(
   metabolite_data_Lj,
-  file = "../10_suppl_tables/suppl_tab_filtered_feature_table_lotus_pqn.csv"
+  file = "../10_suppl_tables/suppl_table_5_filtered_feature_table_lotus_pqn.csv"
 )
 fwrite(
   metabolite_data_Hv,
-  file = "../10_suppl_tables/suppl_tab_filtered_feature_table_Hordeum_pqn.csv"
+  file = "../10_suppl_tables/suppl_table_6_filtered_feature_table_Hordeum_pqn.csv"
 )

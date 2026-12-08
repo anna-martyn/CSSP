@@ -174,12 +174,13 @@ p_vals_dt[p_adj > 0.05 & diff != 0, text := "▲"]
 p_vals_dt[, y_pos := y_pos * 1.05]
 
 # Manually adjusting y-position of some labels for aesthetic reasons
-p_vals_dt[p_adj > 0.05 & diff != 0 & grepl("F848", Feature), y_pos := 1100]
-p_vals_dt[p_adj > 0.05 & diff != 0 & grepl("F439", Feature), y_pos := 800]
-p_vals_dt[Genotype == "nsp1" & grepl("F441", Feature), y_pos := 0]
+p_vals_dt[p_adj > 0.05 & diff != 0 & grepl("F848", Feature), y_pos := 1500]
+p_vals_dt[p_adj > 0.05 & diff != 0 & grepl("F439", Feature), y_pos := 1200]
+p_vals_dt[Genotype %in% c("ccamk", "nsp1", "nsp2") & grepl("F441", Feature), y_pos := c(1500, 500, 500)]
 p_vals_dt[Genotype == "nsp2" & grepl("F903", Feature), y_pos := 200]
 p_vals_dt[Genotype == "nsp1" & grepl("F932", Feature), y_pos := 50000]
-p_vals_dt[Genotype == "nsp2" & grepl("F270", Feature), y_pos := 14000]
+p_vals_dt[Genotype %in% c("nsp1", "nsp2") & grepl("F270", Feature), y_pos := c(5000, 14000)]
+p_vals_dt[Genotype %in% c("nsp1", "nsp2") & grepl("F1783", Feature), y_pos := 250]
 
 # Setting factor level
 metabolite_long_Lj[,
@@ -351,10 +352,11 @@ p_vals_dt[, y_pos := y_pos * 1.05]
 
 # Manually adjusting y-position of some labels for aesthetic reasons
 p_vals_dt[p_adj > 0.05 & diff != 0, y_pos := 50]
-p_vals_dt[Genotype %in% c("nsp1", "nsp2") & grepl("F1541", Feature), y_pos := c(160, 130)]
+p_vals_dt[Genotype %in% c("ccamk", "nsp1", "nsp2") & grepl("F1541", Feature), y_pos := c(50, 160, 130)]
+p_vals_dt[Genotype %in% c("ccamk", "nsp1", "nsp2") & grepl("F2320", Feature), y_pos := 100]
 # p_vals_dt[Genotype == "ccamk" & grepl("F2970", Feature), y_pos := 750]
 # p_vals_dt[Genotype == "symrk" & grepl("F3094", Feature), y_pos := 1900]
-p_vals_dt[Genotype == "nsp1" & grepl("F2155", Feature), y_pos := 22000]
+p_vals_dt[Genotype %in% c("ccamk", "nsp1") & grepl("F2155", Feature), y_pos := c(12000, 23000)]
 
 # Setting factor level
 metabolite_long_Hv[,

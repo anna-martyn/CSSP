@@ -209,7 +209,7 @@ Feat_tab_Lj <- data.table(Feature = rownames(Feat_tab_Lj), Feat_tab_Lj)
 res_Lj <- merge(res_Lj, Feat_tab_Lj, by = "Feature")
 res_Lj <- merge(res_Lj, annotation_Lj, by = "Feature", all.x = TRUE)
 
-fwrite(res_Lj, "../10_suppl_tables/Lotus_metabolite_test_results_tobit.csv")
+fwrite(res_Lj, "../10_suppl_tables/suppl_table_7_Lotus_metabolite_test_results.csv")
 fwrite(res_Lj, "1_tables/Lotus_metabolite_test_results_tobit.csv")
 
 ## Hordeum ---------------------------------------------------------------------
@@ -337,7 +337,7 @@ Feat_tab_Hv <- data.table(Feature = rownames(Feat_tab_Hv), Feat_tab_Hv)
 res_Hv <- merge(res_Hv, Feat_tab_Hv, by = "Feature")
 res_Hv <- merge(res_Hv, annotation_Hv, by = "Feature", all.x = TRUE)
 
-fwrite(res_Hv, "../10_suppl_tables/Hordeum_metabolite_test_results_tobit.csv")
+fwrite(res_Hv, "../10_suppl_tables/suppl_table_8_Hordeum_metabolite_test_results.csv")
 fwrite(res_Hv, "1_tables/Hordeum_metabolite_test_results_tobit.csv")
 
 # Residual suppl. figure
@@ -359,5 +359,5 @@ ggsave(
 # Zero vs. non-zero tables
 openxlsx::write.xlsx(
   list("Lotus" = no_test_dt_Lj, "Hordeum" = no_test_dt_Hv),
-  file = "../10_suppl_tables/suppl_tab_metabolites_zero_vs_nonzero.xlsx"
+  file = "../10_suppl_tables/suppl_table_9_metabolites_zero_vs_nonzero.xlsx"
 )
