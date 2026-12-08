@@ -1,0 +1,16 @@
+host	compound	n_injections	CV_pct	min_pct_of_mean	max_pct_of_mean	n_outside_2SD	n_outside_3SD
+Hordeum	Camphoric acid	7	3.3	93.8	103.8	0	0
+Hordeum	Cinnamic acid	7	5.2	92.8	106	0	0
+Hordeum	Epicatechin	7	20.4	71.9	125.2	0	0
+Hordeum	Ferulic acid	7	19.7	71.9	124.8	0	0
+Hordeum	Fumaric acid	7	7.9	86.2	111.2	0	0
+Hordeum	Ketopinic acid	7	4.9	92.7	105.3	0	0
+Hordeum	L-Tryptophan	7	9.5	81.1	111.1	0	0
+Hordeum	Malic acid	7	8.8	88.1	109	0	0
+Hordeum	Naringenin	7	4.9	91	104.9	0	0
+Hordeum	Salicylic acid	7	3.7	94	104.3	0	0
+Hordeum	Suberic acid	7	3.3	95.5	103.9	0	0
+Hordeum	Succinic acid	7	4.7	93	106.5	0	0
+Hordeum	p-Coumaric acid	7	7.5	87.1	107.7	0	0
+Lotus	(+)-Abscisic acid-d6	9	5.5	91.9	106.6	0	0
+Lotus	Vanillin-(phenyl-13C6)	9	3.5	94.9	104.8	0	0

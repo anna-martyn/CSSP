@@ -297,8 +297,9 @@ counts %>%
 # Composition of non-SynCom reads per sample: features with >= min_share % of
 # wild-type non-SynCom reads (either compartment) are shown individually
 show_ids <- unique(rank_wt$ASV[rank_wt$pct_of_nonSynCom >= min_share])
+# Legend labels: full feature ID, followed by a short description if available
 lab <- function(id) ifelse(id %in% names(feature_labels),
-                           feature_labels[id], substr(id, 1, 8))
+                           paste0(id, " (", feature_labels[id], ")"), id)
 
 comp_df <- counts %>%
   filter(host == "Hordeum") %>%
@@ -324,8 +325,16 @@ p_comp <- ggplot(comp_df, aes(rep, pct, fill = feature)) +
   scale_y_continuous(expand = expansion(mult = c(0, 0.05))) +
   labs(x = "Biological replicate", y = "Non-SynCom reads (% of all reads)") +
   theme_bw() +
-  theme(strip.text.x = element_text(face = "italic"))
+  theme(strip.text.x = element_text(face = "italic"),
+        legend.position = "bottom",
+        legend.text = element_text(size = 6)) +
+  guides(fill = guide_legend(ncol = 1))
 print(p_comp)
+
+# Save stacked barplot and the underlying data
+ggsave(file.path(out_dir, "Hordeum_nonSynCom_composition_stackedbp.pdf"), p_comp,
+       width = 18, height = 12, units = "cm")
+write_tsv(comp_df, file.path(out_dir, "Hordeum_nonSynCom_composition_per_sample.tsv"))
 
 # 3b) Share of the Enterobacterales strain per sample --------------------------
 entero <- counts %>%
@@ -490,24 +499,37 @@ p_share_si <- p_share +
   small_text
 p_share_si$layers[[3]]$aes_params$size <- 6 / .pt
 
-# (B) Composition of non-SynCom reads in Hordeum
-p_comp_si <- p_comp + small_text +
-  theme(legend.position = "bottom") +
-  guides(fill = guide_legend(ncol = 2))
-
-# (C) PCoA and (D) fold-change comparison: legends at the bottom
+# (B) PCoA
 p_pcoa_si <- p_pcoa + small_text +
-  theme(legend.position = "bottom", legend.box = "vertical",
-        legend.spacing.y = unit(0, "cm"))
-p_da_si <- p_da + small_text +
-  theme(legend.position = "bottom", legend.box = "vertical",
-        legend.spacing.y = unit(0, "cm"))
+  theme(legend.position = "right",
+        legend.key.size = unit(0.25, "cm"))
 
-row1 <- plot_grid(p_share_si, p_comp_si, ncol = 2, labels = c("A", "B"),
-                  label_size = 8, rel_widths = c(1, 1.3))
-row2 <- plot_grid(p_pcoa_si, p_da_si, ncol = 2, labels = c("C", "D"),
-                  label_size = 8, align = "h", axis = "tb")
+# (C) Composition of non-SynCom reads in Hordeum, without legend
+p_comp_si <- p_comp + small_text +
+  theme(legend.position = "none",
+        axis.text.x = element_text(size = 6, colour = "black"))
+
+# Legend of (C), one column, placed to the right of C
+lgd_comp <- ggpubr::get_legend(
+  p_comp + small_text +
+    theme(legend.position = "right",
+          legend.justification = "left",
+          legend.key.size = unit(0.25, "cm"),
+          legend.spacing.y = unit(0, "cm")) +
+    guides(fill = guide_legend(ncol = 1)),
+  position = "right"
+)
+
+# Row 1: A + B
+row1 <- plot_grid(p_share_si, p_pcoa_si, ncol = 2, labels = c("A", "B"),
+                  label_size = 8, rel_widths = c(1, 1.1),
+                  align = "h", axis = "tb")
+
+# Row 2: C + its legend
+row2 <- plot_grid(p_comp_si, lgd_comp, ncol = 2, labels = c("C", ""),
+                  label_size = 8, rel_widths = c(1.2, 1))
+
 fig_si <- plot_grid(row1, row2, ncol = 1, rel_heights = c(1, 1))
 
 ggsave(file.path(out_dir, "Suppl_Figure10_contaminants.pdf"), fig_si,
-       width = 18, height = 20, units = "cm")
+       width = 18, height = 15, units = "cm")

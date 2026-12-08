@@ -1,0 +1,17 @@
+host	compartment	mutant	mut_reads_in_WT_ASVs_pct	WT_reads_in_mut_ASVs_pct
+Lotus	Rhizosphere	symrk	99.2	97
+Lotus	Rhizosphere	ccamk	76.7	97.5
+Lotus	Rhizosphere	nsp1	99.8	98.5
+Lotus	Rhizosphere	nsp2	98.3	97.3
+Lotus	Root	symrk	98.1	94
+Lotus	Root	ccamk	77.1	93.3
+Lotus	Root	nsp1	95.5	95.8
+Lotus	Root	nsp2	96.1	95.3
+Hordeum	Rhizosphere	symrk	69	73.8
+Hordeum	Rhizosphere	ccamk	78.5	71.9
+Hordeum	Rhizosphere	nsp1	70.3	74.1
+Hordeum	Rhizosphere	nsp2	67.8	73.8
+Hordeum	Root	symrk	95	94.6
+Hordeum	Root	ccamk	93.6	91.8
+Hordeum	Root	nsp1	94.8	94.7
+Hordeum	Root	nsp2	92.6	94.1
