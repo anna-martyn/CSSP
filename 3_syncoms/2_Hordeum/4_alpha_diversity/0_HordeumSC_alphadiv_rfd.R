@@ -21,16 +21,6 @@ asv_table <- fread(
 )
 design <- fread("../1_data/HordeumSC_metadata.txt", drop = 4:6)
 
-design <- design[
-  !SampleID %in%
-    c(
-      "Hv_WT_HvSC_only_rhizo_3",
-      "Hv_WT_HvSC_only_endo_3",
-      "Hv_ccamk_HvSC_only_rhizo_1"
-    )
-]
-asv_table <- asv_table[, c("ASVid", design$SampleID), with = FALSE]
-
 # Computing alpha diversity
 div <- diversity(asv_table[,-1], MARGIN = 2)
 alpha_filt <- data.table(SampleID = names(div), Shannon = div)

@@ -18,12 +18,6 @@ setnames(asv_table_all, old = names(asv_table_all)[1], new = "ASVid")
 
 design <- fread("../1_data/HordeumSC_metadata.txt")
 
-design <- design[
-  !SampleID %in% c("Hv_WT_HvSC_only_rhizo_3", "Hv_WT_HvSC_only_endo_3")
-]
-asv_table_all <- asv_table_all[, c("ASVid", design$SampleID), with = FALSE]
-
-
 # Filtered ASV table where only ASVs matched to SynCom sequences are kept
 asv_table_matched <- asv_table_all[grepl("_", ASVid)]
 

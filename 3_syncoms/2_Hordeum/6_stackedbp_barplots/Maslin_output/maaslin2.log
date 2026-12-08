@@ -1,57 +1,57 @@
-2026-12-06 17:44:51.666233 INFO::Writing function arguments to log file
-2026-12-06 17:44:51.666715 DEBUG::Function arguments
-2026-12-06 17:44:51.666895 DEBUG::Output folder: Maslin_output
-2026-12-06 17:44:51.667043 DEBUG::Min Abundance: 0.000000
-2026-12-06 17:44:51.667183 DEBUG::Min Prevalence: 0.100000
-2026-12-06 17:44:51.667309 DEBUG::Normalization: TSS
-2026-12-06 17:44:51.667442 DEBUG::Transform: LOG
-2026-12-06 17:44:51.667561 DEBUG::Analysis method: LM
-2026-12-06 17:44:51.667684 DEBUG::Max significance: 0.250000
-2026-12-06 17:44:51.667803 DEBUG::Random effects:
-2026-12-06 17:44:51.667921 DEBUG::Fixed effects: Genotype
-2026-12-06 17:44:51.668035 DEBUG::Correction method: BH
-2026-12-06 17:44:51.668155 DEBUG::Standardize: TRUE
-2026-12-06 17:44:51.668269 DEBUG::Cores: 1
-2026-12-06 17:44:51.668377 INFO::Verifying options selected are valid
-2026-12-06 17:44:51.668827 INFO::Determining format of input files
-2026-12-06 17:44:51.66929 INFO::Input format is data samples as columns and metadata samples as rows
-2026-12-06 17:44:51.669866 DEBUG::Transformed data so samples are rows
-2026-12-06 17:44:51.670138 DEBUG::A total of 26 samples were found in both the data and metadata
-2026-12-06 17:44:51.670285 DEBUG::Reordering data/metadata to use same sample ordering
-2026-12-06 17:44:51.67065 INFO::Formula for fixed effects: expr ~  Genotype
-2026-12-06 17:44:51.671149 INFO::Factor detected for categorial metadata 'Genotype'. Provide a reference argument or manually set factor ordering to change reference level.
-2026-12-06 17:44:51.671551 INFO::Filter data based on min abundance and min prevalence
-2026-12-06 17:44:51.671938 INFO::Total samples in data: 26
-2026-12-06 17:44:51.672312 INFO::Min samples required with min abundance for a feature not to be filtered: 2.600000
-2026-12-06 17:44:51.672864 INFO::Total filtered features: 0
-2026-12-06 17:44:51.673318 INFO::Filtered feature names from abundance and prevalence filtering:
-2026-12-06 17:44:51.673962 INFO::Total filtered features with variance filtering: 0
-2026-12-06 17:44:51.674438 INFO::Filtered feature names from variance filtering:
-2026-12-06 17:44:51.674831 INFO::Running selected normalization method: TSS
-2026-12-06 17:44:51.675464 INFO::Applying z-score to standardize continuous metadata
-2026-12-06 17:44:51.677112 INFO::Running selected transform method: LOG
-2026-12-06 17:44:51.677776 INFO::Running selected analysis method: LM
-2026-12-06 17:44:51.678389 INFO::Fitting model to feature number 1, Bacillales
-2026-12-06 17:44:51.680156 INFO::Fitting model to feature number 2, Burkholderiales
-2026-12-06 17:44:51.681989 INFO::Fitting model to feature number 3, Caulobacterales
-2026-12-06 17:44:51.683897 INFO::Fitting model to feature number 4, Corynebacteriales
-2026-12-06 17:44:51.685872 INFO::Fitting model to feature number 5, Enterobacterales
-2026-12-06 17:44:51.687816 INFO::Fitting model to feature number 6, Micrococcales
-2026-12-06 17:44:51.689636 INFO::Fitting model to feature number 7, Propionibacteriales
-2026-12-06 17:44:51.691356 INFO::Fitting model to feature number 8, Pseudomonadales
-2026-12-06 17:44:51.69302 INFO::Fitting model to feature number 9, Rhizobiales
-2026-12-06 17:44:51.694913 INFO::Fitting model to feature number 10, Rhodobacterales
-2026-12-06 17:44:51.696538 INFO::Fitting model to feature number 11, Rhodospirillales
-2026-12-06 17:44:51.698159 INFO::Fitting model to feature number 12, Sphingobacteriales
-2026-12-06 17:44:51.699787 INFO::Fitting model to feature number 13, Sphingomonadales
-2026-12-06 17:44:51.701646 INFO::Fitting model to feature number 14, Xanthomonadales
-2026-12-06 17:44:51.70608 INFO::Counting total values for each feature
-2026-12-06 17:44:51.707941 INFO::Writing filtered data to file Maslin_output/features/filtered_data.tsv
-2026-12-06 17:44:51.709027 INFO::Writing filtered, normalized data to file Maslin_output/features/filtered_data_norm.tsv
-2026-12-06 17:44:51.709993 INFO::Writing filtered, normalized, transformed data to file Maslin_output/features/filtered_data_norm_transformed.tsv
-2026-12-06 17:44:51.710968 WARNING::Deleting existing residuals file: Maslin_output/fits/residuals.rds
-2026-12-06 17:44:51.711645 INFO::Writing residuals to file Maslin_output/fits/residuals.rds
-2026-12-06 17:44:51.712251 WARNING::Deleting existing fitted file: Maslin_output/fits/fitted.rds
-2026-12-06 17:44:51.712893 INFO::Writing fitted values to file Maslin_output/fits/fitted.rds
-2026-12-06 17:44:51.713434 INFO::Writing all results to file (ordered by increasing q-values): Maslin_output/all_results.tsv
-2026-12-06 17:44:51.714424 INFO::Writing the significant results (those which are less than or equal to the threshold of 0.250000 ) to file (ordered by increasing q-values): Maslin_output/significant_results.tsv
+2026-12-08 08:06:51.839641 INFO::Writing function arguments to log file
+2026-12-08 08:06:51.841087 DEBUG::Function arguments
+2026-12-08 08:06:51.841486 DEBUG::Output folder: Maslin_output
+2026-12-08 08:06:51.84187 DEBUG::Min Abundance: 0.000000
+2026-12-08 08:06:51.842235 DEBUG::Min Prevalence: 0.100000
+2026-12-08 08:06:51.842599 DEBUG::Normalization: TSS
+2026-12-08 08:06:51.842959 DEBUG::Transform: LOG
+2026-12-08 08:06:51.843311 DEBUG::Analysis method: LM
+2026-12-08 08:06:51.843662 DEBUG::Max significance: 0.250000
+2026-12-08 08:06:51.844024 DEBUG::Random effects:
+2026-12-08 08:06:51.844372 DEBUG::Fixed effects: Genotype
+2026-12-08 08:06:51.844707 DEBUG::Correction method: BH
+2026-12-08 08:06:51.845063 DEBUG::Standardize: TRUE
+2026-12-08 08:06:51.845393 DEBUG::Cores: 1
+2026-12-08 08:06:51.845727 INFO::Verifying options selected are valid
+2026-12-08 08:06:51.846773 INFO::Determining format of input files
+2026-12-08 08:06:51.847782 INFO::Input format is data samples as columns and metadata samples as rows
+2026-12-08 08:06:51.848987 DEBUG::Transformed data so samples are rows
+2026-12-08 08:06:51.849553 DEBUG::A total of 29 samples were found in both the data and metadata
+2026-12-08 08:06:51.849902 DEBUG::Reordering data/metadata to use same sample ordering
+2026-12-08 08:06:51.850708 INFO::Formula for fixed effects: expr ~  Genotype
+2026-12-08 08:06:51.851727 INFO::Factor detected for categorial metadata 'Genotype'. Provide a reference argument or manually set factor ordering to change reference level.
+2026-12-08 08:06:51.852438 INFO::Filter data based on min abundance and min prevalence
+2026-12-08 08:06:51.852942 INFO::Total samples in data: 29
+2026-12-08 08:06:51.853385 INFO::Min samples required with min abundance for a feature not to be filtered: 2.900000
+2026-12-08 08:06:51.854123 INFO::Total filtered features: 0
+2026-12-08 08:06:51.854732 INFO::Filtered feature names from abundance and prevalence filtering:
+2026-12-08 08:06:51.85544 INFO::Total filtered features with variance filtering: 0
+2026-12-08 08:06:51.856762 INFO::Filtered feature names from variance filtering:
+2026-12-08 08:06:51.857718 INFO::Running selected normalization method: TSS
+2026-12-08 08:06:51.859148 INFO::Applying z-score to standardize continuous metadata
+2026-12-08 08:06:51.86211 INFO::Running selected transform method: LOG
+2026-12-08 08:06:51.863564 INFO::Running selected analysis method: LM
+2026-12-08 08:06:51.864889 INFO::Fitting model to feature number 1, Bacillales
+2026-12-08 08:06:51.868355 INFO::Fitting model to feature number 2, Burkholderiales
+2026-12-08 08:06:51.871701 INFO::Fitting model to feature number 3, Caulobacterales
+2026-12-08 08:06:51.873828 INFO::Fitting model to feature number 4, Corynebacteriales
+2026-12-08 08:06:51.875724 INFO::Fitting model to feature number 5, Enterobacterales
+2026-12-08 08:06:51.877652 INFO::Fitting model to feature number 6, Micrococcales
+2026-12-08 08:06:51.879567 INFO::Fitting model to feature number 7, Propionibacteriales
+2026-12-08 08:06:51.881477 INFO::Fitting model to feature number 8, Pseudomonadales
+2026-12-08 08:06:51.883303 INFO::Fitting model to feature number 9, Rhizobiales
+2026-12-08 08:06:51.885064 INFO::Fitting model to feature number 10, Rhodobacterales
+2026-12-08 08:06:51.886842 INFO::Fitting model to feature number 11, Rhodospirillales
+2026-12-08 08:06:51.888593 INFO::Fitting model to feature number 12, Sphingobacteriales
+2026-12-08 08:06:51.890321 INFO::Fitting model to feature number 13, Sphingomonadales
+2026-12-08 08:06:51.892097 INFO::Fitting model to feature number 14, Xanthomonadales
+2026-12-08 08:06:51.896469 INFO::Counting total values for each feature
+2026-12-08 08:06:51.898402 INFO::Writing filtered data to file Maslin_output/features/filtered_data.tsv
+2026-12-08 08:06:51.899501 INFO::Writing filtered, normalized data to file Maslin_output/features/filtered_data_norm.tsv
+2026-12-08 08:06:51.90051 INFO::Writing filtered, normalized, transformed data to file Maslin_output/features/filtered_data_norm_transformed.tsv
+2026-12-08 08:06:51.901681 WARNING::Deleting existing residuals file: Maslin_output/fits/residuals.rds
+2026-12-08 08:06:51.902432 INFO::Writing residuals to file Maslin_output/fits/residuals.rds
+2026-12-08 08:06:51.903079 WARNING::Deleting existing fitted file: Maslin_output/fits/fitted.rds
+2026-12-08 08:06:51.903804 INFO::Writing fitted values to file Maslin_output/fits/fitted.rds
+2026-12-08 08:06:51.904394 INFO::Writing all results to file (ordered by increasing q-values): Maslin_output/all_results.tsv
+2026-12-08 08:06:51.90545 INFO::Writing the significant results (those which are less than or equal to the threshold of 0.250000 ) to file (ordered by increasing q-values): Maslin_output/significant_results.tsv
