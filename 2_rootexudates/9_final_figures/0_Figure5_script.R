@@ -1,4 +1,4 @@
-pkg <- c("data.table", "ggplot2", "cowplot")
+pkg <- c("data.table", "ggplot2", "cowplot", "svglite")
 for(pk in pkg){
   library(pk, character.only = T)
 }
@@ -62,4 +62,12 @@ ggsave(
   height = 18,
   units = "cm",
   device = cairo_pdf
+)
+
+ggsave(
+  filename = "Figure5_LotusHordeum_rootexudates.svg",
+  plot = final_figure,
+  width = 16,
+  height = 18,
+  units = "cm"
 )
