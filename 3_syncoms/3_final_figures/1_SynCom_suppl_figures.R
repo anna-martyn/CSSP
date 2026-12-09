@@ -6,7 +6,7 @@ rm(list = ls())
 setwd(dirname(rstudioapi::getActiveDocumentContext()$path))
 
 # Loading packages
-pkg <- c("ggplot2", "ggtext", "ggpubr", "cowplot")
+pkg <- c("ggplot2", "ggtext", "ggpubr", "cowplot", "svglite")
 for(pk in pkg){
   library(pk, character.only = TRUE)
 }
@@ -114,6 +114,14 @@ final_plot2 <- plot_grid(
 # Saving supplementary figures
 ggsave(
   filename = "Suppl_Figure7_SynCom.pdf",
+  plot = final_plot1,
+  width = 18,
+  height = 22,
+  unit = "cm"
+)
+
+ggsave(
+  filename = "Suppl_Figure7_SynCom.svg",
   plot = final_plot1,
   width = 18,
   height = 22,

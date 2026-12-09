@@ -88,7 +88,7 @@ p_sig <- ggplot(df_ord, aes(x = Order, y = mean_RA, fill = Genotype)) +
     scales = "free"
   ) +
   scale_fill_manual(values = colors_geno, labels = genotype_labels_legend) +
-  scale_y_continuous(expand = expansion(mult = c(0, 0.05))) +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.15))) +
   labs(x = "", y = "Relative Abundance", fill = "Genotype") +
   main_theme +
   force_panelsizes(cols = c(5, 4, 8, 5), rows = 1) +
