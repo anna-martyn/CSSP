@@ -2,6 +2,7 @@
 library(data.table)
 library(VGAM)
 library(ggplot2)
+library(svglite)
 
 # Setting working directory to source file location
 setwd(dirname(rstudioapi::getActiveDocumentContext()$path))
@@ -148,12 +149,13 @@ set.seed(1793694715)
 resid_dt <- rbindlist(tobit_fit_Lj$resid)
 all_res <- resid_dt$Residuals
 # all_res <- unlist(tobit_fit_Lj$resid)
-dt <- data.table(
+dt_Lj <- data.table(
   resid = c(all_res, rnorm(length(all_res))),
-  Density = rep(c("Tobit residuals", "Simulated\nstd. normal"), each = length(all_res))
+  Density = rep(c("Tobit residuals", "Simulated\nstd. normal"), each = length(all_res)),
+  Plant = "Lotus"
 )
 
-resid_plot_Lj <- ggplot(dt, aes(x = resid, fill = Density, colour = Density)) +
+resid_plot_Lj <- ggplot(dt_Lj, aes(x = resid, fill = Density, colour = Density)) +
   geom_density(alpha = 0.4, linewidth = 0.5) +
   theme_bw()+
   scale_fill_manual(values = c("#1a80bb", "#a00000"))+
@@ -271,12 +273,13 @@ colnames(p_adj_Hv) <- colnames(p_vals_Hv)[-1]
 set.seed(1793694715)
 resid_dt <- rbindlist(tobit_fit_Hv$resid)
 all_res <- resid_dt$Residuals
-dt <- data.table(
+dt_Hv <- data.table(
   resid = c(all_res, rnorm(length(all_res))),
-  Density = rep(c("Tobit residuals", "Simulated\nstd. normal"), each = length(all_res))
+  Density = rep(c("Tobit residuals", "Simulated\nstd. normal"), each = length(all_res)),
+  Plant = "Hordeum"
 )
 
-resid_plot_Hv <- ggplot(dt, aes(x = resid, fill = Density, colour = Density)) +
+resid_plot_Hv <- ggplot(dt_Hv, aes(x = resid, fill = Density, colour = Density)) +
   geom_density(alpha = 0.4, linewidth = 0.5) +
   theme_bw()+
   scale_fill_manual(values = c("#1a80bb", "#a00000"))+
@@ -341,15 +344,37 @@ fwrite(res_Hv, "../10_suppl_tables/suppl_table_8_Hordeum_metabolite_test_results
 fwrite(res_Hv, "1_tables/Hordeum_metabolite_test_results_tobit.csv")
 
 # Residual suppl. figure
-resid_plot <- ggpubr::ggarrange(
-  resid_plot_Lj,
-  resid_plot_Hv,
-  common.legend = TRUE,
-  legend = "bottom"
-)
+dt <- rbind(dt_Lj, dt_Hv)
+
+resid_plot <- ggplot(dt, aes(x = resid, fill = Density, colour = Density)) +
+  geom_density(alpha = 0.4, linewidth = 0.5) +
+  facet_wrap(~Plant)+
+  theme_bw()+
+  scale_fill_manual(values = c("#1a80bb", "#a00000"))+
+  scale_color_manual(values = c("#1a80bb", "#a00000"))+
+  theme(
+    axis.title = element_text(size = 6, colour = 'black'),
+    axis.text.x = element_text(size = 6, colour = "black"),
+    axis.text.y = element_text(size = 6, colour = "black"),
+    plot.title = element_text(size = 6, hjust = 0.5),
+    strip.text = element_text(colour = 'black', size = 6, face = "bold"),
+    legend.text = element_text(size = 6, colour = 'black'),
+    legend.title = element_text(size = 6, colour = 'black'),
+    legend.position = "bottom",
+  ) +
+  labs(x = "Generalised residuals", y = "Probability density")+
+  NULL
 
 ggsave(
   "../9_final_figures/Suppl_Figure_12_tobit_resid.pdf",
+  resid_plot,
+  width = 160,
+  height = 90,
+  units = "mm"
+)
+
+ggsave(
+  "../9_final_figures/Suppl_Figure_12_tobit_resid.svg",
   resid_plot,
   width = 160,
   height = 90,
