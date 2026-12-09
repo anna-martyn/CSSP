@@ -111,7 +111,7 @@ metabolites_Lj <- metabolites_Lj[feat_keep, ]
 
 # Fitting Tobit regression model with Genotype as covariate (WT as 
 # reference level)
-tobit_fit_Lj <- Tobit_model2(
+tobit_fit_Lj <- tobit_logistic(
   metabolites = metabolites_Lj,
   meta_data = design_Lj_df,
   formula = ~Genotype,
@@ -234,7 +234,7 @@ metabolites_Hv <- metabolites_Hv[feat_keep, ]
 
 # Fitting Tobit regression model with Genotype as covariate (WT as 
 # reference level)
-tobit_fit_Hv <- Tobit_model2(
+tobit_fit_Hv <- tobit_logistic(
   metabolites = metabolites_Hv,
   meta_data = design_Hv_df,
   formula = ~Genotype,

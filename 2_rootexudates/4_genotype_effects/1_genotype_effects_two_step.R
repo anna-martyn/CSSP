@@ -26,7 +26,7 @@
 # logistf in the Tobit analysis.
 #
 # The results of the two-step approach are then compared to those of the Tobit
-# model (Tobit_model2) fitted exactly as in 0_genotype_effects.R.
+# model (tobit_logistic) fitted exactly as in 0_genotype_effects.R.
 
 # Setup -----------------------------------------------------------------------
 library(data.table)
@@ -254,7 +254,7 @@ analyse_species <- function(metabolite_data, design, annotation, species) {
   design_df <- dat$design
 
   ### Tobit model (identical to 0_genotype_effects.R) ----
-  tobit_fit <- Tobit_model2(
+  tobit_fit <- tobit_logistic(
     metabolites = metabolites,
     meta_data = design_df,
     formula = ~Genotype,

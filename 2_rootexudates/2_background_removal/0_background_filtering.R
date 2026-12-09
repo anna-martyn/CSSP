@@ -205,7 +205,7 @@ feature_keep_pa <- rownames(metabolites_Lj)[keep_idx]
 feature_other <- setdiff(rownames(metabolites_Lj), feature_keep_pa)
 
 set.seed(1793694715)
-tobit_fit_Lj <- Tobit_model2(
+tobit_fit_Lj <- tobit_logistic(
   metabolites = metabolites_Lj[feature_other,],
   meta_data = design_Lj_df,
   formula = ~Genotype,
@@ -263,7 +263,7 @@ feature_keep_pa <- rownames(metabolites_Hv)[keep_idx]
 feature_other <- setdiff(rownames(metabolites_Hv), feature_keep_pa)
 
 set.seed(1793694715)
-tobit_fit_Hv <- Tobit_model2(
+tobit_fit_Hv <- tobit_logistic(
   metabolites = metabolites_Hv[feature_other,],
   meta_data = design_Hv_df,
   formula = ~Genotype,
