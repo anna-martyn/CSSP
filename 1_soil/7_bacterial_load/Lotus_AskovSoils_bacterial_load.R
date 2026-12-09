@@ -29,6 +29,7 @@ library(tidyr)
 library(readr)
 library(ggplot2)
 library(cowplot)
+library(svglite)
 
 # Settings ---------------------------------------------------------------------
 
@@ -140,6 +141,9 @@ base_plot <- function(d, ylab) {
     facet_grid(compartment ~ soil, scales = "free_y") +
     scale_y_log10(breaks = scales::breaks_log(n = 5), labels = sci_labels) +
     scale_fill_manual(values = colors) +
+    scale_x_discrete(labels = function(x) {
+      parse(text = ifelse(x == "WT", x, paste0("italic(", x, ")")))
+    }) +
     labs(x = NULL, y = ylab) +
     theme_bw() +
     theme(
@@ -580,6 +584,14 @@ final_plot_soil <- plot_grid(
 # Save supplementary figure.
 ggsave(
   filename = file.path("Suppl_Figure5_spikein_soil.pdf"),
+  plot = final_plot_soil,
+  width = 18,
+  height = 16,
+  unit = "cm"
+)
+
+ggsave(
+  filename = file.path("Suppl_Figure5_spikein_soil.svg"),
   plot = final_plot_soil,
   width = 18,
   height = 16,
