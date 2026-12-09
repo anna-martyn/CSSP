@@ -52,7 +52,7 @@ hv_event_tag <- "Shutdown"
 # e.g. 448 = neg_230403_AnnaBatch4_448_RB4_1_16949)
 hv_sample_ids <- 448:471
 
-out_prefix <- "Suppl_Figure_S12_QC_control_charts"
+out_prefix <- "Suppl_Figure_S11_QC_control_charts"
 
 # Functions --------------------------------------------------------------------
 

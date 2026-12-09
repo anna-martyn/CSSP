@@ -31,6 +31,7 @@ library(tidyr)
 library(readr)
 library(ggplot2)
 library(cowplot)
+library(svglite)
 
 # Settings ---------------------------------------------------------------------
 
@@ -64,6 +65,15 @@ genotype_order    <- c("WT", "symrk", "ccamk", "nsp1", "nsp2")
 compartment_order <- c("Rhizosphere", "Root", "Nodules")
 colors <- c("WT" = "#A9C289", "symrk" = "#FEDA8B", "ccamk" = "#FDB366",
             "nsp1" = "#C0E4EF", "nsp2" = "#6EA6CD")
+
+# Italic labels for mutant names on the x-axis
+genotype_labels <- c(
+  "WT"    = "WT",
+  "symrk" = expression(italic("symrk")),
+  "ccamk" = expression(italic("ccamk")),
+  "nsp1"  = expression(italic("nsp1")),
+  "nsp2"  = expression(italic("nsp2"))
+)
 
 # Functions --------------------------------------------------------------------
 
@@ -116,6 +126,7 @@ base_plot <- function(d, ylab) {
     facet_wrap(~ compartment, scales = "free_y", nrow = 1) +
     scale_y_log10(breaks = scales::breaks_log(n = 5), labels = sci_labels) +
     scale_fill_manual(values = colors) +
+    scale_x_discrete(labels = genotype_labels) +
     labs(x = NULL, y = ylab) +
     theme_bw() +
     theme(legend.position = "none",
@@ -208,6 +219,7 @@ p0 <- ggplot(d0, aes(genotype, value, fill = genotype)) +
             inherit.aes = FALSE, size = 3.2) +
   facet_wrap(~ compartment, nrow = 1) +
   scale_fill_manual(values = colors) +
+  scale_x_discrete(labels = genotype_labels) +
   labs(x = NULL, y = "Non-SynCom reads (%)") +
   theme_bw() +
   theme(legend.position = "none",
@@ -467,5 +479,9 @@ final_plot_syncom <- plot_grid(
 )
 
 # Save supplementary figure.
-ggsave(filename = file.path("Suppl_Figure_spikein_SynCom.pdf"),
+ggsave(filename = file.path("Suppl_Figure9_spikein_SynCom.pdf"),
        plot = final_plot_syncom, width = 18, height = 12, unit = "cm")
+
+ggsave(filename = file.path("Suppl_Figure9_spikein_SynCom.svg"),
+       plot = final_plot_syncom, width = 18, height = 12, unit = "cm",
+       device = svglite::svglite)
