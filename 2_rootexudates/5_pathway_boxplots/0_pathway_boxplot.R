@@ -1,5 +1,5 @@
 # Setup ------------------------------------------------------------------------
-pkg <- c("data.table", "ggplot2", "ggtext", "ggh4x", "scales")
+pkg <- c("data.table", "ggplot2", "ggtext", "ggh4x", "scales", "svglite")
 for(pk in pkg){
   library(pk, character.only = TRUE)
 }
@@ -257,6 +257,13 @@ pathway_full[,
   )
 ]
 
+pathway_full[
+  Pathway == "Carbohy-\ndrates" &
+    Genotype %in% c("ccamk", "nsp2") &
+    Plant == "Hordeum",
+  Label_pos := rep(c(28000, 30000), each = 4)
+]
+
 # Plot
 box_plot <- ggplot(
   pathway_full,
@@ -269,7 +276,7 @@ box_plot <- ggplot(
     inherit.aes = FALSE,
     size = 20 / .pt
   ) +
-  facet_grid2(Plant ~ Pathway, scales = "free_y", independent = "y") +
+  facet_grid2(Pathway ~ Plant, scales = "free_y", independent = "y") +
   scale_fill_manual(values = cols, labels = legend_labels) +
   theme_bw() +
   theme(
@@ -303,14 +310,22 @@ box_plot <- ggplot(
     )
   ) +
   scale_y_continuous(labels = scientific)+
-  expand_limits(y = 0)+
+  # expand_limits(y = 0)+
   NULL
 
 # Saving figure
 ggsave(
   "../9_final_figures/Suppl_Fig6.pdf",
   box_plot,
-  width = 18,
-  height = 12,
+  width = 15,
+  height = 22,
+  units = "cm"
+)
+
+ggsave(
+  "../9_final_figures/Suppl_Fig6.svg",
+  box_plot,
+  width = 15,
+  height = 22,
   units = "cm"
 )
