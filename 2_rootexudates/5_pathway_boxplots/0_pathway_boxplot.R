@@ -318,7 +318,7 @@ ggsave(
   "../9_final_figures/Suppl_Fig6.pdf",
   box_plot,
   width = 15,
-  height = 22,
+  height = 15,
   units = "cm"
 )
 
@@ -326,6 +326,6 @@ ggsave(
   "../9_final_figures/Suppl_Fig6.svg",
   box_plot,
   width = 15,
-  height = 22,
+  height = 15,
   units = "cm"
 )
