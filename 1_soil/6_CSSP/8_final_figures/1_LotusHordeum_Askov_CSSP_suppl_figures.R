@@ -6,7 +6,7 @@ rm(list = ls())
 setwd(dirname(rstudioapi::getActiveDocumentContext()$path))
 
 # Loading packages
-pkg <- c("ggplot2", "cowplot", "ggpubr")
+pkg <- c("ggplot2", "cowplot", "ggpubr", "svglite")
 for(pk in pkg){
   library(pk, character.only = TRUE)
 }
@@ -207,3 +207,10 @@ ggsave(
   unit = "cm"
 )
 
+ggsave(
+  "Suppl_Figure2_Askov_CSSP.svg",
+  final_plot,
+  width = 18,
+  height = 14,
+  unit = "cm"
+)

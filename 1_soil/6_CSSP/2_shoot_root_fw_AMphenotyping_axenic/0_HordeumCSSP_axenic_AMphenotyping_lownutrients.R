@@ -200,7 +200,7 @@ am_plot <- ggplot(
     expand = expansion(mult = c(0, 0.02))
   ) +
   main_theme +
-  ylab("Occurence of AM structures (%)") +
+  ylab("Occurrence of AM structures (%)") +
   theme(
     legend.position = "none",
     axis.title.x = element_blank(),
@@ -216,8 +216,6 @@ am_plot <- ggplot(
       nsp2 = expression(italic("nsp2"))
     )
   )
-
-am_plot
 
 # Save plot --------------------------------------------------------------------
 write.csv(
