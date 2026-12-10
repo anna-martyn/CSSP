@@ -250,12 +250,12 @@ for(i in seq_along(ASV_names)) {
   df <- get(ASV_names[i])
   
   # Assigning non-top 20 orders to 'Other' and set factor order
-  df$Order <- ifelse(df$Order %in% colors$Order, df$Order, "Other")
-  df$Order <- factor(df$Order, levels = colors$Order)
+  df$Order <- ifelse(df$Order %in% top_orders, df$Order, "Other")
+  df$Order <- factor(df$Order, levels = c(sort(top_orders), "Other"))
   df$Order <- droplevels(df$Order)
   
   df_counts <- get_order_counts(df)
-  df_counts$Order <- factor(df_counts$Order, levels = colors$Order)
+  df_counts$Order <- factor(df_counts$Order, levels = levels(df$Order))
   
   p <- ggplot(df_counts, aes(x = 1, y = Count, fill = Order)) +
     geom_bar(width = 1, stat = "identity") +

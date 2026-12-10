@@ -139,16 +139,16 @@ combined <- plot_grid(
   row3,
   legend_p7,
   ncol = 1,
-  rel_heights = c(0.2, 0.34, 0.29, 0.17)
+  rel_heights = c(0.22, 0.36, 0.31, 0.11)
 )
 
 # Saving final figure and add a box around the piecharts
 pdf("Figure1_Askov_bulk.pdf", width = 14/2.54, height = 16/2.54)
   combined
-  grid.draw(linesGrob(x = unit(c(0.35, 0.51), "npc"), y = unit(c(0.38, 0.45), "npc")))
-  grid.draw(linesGrob(x = unit(c(0.35, 0.51), "npc"), y = unit(c(0.24, 0.17), "npc")))
-  grid.draw(linesGrob(x = unit(c(0.51, 0.98), "npc"), y = unit(c(0.17, 0.17), "npc")))
-  grid.draw(linesGrob(x = unit(c(0.51, 0.98), "npc"), y = unit(c(0.45, 0.45), "npc")))
-  grid.draw(linesGrob(x = unit(c(0.98, 0.98), "npc"), y = unit(c(0.17, 0.45), "npc")))
-  grid.draw(linesGrob(x = unit(c(0.51, 0.51), "npc"), y = unit(c(0.17, 0.45), "npc")))
+  grid.draw(linesGrob(x = unit(c(0.35, 0.51), "npc"), y = unit(c(0.33, 0.4), "npc")))
+  grid.draw(linesGrob(x = unit(c(0.35, 0.51), "npc"), y = unit(c(0.19, 0.12), "npc")))
+  grid.draw(linesGrob(x = unit(c(0.51, 0.98), "npc"), y = unit(c(0.12, 0.12), "npc")))
+  grid.draw(linesGrob(x = unit(c(0.51, 0.98), "npc"), y = unit(c(0.4, 0.4), "npc")))
+  grid.draw(linesGrob(x = unit(c(0.98, 0.98), "npc"), y = unit(c(0.12, 0.4), "npc")))
+  grid.draw(linesGrob(x = unit(c(0.51, 0.51), "npc"), y = unit(c(0.12, 0.4), "npc")))
 dev.off()
