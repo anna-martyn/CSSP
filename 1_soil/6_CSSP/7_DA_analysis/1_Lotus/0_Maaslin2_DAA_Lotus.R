@@ -472,9 +472,13 @@ bar_plot <- ggplot(
 # Axis title panel
 p_axis_title <- ggplot() +
   theme_void() +
-  geom_text(aes(x = -10, y = 0, label = "RA in WT"),
-            fontface = "bold", size = 6/.pt) +
-  xlab(NULL) + ylab(NULL)
+  geom_text(
+    aes(x = -10, y = 0, label = "RA in WT"),
+    fontface = "bold",
+    size = 6 / .pt
+  ) +
+  xlab(NULL) +
+  ylab(NULL)
 
 # Saving plots -----------------------------------------------------------------
 saveRDS(object = heatmap, "1_rds_files/LotusCSSP_Askov_DA_heatmap.rds")

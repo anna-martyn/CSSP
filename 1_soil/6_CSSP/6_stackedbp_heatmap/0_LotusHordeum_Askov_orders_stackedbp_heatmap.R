@@ -137,7 +137,7 @@ top_orders_hordeum <- get_top_abn_orders(
 
 # Get orders belong to the top 20 orders in at least one plant
 top_orders <- union(top_orders_lotus, top_orders_hordeum)
-saveRDS(top_orders, "../7_DA_analysis/Orders_to_display.rds")
+saveRDS(top_orders, "../7_DA_analysis/0_files/Orders_to_display.rds")
 
 # Get long form ASV tables
 lotus_asv_table_RA_long <- get_long_form(lotus_asv_table_RA, lotus_design)

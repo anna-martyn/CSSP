@@ -214,3 +214,18 @@ ggsave(
   height = 14,
   unit = "cm"
 )
+ggsave(
+  "Suppl_Figure3_Askov_CSSP.svg",
+  final_plot2,
+  width = 18,
+  height = 22,
+  unit = "cm"
+)
+ggsave(
+  "Suppl_Figure4_Askov_CSSP.svg",
+  final_plot3,
+  width = 18,
+  height = 20,
+  unit = "cm"
+)
+
