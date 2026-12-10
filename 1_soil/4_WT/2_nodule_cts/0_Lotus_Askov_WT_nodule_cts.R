@@ -14,10 +14,11 @@ for(pk in pkg){
 
 # Loading data
 nod <- read.table(
-  "../../1_data/1_Lotus/LotusCSSP_AskovSoils_nodule_cts.txt",
+  "../../1_data/1_Lotus/LotusCSSP_Askov_nodule_cts_all.txt",
   header = TRUE,
   sep = "\t"
 )
+nod <- nod[nod$Genotype == "WT", ]
 
 # Factor levels
 nod$Soil_type <- factor(nod$Soil_type, levels = c("NPK", "PK", "UF"))
@@ -74,7 +75,7 @@ main_theme <- theme(
   axis.line.y = element_line(color = "black"),
   axis.ticks = element_line(color = "black"),
   axis.text.x = element_text(size = 6, colour = "black"),
-  axis.text.y = element_text(size = 6), colour = "black",
+  axis.text.y = element_text(size = 6, colour = "black"),
   legend.background = element_blank(),
   legend.key = element_blank(),
   text = element_text(family = "sans")
