@@ -140,8 +140,8 @@ sci_labels <- function(x) {
 # Boxplot per genotype, faceted by compartment using a log10 y-axis
 base_plot <- function(d, ylab) {
   ggplot(d, aes(genotype, value, fill = genotype)) +
-    geom_boxplot(outlier.shape = NA) +
-    geom_jitter(width = 0.15, size = 1.2) +
+    geom_boxplot(outlier.shape = NA, box.linewidth = 0.5, median.linewidth = 0.75) +
+    geom_jitter(width = 0.15, size = 1) +
     facet_wrap(~compartment, scales = "free_y", nrow = 1) +
     scale_y_log10(breaks = scales::breaks_log(n = 5), labels = sci_labels) +
     scale_fill_manual(values = colors) +
