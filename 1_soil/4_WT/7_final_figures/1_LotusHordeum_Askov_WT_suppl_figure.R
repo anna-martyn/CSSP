@@ -6,7 +6,7 @@ rm(list = ls())
 setwd(dirname(rstudioapi::getActiveDocumentContext()$path))
 
 # Loading packages
-pkg <- c("ggplot2", "cowplot")
+pkg <- c("ggplot2", "cowplot", "svglite")
 for(pk in pkg){
   library(pk, character.only = TRUE)
 }
@@ -53,6 +53,14 @@ final_plot <- plot_grid(
 # Saving combined plot
 ggsave(
   filename = "Suppl_Figure1_Askov_WT.pdf",
+  plot = final_plot,
+  width = 18,
+  height = 12,
+  unit = "cm"
+)
+
+ggsave(
+  filename = "Suppl_Figure1_Askov_WT.svg",
   plot = final_plot,
   width = 18,
   height = 12,
