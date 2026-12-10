@@ -136,8 +136,8 @@ sci_labels <- function(x) {
 # Boxplot per genotype, faceted by soil and compartment using a log10 y-axis
 base_plot <- function(d, ylab) {
   ggplot(d, aes(genotype, value, fill = genotype)) +
-    geom_boxplot(outlier.shape = NA) +
-    geom_jitter(width = 0.15, size = 1) +
+    geom_boxplot(outlier.shape = NA, box.linewidth = 0.5, median.linewidth = 0.75) +
+    geom_jitter(width = 0.15, size = 0.5) +
     facet_grid(compartment ~ soil, scales = "free_y") +
     scale_y_log10(breaks = scales::breaks_log(n = 5), labels = sci_labels) +
     scale_fill_manual(values = colors) +
