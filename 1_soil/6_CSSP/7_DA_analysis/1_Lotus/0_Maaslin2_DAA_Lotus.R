@@ -108,7 +108,7 @@ daa_results <- lapply(asv_tables_subsets, function(X){
     dir.create("Maaslin2 files")
   }
   
-  asv_keep <- rowMeans(X$asv_table != 0) >= 0.1
+  asv_keep <- rowMeans(X$asv_table != 0) > 0.1
   asv_keep <- names(asv_keep)[asv_keep]
 
   # MaAsLin2
@@ -120,7 +120,7 @@ daa_results <- lapply(asv_tables_subsets, function(X){
     plot_heatmap = FALSE,
     plot_scatter = FALSE,
     fixed_effects = "Genotype",
-    min_prevalence = 0.1,
+    min_prevalence = 0,
     reference = "WT"
   )
   res_dt <- data.table(da_maaslin$results)
@@ -131,7 +131,7 @@ daa_results <- lapply(asv_tables_subsets, function(X){
   X$design$library_size <- colSums(X$asv_table)
 
   da_struc_zero <- Structural_zeros3(
-    X$asv_table,
+    X$asv_table[asv_keep,],
     X$design,
     group = "Genotype",
     ref = "WT",
