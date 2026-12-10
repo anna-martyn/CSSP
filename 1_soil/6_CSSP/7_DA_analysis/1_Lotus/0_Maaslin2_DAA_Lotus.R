@@ -335,6 +335,8 @@ colors_orders <- fread("../../../../0_files/Bacterial_order_colors.csv")
 # Loading orders to display. These are top 20 mean RA orders in either Lotus or
 # Hordeum WT across compartments and soils (as used for supplementary figures)
 combined_top_orders <- readRDS("../0_files/Orders_to_display.rds")
+combined_top_orders <- setdiff(combined_top_orders, "Unknown")
+combined_top_orders <- c(sort(combined_top_orders), "Unknown")
 
 # Assigning orders without assigned colours to 'Other'
 tax_bar[!(Order %in% combined_top_orders), Order := "Other"]
