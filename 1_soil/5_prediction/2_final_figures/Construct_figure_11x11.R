@@ -233,7 +233,7 @@ final_figure <- plot_grid(
 
 # Saving plot
 ggsave(
-  filename = "Figure3_Askov_prediction_small.pdf",
+  filename = "Figure3_Askov_prediction_11x11.pdf",
   plot = final_figure,
   width = 11,
   height = 11,
