@@ -447,7 +447,7 @@ main_plot <- main_plot +
 
 lgd_bubble <- ggpubr::get_legend(p_bubble, position = "bottom")
 lgd_tax <- ggpubr::get_legend(p_tax, position = "bottom")
-lgd <- plot_grid(lgd_bubble, lgd_tax, ncol = 1)
+lgd <- plot_grid(lgd_bubble, lgd_tax, nrow = 1)
 
 # Saving plot
 ggsave(

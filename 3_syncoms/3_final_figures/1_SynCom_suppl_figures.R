@@ -10,7 +10,7 @@ pkg <- c("ggplot2", "ggtext", "ggpubr", "cowplot", "svglite")
 for(pk in pkg){
   library(pk, character.only = TRUE)
 }
-
+ 
 # Loading plots
 chao1_plot_Lj <- readRDS(
   "../1_Lotus/5_alpha_diversity/1_rds_files/LotusSC_Shannon_matchedASVsonly_rfd_combined.rds"
@@ -39,6 +39,9 @@ box_plot_symbionts <- readRDS(
 bubble_plot <- readRDS(
   "../1_Lotus/8_DA_maaslin2/1_rds_files/LotusSynCom_DA_withNodule.rds"
 )
+
+order_bar_plot <- readRDS("1_rds_files/Plot_RA_sign_orders.rds")
+lgd <- readRDS("../1_Lotus/8_DA_maaslin2/1_rds_files/legend.rds")
 
 # Extracting legends for for CPCoA plots
 legend_cpcoa <- ggpubr::get_legend(
@@ -88,18 +91,29 @@ final_plot1 <- plot_grid(
 )
 
 # Defining rows for another supplementary figure
+blank <- ggplot() + theme_void()
+
 row4 <- plot_grid(
+  blank,
   box_plot_symbionts,
+  ncol = 2,
+  labels = c("A", "B"),
+  label_size = 8,
+  rel_widths = c(0.3, 0.7)
+)
+
+row5 <- plot_grid(
+  order_bar_plot,
   ncol = 1,
-  labels = c("A"),
+  labels = c("C"),
   label_size = 8,
   rel_widths = c(1/1)
 )
 
-row5 <- plot_grid(
+row6 <- plot_grid(
   bubble_plot,
   ncol = 1,
-  labels = c("B"),
+  labels = c("D"),
   label_size = 8,
   rel_widths = c(1/1)
 )
@@ -107,8 +121,10 @@ row5 <- plot_grid(
 final_plot2 <- plot_grid(
   row4,
   row5,
+  row6,
+  lgd,
   ncol = 1,
-  rel_heights = c(0.35, 0.65)
+  rel_heights = c(0.3, 0.24, 0.4, 0.06)
 )
 
 # Saving supplementary figures

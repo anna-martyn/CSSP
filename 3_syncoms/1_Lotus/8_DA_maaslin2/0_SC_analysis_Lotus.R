@@ -354,8 +354,10 @@ p_bubble <- ggplot(da_all, aes(x = ASVid, y = Genotype, fill = DA)) +
     labels = c("-1" = "Depleted", "0" = "Non-significant", "1" = "Enriched")
   ) +
   facet_grid(Compartment ~ ., scales = "free_x", switch = "y") +
-  labs(fill = "Relative abundance mutant vs. WT") +
-  labs(y = "Differential abundance\nin mutants") +
+  labs(
+    fill = "Relative abundance mutant vs. WT",
+    y = "Differential abundance\nin mutants"
+  ) +
   theme_bw() +
   theme(
     axis.text.x = element_text(
@@ -375,9 +377,12 @@ p_bubble <- ggplot(da_all, aes(x = ASVid, y = Genotype, fill = DA)) +
       face = "bold"
     ),
     axis.text.y = element_text(color = "black", size = 6),
+    legend.key.size = unit(0.25, 'cm'),
+    legend.key.spacing.y = unit(0, 'cm'),
+    legend.key.spacing.x = unit(0, 'cm'),
+    legend.justification = c(0.75, 0),
     legend.text = element_text(color = "black", size = 6),
     legend.title = element_text(color = "black", size = 6),
-    legend.position = "bottom",
     strip.background = element_rect(colour = NA),
     plot.margin = margin(t = 0, r = 0, b = 0, l = 0, unit = "lines"),
     panel.spacing = unit(0.4, "lines")
@@ -521,12 +526,16 @@ p_tax_clean <- p_tax + theme(legend.position = "none")
 main_plot_all <- p_RA /
   p_tax_clean /
   (p_bubble + theme(legend.position = "none")) +
-  plot_layout(heights = c(0.3, 0.05, 0.65))
+  plot_layout(heights = c(0.55, 0.05, 0.4))
 
 main_plot_no_nod <- p_RA_no_nod /
   p_tax_clean /
   (p_bubble + theme(legend.position = "none")) +
   plot_layout(heights = c(0.35, 0.05, 0.6))
+
+lgd_bubble <- ggpubr::get_legend(p_bubble)
+lgd_tax <- ggpubr::get_legend(p_tax, position = "bottom")
+lgd <- cowplot::plot_grid(lgd_tax, lgd_bubble, nrow = 1, rel_widths = c(0.7, 0.3))
 
 # Saving plots
 ggsave(
@@ -557,3 +566,4 @@ saveRDS(object = p_RA, file = "1_rds_files/p_RA_Lj_withNodule.rds")
 saveRDS(object = p_RA_no_nod, file = "1_rds_files/p_RA_Lj_noNodule.rds")
 saveRDS(object = p_tax_clean, file = "1_rds_files/p_tax_clean_Lj.rds")
 saveRDS(object = p_bubble, file = "1_rds_files/p_bubble_Lj.rds")
+saveRDS(object = lgd, file = "1_rds_files/legend.rds")
