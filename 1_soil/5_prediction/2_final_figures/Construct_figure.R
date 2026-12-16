@@ -1,3 +1,7 @@
+# Compact (9 x 6 cm) version of Figure 3 ---------------------------------------
+# Same content as Construct_figure_small.R (panels A, B, C and both legends),
+# rearranged to fit 9 cm wide x 6 cm tall without reducing the 6 pt font size.
+
 # Loading packages and setting colours -----------------------------------------
 pkg <- c(
   "data.table",
@@ -6,8 +10,6 @@ pkg <- c(
   "gridExtra",
   "cowplot",
   "ggtext",
-  "htmlTable",
-  "Gmisc",
   "grid"
 )
 for(pk in pkg){
@@ -25,250 +27,6 @@ colors_genotype <- c(
   "nsp1" = "#C0E4EF",
   "nsp2" = "#6EA6CD"
 )
-
-colors_order <- fread("../../../0_files/Bacterial_order_colors.csv")
-
-# Loading results from prediction analysis
-res <- fread("../1_predictions/1_tables/Prediction_results.csv")
-tax_summary <- fread("../1_predictions/1_tables/Pred_taxonomic_composition.csv")
-ratio_amount <- fread("../1_predictions/1_tables/Pred_accuracy_summary.csv")
-
-# Flowchart --------------------------------------------------------------------
-
-# Defining a custom function to create a diamond shape, and defining the individual
-# boxes and arrows for the flowchart
-diamond_grob <- function(x = 0.5, y = 0.5, width = 1, height = 1, gp = gpar()){
-  diamond_points <- matrix(
-    c(0.5, 0, 1, 0.5, 0.5, 1, 0, 0.5),
-    ncol = 2,
-    byrow = TRUE
-  )
-  polygonGrob(
-    x = diamond_points[, 1],
-    y = diamond_points[, 2],
-    default.units = "npc",
-    gp = gp
-  )
-}
-
-grid.newpage()
-
-# Making boxes with text
-train <- boxGrob(
-  "Training\n Data",
-  x = 0.55,
-  y = 0.9,
-  width = 0.175,
-  height = 0.075,
-  txt_gp = gpar(col = "black", fontsize = 6, family = "helvetica"),
-  box_gp = gpar(fill = "#f5fbff", col = "#4881b3", lwd = 2)
-)
-
-test <- boxGrob(
-  label = "Test Data",
-  x = 0.28,
-  y = 0.9,
-  width = 0.2,
-  height = 0.075,
-  txt_gp = gpar(col = "black", fontsize = 6, family = "helvetica"),
-  box_gp = gpar(fill = "#f5fbff", col = "#4881b3", lwd = 2)
-)
-
-mod1 <- boxGrob(
-  label = "Model 1: \nPredicts NPK vs. non-NPK \nTrained on NPK, PK, and UF data",
-  x = 0.28,
-  y = 0.65,
-  height = 0.1,
-  width = unit(35, "mm"),
-  txt_gp = gpar(col = "black", fontsize = 6, family = "helvetica"),
-  box_gp = gpar(fill = "#f5fbff", col = "#4881b3", lwd = 2)
-)
-
-mod2 <- boxGrob(
-  label = "Model 2: \nPredicts PK vs. UF \nTrained on PK and UF data",
-  x = 0.78,
-  y = 0.65,
-  height = 0.1,
-  width = unit(30, "mm"),
-  txt_gp = gpar(col = "black", fontsize = 6, family = "helvetica"),
-  box_gp = gpar(fill = "#f5fbff", col = "#4881b3", lwd = 2)
-)
-
-pred <- boxGrob(
-  label = "Prediction on Test Data: \nNPK or non-NPK?",
-  x = 0.28,
-  y = 0.45,
-  width = 0.35,
-  height = 0.075,
-  txt_gp = gpar(col = "black", fontsize = 6, family = "helvetica"),
-  box_gp = gpar(fill = "#f5fbff", col = "#4881b3", lwd = 2)
-)
-
-# Using diamond_grob as the box_fn in boxGrob
-diamond_box <- boxGrob(
-  label = "NPK?",
-  box_fn = diamond_grob,
-  x = 0.28,
-  y = 0.3,
-  width = 0.2,
-  height = 0.1,
-  txt_gp = gpar(col = "black", fontsize = 6, family = "helvetica"),
-  box_gp = gpar(fill = "#f5fbff", col = "#4881b3", lwd = 2)
-)
-
-pred2 <- boxGrob(
-  label = "Prediction on Test Data: \nPK or UF?",
-  x = 0.78,
-  y = 0.3,
-  width = 0.4,
-  height = 0.1,
-  txt_gp = gpar(col = "black", fontsize = 6, family = "helvetica"),
-  box_gp = gpar(fill = "#f5fbff", col = "#4881b3", lwd = 2)
-)
-
-concl <- boxGrob(
-  label = "Prediction \nconcluded",
-  x = 0.78,
-  y = 0.1,
-  height = 0.1,
-  txt_gp = gpar(col = "black", fontsize = 6, family = "helvetica"),
-  box_gp = gpar(fill = "#f5fbff", col = "#4881b3", lwd = 2)
-)
-
-concl2 <- boxGrob(
-  label = "Prediction \nconcluded",
-  x = 0.28,
-  y = 0.1,
-  height = 0.1,
-  txt_gp = gpar(col = "black", fontsize = 6, family = "helvetica"),
-  box_gp = gpar(fill = "#f5fbff", col = "#4881b3", lwd = 2)
-)
-
-no <- boxGrob(
-  label = "No",
-  x = 0.45,
-  y = 0.3,
-  width = 0.05,
-  txt_gp = gpar(col = "black", fontsize = 6, family = "helvetica"),
-  box_gp = gpar(fill = "white", col = "white")
-)
-
-yes <- boxGrob(
-  label = "Yes",
-  x = 0.28,
-  y = 0.22,
-  height = 0.025,
-  txt_gp = gpar(col = "black", fontsize = 6, family = "helvetica"),
-  box_gp = gpar(fill = "white", col = "white")
-)
-
-# Printing boxes
-train; test; mod1; mod2; pred; diamond_box; pred2; concl; concl2
-
-# Making connections between boxes
-## Custom arrow
-custom_arrow <- arrow(type = "closed", length = unit(0.2, "cm"))
-
-connect1 <- connectGrob(
-  start = train,
-  end = mod1,
-  "N",
-  "l",
-  arrow_obj = custom_arrow
-)
-
-connect2 <- connectGrob(
-  start = train,
-  end = mod2,
-  "N",
-  "l",
-  arrow_obj = custom_arrow
-)
-
-# Moving the vertical-to-horizontal break of the N-shaped connections upwards
-break_shift <- unit(5, "mm")
-connect1$y[2:3] <- connect1$y[2:3] + break_shift
-connect2$y[2:3] <- connect2$y[2:3] + break_shift
-
-connect3 <- connectGrob(
-  start = mod1,
-  end = pred,
-  "vertical",
-  arrow_obj = custom_arrow
-)
-
-connect4 <- connectGrob(start = test, end = pred, "Z", arrow_obj = custom_arrow)
-x_coords <- attr(connect4, "line")$x
-y_coords <- attr(connect4, "line")$y
-
-# Adjusting end-points of Z-shaped connection
-x_coords[2] <- x_coords[2] + unit(11.25, "mm")
-x_coords[3] <- x_coords[3] + unit(11.25, "mm")
-x_coords[4] <- coords(pred)$left + coords(pred)$width / 2
-y_coords[3] <- y_coords[3] + unit(13, "mm")
-y_coords[4] <- y_coords[4] + unit(13, "mm")
-
-new_connection <- linesGrob(
-  x = x_coords,
-  y = y_coords,
-  gp = gpar(fill = "black")
-)
-
-connect5 <- connectGrob(
-  start = pred,
-  end = diamond_box,
-  "vertical",
-  arrow_obj = custom_arrow
-)
-connect6 <- connectGrob(
-  start = mod2,
-  end = pred2,
-  "vertical",
-  arrow_obj = custom_arrow
-)
-connect7 <- connectGrob(
-  start = diamond_box,
-  end = pred2,
-  type = "horizontal",
-  arrow_obj = custom_arrow,
-  lty_gp = gpar(col = "#e81313", fill = "#e81313")
-)
-connect8 <- connectGrob(
-  start = diamond_box,
-  end = concl2,
-  type = "vertical",
-  arrow_obj = custom_arrow,
-  lty_gp = gpar(col = "#008a0e", fill = "#008a0e")
-)
-connect9 <- connectGrob(
-  start = pred2,
-  end = concl,
-  "vertical",
-  arrow_obj = custom_arrow
-)
-
-# Printing connections
-## Note that end-points printed in the console of an IDE does not necessarily 
-## reflect their positions in the final printed pdf file
-connect1; connect2; connect3; grid.draw(new_connection); 
-connect5; connect6; connect7; connect8; connect9
-no; yes
-
-flow_chart <- grid.grab()
-
-# Prediction results plot ------------------------------------------------------
-# Setting factor levels
-res[, ":="(
-  Host = factor(Host, levels = c("Lotus", "Hordeum")),
-  Compartment = factor(Compartment, levels = c("Rhizosphere", "Root")),
-  Obs = factor(Obs, levels = c("NPK", "PK", "UF")),
-  Pred = factor(Pred, levels = c("UF", "PK", "NPK")),
-  Genotype = factor(
-    Genotype,
-    levels = c("WT", "symrk", "ccamk", "nsp1", "nsp2")
-  )
-)]
-res[, Prediction := Obs == Pred]
 genotype_labels_legend <- c(
   "WT" = "WT",
   "symrk" = "*symrk*",
@@ -277,64 +35,72 @@ genotype_labels_legend <- c(
   "nsp2" = "*nsp2*"
 )
 
+colors_order <- fread("../../../0_files/Bacterial_order_colors.csv")
+
+# Loading results from prediction analysis
+res <- fread("../1_predictions/1_tables/Prediction_results.csv")
+tax_summary <- fread("../1_predictions/1_tables/Pred_taxonomic_composition.csv")
+ratio_amount <- fread("../1_predictions/1_tables/Pred_accuracy_summary.csv")
+
+# Shared compact theme (all text 6 pt, minimal margins) ------------------------
+txt <- function(...) element_text(size = 6, family = "Helvetica", colour = "black", ...)
+theme_compact <- theme_bw(base_size = 6, base_family = "Helvetica") +
+  theme(
+    axis.title = txt(),
+    axis.text = txt(),
+    strip.text = txt(face = "bold", margin = margin(1, 1, 1, 1)),
+    strip.background = element_rect(colour = NA),
+    legend.title = txt(),
+    legend.text = txt(),
+    legend.margin = margin(0),
+    legend.box.margin = margin(0),
+    legend.key.size = unit(2, "mm"),
+    legend.key.spacing = unit(0.3, "mm"),
+    panel.spacing = unit(0.8, "mm"),
+    axis.ticks.length = unit(0.5, "mm"),
+    axis.title.x = txt(margin = margin(t = 0.5)),
+    axis.title.y = txt(margin = margin(r = 0.5)),
+    plot.margin = margin(1, 1, 1, 1)
+  )
+
+# Panel A: prediction results --------------------------------------------------
+res[, ":="(
+  Host = factor(Host, levels = c("Lotus", "Hordeum")),
+  Compartment = factor(Compartment, levels = c("Rhizosphere", "Root")),
+  Obs = factor(Obs, levels = c("NPK", "PK", "UF")),
+  Pred = factor(Pred, levels = c("UF", "PK", "NPK")),
+  Genotype = factor(Genotype, levels = c("WT", "symrk", "ccamk", "nsp1", "nsp2"))
+)]
+res[, Prediction := Obs == Pred]
+
 bubble_plot <- ggplot(data = res) +
   geom_count(aes(x = Obs, y = Pred), color = "lightgrey") +
-  scale_size_continuous(range = c(1, 12)) +
+  scale_size_continuous(range = c(1, 5)) +
   geom_jitter(
     data = res[Prediction == TRUE],
     mapping = aes(x = Obs, y = Pred, fill = Genotype),
-    position = position_jitter(width = 0.35, height = 0.35, seed = 1),
-    shape = 21,
-    stroke = 0.25
+    position = position_jitter(width = 0.4, height = 0.3, seed = 2),
+    shape = 21, stroke = 0.15, size = 1
   ) +
   geom_jitter(
     data = res[Prediction == FALSE],
     mapping = aes(x = Obs, y = Pred, fill = Genotype),
-    position = position_jitter(width = 0.15, height = 0.15, seed = 1),
-    shape = 21,
-    stroke = 0.25
+    position = position_jitter(width = 0.2, height = 0.15, seed = 2),
+    shape = 21, stroke = 0.15, size = 1
   ) +
-  scale_shape_manual(values = c(21, 21)) +
-  theme_bw() +
   labs(x = "Observed", y = "Predicted") +
-  guides(size = "none", fill = guide_legend(override.aes = list(size = 3), nrow = 2)) +
-  facet_grid(Host ~ Compartment) +
-  scale_fill_manual(values = colors_genotype, labels = genotype_labels_legend) +
-  theme(
-    legend.position = "bottom",
-    legend.margin = margin(t = -8),
-    legend.box.margin = margin(0, 0, 0, -15),
-    strip.background = element_rect(colour = NA),
-    axis.title.y = element_text(size = 6, family = "Helvetica"),
-    axis.title.x = element_text(size = 6, family = "Helvetica"),
-    axis.text.y = element_text(
-      size = 6,
-      family = "Helvetica",
-      colour = "black"
-    ),
-    axis.text.x = element_text(
-      size = 6,
-      family = "Helvetica",
-      colour = "black"
-    ),
-    legend.text = element_markdown(
-      size = 6,
-      family = "Helvetica",
-      colour = "black"
-    ),
-    legend.title = element_text(
-      size = 6,
-      family = "Helvetica",
-      colour = "black"
-    ),
-    strip.text = element_text(size = 6, family = "Helvetica", face = "bold"),
-    legend.key.size = unit(0.25, "mm"),
-    legend.key.spacing.y = unit(0, 'cm')
+  # guides(size = "none", fill = guide_legend(override.aes = list(size = 3), nrow = 2)) +
+  guides(
+    size = "none",
+    fill = guide_legend(override.aes = list(size = 1), nrow = 1, position = "bottom")
   ) +
-  NULL
+  # 2 x 2 grid instead of 1 x 4 row
+  facet_grid(Compartment ~ Host) +
+  scale_fill_manual(values = colors_genotype, labels = genotype_labels_legend) +
+  theme_compact +
+  theme(legend.text = element_markdown(size = 6, family = "Helvetica"))
 
-# Bar plot showing taxonomic composition ---------------------------------------
-# Setting factor levels
+# Panel B: taxonomic composition -----------------------------------------------
 tax_summary[, ":="(
   Order = droplevels(factor(Order, levels = colors_order$Order)),
   Plant = factor(Plant, levels = c("Lotus", "Hordeum")),
@@ -343,78 +109,68 @@ tax_summary[, ":="(
 )]
 tax_summary <- tax_summary[order(Order)]
 
-bar_plot <- ggplot(data = tax_summary, aes(x = Soil, y = RA, fill = Order)) +
+bar_plot <- ggplot(data = tax_summary, aes(y = Soil, x = RA, fill = Order)) +
   geom_bar(stat = "identity", position = "stack", linewidth = 0.1) +
-  facet_wrap2(vars(Plant, Compartment), strip = strip_nested(), nrow = 1) +
+  # 2 x 2 grid matching panel A
+  facet_grid2(Compartment ~ Plant, scales = "free_x") +
   scale_fill_manual(
     values = colors_order$Color,
     breaks = colors_order$Order,
     name = "Bacterial orders"
   ) +
-  labs(x = NULL, y = "Cumulative Mean Relative Abundance") +
-  guides(fill = guide_legend(nrow = 3, title.position = "top")) +
-  scale_y_continuous(expand = c(.001, .001), limits = c(0, 0.38)) +
-  theme_bw() +
-  theme(
-    legend.position = "bottom",
-    legend.box.margin = margin(0, 0, 0, -15),
-    legend.margin = margin(t = -5),
-    strip.background = element_rect(colour = NA),
-    legend.key.size = unit(0.25, 'cm'),
-    legend.key.spacing.y = unit(0, 'cm'),
-    legend.justification = c(0.75, 0),
-    axis.title.y = element_text(size = 6, family = "Helvetica"),
-    axis.text.y = element_text(
-      size = 6,
-      family = "Helvetica",
-      colour = "black"
-    ),
-    axis.text.x = element_text(
-      size = 6,
-      family = "Helvetica",
-      colour = "black"
-    ),
-    legend.text = element_text(size = 6, family = "Helvetica"),
-    legend.title = element_text(size = 6, family = "Helvetica"),
-    strip.text = element_text(size = 6, family = "Helvetica", face = "bold")
+  labs(y = NULL, x = "Cumulative mean RA") +
+  guides(fill = guide_legend(ncol = 1)) +
+  scale_x_continuous(
+    expand = expansion(mult = c(0, 0.03)),
+    breaks = c(0, 0.15, 0.3)
   ) +
-  NULL
+  theme_compact
 
-#  Combining plots -------------------------------------------------------------
+# Panel C: accuracy table ------------------------------------------------------
 accuracy_table <- tableGrob(
-  ratio_amount[,1:5],
-  theme = ttheme_default(base_size = 6),
+  ratio_amount[, 1:5],
+  theme = ttheme_default(base_size = 6, padding = unit(c(0.8, 0.6), "mm")),
   rows = NULL
 )
+# Small left margin so the panel label "C" does not overlap the header
+accuracy_table <- gtable::gtable_add_cols(accuracy_table, unit(2.5, "mm"), pos = 0)
 
-# First column of whole figure
-col1 <- plot_grid(
-  flow_chart,
-  accuracy_table,
-  labels = c("A", "C"),
-  rel_heights = c(0.8, 0.2),
-  ncol = 1,
-  label_size = 8
-)
+# Combining ------------------------------------------------------------------
+legend_order <- get_plot_component(bar_plot, "guide-box-right")
 
-# Second column of whole figure
-col2 <- plot_grid(
+left_col <- plot_grid(
   bubble_plot,
-  bar_plot,
-  labels = c("B", "D"),
-  rel_heights = c(0.5, 0.5),
+  accuracy_table,
   ncol = 1,
-  label_size = 8
+  labels = c("A", "C"),
+  label_size = 8,
+  label_x = -0.01,
+  rel_heights = c(0.8, 0.2)
 )
 
-# Combining columns
-final_figure <- plot_grid(col1, col2, ncol = 2, label_size = 8)
+# Right column: B above the bacterial order legend
+right_col <- plot_grid(
+  bar_plot + theme(legend.position = "none"),
+  legend_order,
+  ncol = 1,
+  labels = c("B", ""),
+  label_size = 8,
+  label_x = -0.03,
+  rel_heights = c(0.65, 0.35)
+)
+
+final_figure <- plot_grid(
+  left_col,
+  right_col,
+  nrow = 1,
+  rel_widths = c(0.6, 0.4)
+)
 
 # Saving plot
 ggsave(
   filename = "Figure3_Askov_prediction.pdf",
   plot = final_figure,
-  width = 15,
-  height = 16,
-  units = "cm"
+  width = 90,
+  height = 60,
+  units = "mm"
 )
