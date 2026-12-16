@@ -106,7 +106,7 @@ box_plot <- ggplot(
     legend.margin = margin(0, 0, 0, 0),
     legend.box.spacing = unit(0, "pt"),
     legend.key = element_blank(),
-    plot.margin = margin(2, 1, 1, 1, unit = "pt"),
+    plot.margin = margin(2, 1, 5, 1, unit = "pt"),
     strip.switch.pad.grid = unit(0, "pt")
   ) +
   scale_x_discrete(

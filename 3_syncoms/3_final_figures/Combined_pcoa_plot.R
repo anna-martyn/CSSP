@@ -115,7 +115,7 @@ cpcoa_plot <- ggplot(pcoa_point, aes(x = PCo1, y = PCo2, color = Genotype)) +
     legend.box.spacing = unit(0, "pt"),
     legend.key = element_blank(),
     # legend.spacing.key.x = unit(0, "mm"),
-    plot.margin = margin(2, 2, 1, 1, unit = "pt"),
+    plot.margin = margin(2, 2, 5, 1, unit = "pt"),
     strip.switch.pad.grid = unit(0, "pt")
   ) +
   NULL

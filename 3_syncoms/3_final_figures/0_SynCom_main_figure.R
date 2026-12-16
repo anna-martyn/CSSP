@@ -24,14 +24,14 @@ gt_lgd <- get_legend(p_pcoa)
 
 pAB <- plot_grid(
   p_fw + theme(legend.position = "none"),
-  p_pcoa + theme(legend.position = "none"),
+  p_pcoa,
   labels = c("A", "B"),
   label_size = 8,
   label_fontface = "bold",
   rel_widths = c(0.35, 0.65)
 )
 
-pAB <- plot_grid(pAB, gt_lgd, rel_heights = c(0.9, 0.1), ncol = 1)
+# pAB <- plot_grid(pAB, gt_lgd, rel_heights = c(0.9, 0.1), ncol = 1)
 
 final_figure <- plot_grid(
   pAB,

@@ -63,6 +63,7 @@ asv_RA_wt_Hv[, ":="(
   Order = factor(Order, levels = order_levels),
   panel = factor(panel, levels = compartment_levels)
 )]
+asv_RA_wt_Hv[,column:="RA WT"]
 
 tax_bar_Lj[, Order := factor(Order, levels = order_levels)]
 tax_bar_Hv[, Order := factor(Order, levels = order_levels)]
@@ -75,6 +76,7 @@ da_all_Lj[,ASVid := gsub("LjNodule", "LJN", ASVid)]
 
 asv_RA_wt_Lj[,ASVid := gsub("LjRoot", "LJR", ASVid)]
 asv_RA_wt_Lj[,ASVid := gsub("LjNodule", "LJN", ASVid)]
+asv_RA_wt_Lj[,column:="RA WT"]
 
 tax_bar_Lj[,ASVid := gsub("LjRoot", "LJR", ASVid)]
 tax_bar_Lj[,ASVid := gsub("LjNodule", "LJN", ASVid)]
@@ -199,9 +201,13 @@ make_bubble_plot <- function(da_all, asv_RA_wt, tax_bar){
       ),
       strip.background = element_rect(fill = "grey85", colour = NA),
       strip.switch.pad.grid = unit(0, "pt"),
-      legend.text = element_text(size = 6, color = "black"),
+      legend.text = element_text(
+        size = 6,
+        color = "black",
+        margin = margin(l = 0.6, r = 0.2, unit = "mm")
+      ),
       legend.title = element_text(size = 6, color = "black"),
-      legend.key.size = unit(0.24, "cm"),
+      legend.key.size = unit(0.22, "cm"),
       legend.key = element_blank(),
       legend.key.spacing.y = unit(0.1, "mm"),
       panel.grid = element_blank(),
