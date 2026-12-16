@@ -143,7 +143,7 @@ combined <- plot_grid(
 )
 
 # Saving final figure and add a box around the piecharts
-pdf("Figure1_Askov_bulk.pdf", width = 14/2.54, height = 16/2.54)
+pdf("Figure_S1.pdf", width = 14/2.54, height = 16/2.54)
   combined
   grid.draw(linesGrob(x = unit(c(0.35, 0.51), "npc"), y = unit(c(0.33, 0.4), "npc")))
   grid.draw(linesGrob(x = unit(c(0.35, 0.51), "npc"), y = unit(c(0.19, 0.12), "npc")))

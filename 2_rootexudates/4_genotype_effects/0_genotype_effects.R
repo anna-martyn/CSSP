@@ -366,7 +366,7 @@ resid_plot <- ggplot(dt, aes(x = resid, fill = Density, colour = Density)) +
   NULL
 
 ggsave(
-  "../9_final_figures/Suppl_Figure_12_tobit_resid.pdf",
+  "../9_final_figures/Figure_S14_tobit_resid.pdf",
   resid_plot,
   width = 160,
   height = 90,
@@ -374,7 +374,7 @@ ggsave(
 )
 
 ggsave(
-  "../9_final_figures/Suppl_Figure_12_tobit_resid.svg",
+  "../9_final_figures/Figure_S14_tobit_resid.svg",
   resid_plot,
   width = 160,
   height = 90,

@@ -56,7 +56,7 @@ final_figure <- plot_grid(row1, row2, nrow = 2, rel_heights = c(0.35, 0.65))
 
 # Saving figure
 ggsave(
-  filename = "Figure5_LotusHordeum_rootexudates.pdf",
+  filename = "Figure4_LotusHordeum_rootexudates.pdf",
   plot = final_figure,
   width = 16,
   height = 18,
@@ -65,7 +65,7 @@ ggsave(
 )
 
 ggsave(
-  filename = "Figure5_LotusHordeum_rootexudates.svg",
+  filename = "Figure4_LotusHordeum_rootexudates.svg",
   plot = final_figure,
   width = 16,
   height = 18,

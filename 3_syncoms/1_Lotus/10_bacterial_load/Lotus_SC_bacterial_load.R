@@ -580,7 +580,7 @@ final_plot_syncom <- plot_grid(
 
 # Save supplementary figure.
 ggsave(
-  filename = file.path("Suppl_Figure9_spikein_SynCom.pdf"),
+  filename = file.path("Figure_S11_spikein_SynCom.pdf"),
   plot = final_plot_syncom,
   width = 18,
   height = 12,
@@ -588,7 +588,7 @@ ggsave(
 )
 
 ggsave(
-  filename = file.path("Suppl_Figure9_spikein_SynCom.svg"),
+  filename = file.path("Figure_S11_spikein_SynCom.svg"),
   plot = final_plot_syncom,
   width = 18,
   height = 12,

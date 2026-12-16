@@ -235,7 +235,7 @@ no; yes
 flow_chart <- grid.grab()
 
 ggsave(
-  "Suppl_figure_X_flowchart.pdf",
+  "Figure_S3_flowchart.pdf",
   flow_chart,
   width = 75,
   height = 128,
@@ -243,7 +243,7 @@ ggsave(
 )
 
 ggsave(
-  "Suppl_figure_X_flowchart.svg",
+  "Figure_S3_flowchart.svg",
   flow_chart,
   width = 75,
   height = 128,

@@ -44,7 +44,7 @@ final_figure <- plot_grid(
 )
 
 ggsave(
-  "Figure_6_SynCom.pdf",
+  "Figure_5_SynCom.pdf",
   final_figure,
   width = 11,
   height = 11,

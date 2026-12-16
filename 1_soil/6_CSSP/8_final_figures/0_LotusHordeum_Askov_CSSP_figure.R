@@ -80,7 +80,7 @@ final_plot <- plot_grid(
 
 # Saving final figure
 ggsave(
-  filename = "Figure4_Askov_CSSP.pdf",
+  filename = "Figure3_Askov_CSSP.pdf",
   plot = final_plot,
   width = 18,
   height = 22,

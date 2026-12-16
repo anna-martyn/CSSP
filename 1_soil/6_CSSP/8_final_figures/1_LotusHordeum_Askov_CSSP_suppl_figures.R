@@ -186,21 +186,21 @@ final_plot3 <- plot_grid(
 
 # Saving figures
 ggsave(
-  "Suppl_Figure2_Askov_CSSP.pdf",
+  "Figure_S4_Askov_CSSP.pdf",
   final_plot,
   width = 18,
   height = 14,
   unit = "cm"
 )
 ggsave(
-  "Suppl_Figure3_Askov_CSSP.pdf",
+  "Figure_S5_Askov_CSSP.pdf",
   final_plot2,
   width = 18,
   height = 22,
   unit = "cm"
 )
 ggsave(
-  "Suppl_Figure4_Askov_CSSP.pdf",
+  "Figure_S6_Askov_CSSP.pdf",
   final_plot3,
   width = 18,
   height = 20,
@@ -208,24 +208,23 @@ ggsave(
 )
 
 ggsave(
-  "Suppl_Figure2_Askov_CSSP.svg",
+  "Figure_S4_Askov_CSSP.svg",
   final_plot,
   width = 18,
   height = 14,
   unit = "cm"
 )
 ggsave(
-  "Suppl_Figure3_Askov_CSSP.svg",
+  "Figure_S5_Askov_CSSP.svg",
   final_plot2,
   width = 18,
   height = 22,
   unit = "cm"
 )
 ggsave(
-  "Suppl_Figure4_Askov_CSSP.svg",
+  "Figure_S6_Askov_CSSP.svg",
   final_plot3,
   width = 18,
   height = 20,
   unit = "cm"
 )
-

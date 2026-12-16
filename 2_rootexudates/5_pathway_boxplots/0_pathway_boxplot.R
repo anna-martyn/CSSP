@@ -315,7 +315,7 @@ box_plot <- ggplot(
 
 # Saving figure
 ggsave(
-  "../9_final_figures/Suppl_Fig6.pdf",
+  "../9_final_figures/Figure_S8.pdf",
   box_plot,
   width = 15,
   height = 15,
@@ -323,7 +323,7 @@ ggsave(
 )
 
 ggsave(
-  "../9_final_figures/Suppl_Fig6.svg",
+  "../9_final_figures/Figure_S8.svg",
   box_plot,
   width = 15,
   height = 15,

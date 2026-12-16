@@ -15,7 +15,7 @@ rm(list = ls())
 setwd(dirname(rstudioapi::getActiveDocumentContext()$path))
 
 # Loading packages
-pkg <- c("ggplot2", "vegan")
+pkg <- c("ggplot2", "vegan", "svglite")
 for(pk in pkg){
   library(pk, character.only = TRUE)
 }
@@ -225,7 +225,14 @@ ggsave(
   units = "cm"
 )
 ggsave(
-  filename = "Suppl_Figure_10_Rarefaction_curves.pdf",
+  filename = "Figure_S12_Rarefaction_curves.pdf",
+  plot = rare_plot_zoom,
+  width = 18,
+  height = 14,
+  units = "cm"
+)
+ggsave(
+  filename = "Figure_S12_Rarefaction_curves.svg",
   plot = rare_plot_zoom,
   width = 18,
   height = 14,

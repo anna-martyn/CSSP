@@ -52,7 +52,7 @@ final_plot <- plot_grid(
 
 # Saving combined plot
 ggsave(
-  filename = "Suppl_Figure1_Askov_WT.pdf",
+  filename = "Figure_S2_Askov_WT.pdf",
   plot = final_plot,
   width = 18,
   height = 12,
@@ -60,7 +60,7 @@ ggsave(
 )
 
 ggsave(
-  filename = "Suppl_Figure1_Askov_WT.svg",
+  filename = "Figure_S2_Askov_WT.svg",
   plot = final_plot,
   width = 18,
   height = 12,

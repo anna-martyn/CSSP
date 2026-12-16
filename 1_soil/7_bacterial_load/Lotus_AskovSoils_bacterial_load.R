@@ -583,7 +583,7 @@ final_plot_soil <- plot_grid(
 
 # Save supplementary figure.
 ggsave(
-  filename = file.path("Suppl_Figure5_spikein_soil.pdf"),
+  filename = file.path("Figure_S7_spikein_soil.pdf"),
   plot = final_plot_soil,
   width = 18,
   height = 16,
@@ -591,7 +591,7 @@ ggsave(
 )
 
 ggsave(
-  filename = file.path("Suppl_Figure5_spikein_soil.svg"),
+  filename = file.path("Figure_S7_spikein_soil.svg"),
   plot = final_plot_soil,
   width = 18,
   height = 16,
