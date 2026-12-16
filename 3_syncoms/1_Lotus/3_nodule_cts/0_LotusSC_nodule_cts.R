@@ -94,7 +94,7 @@ main_theme <- theme(
   axis.line.x = element_line(color = "black"),
   axis.line.y = element_line(color = "black"),
   axis.ticks = element_line(color = "black"),
-  axis.text.x = element_text(size = 6, colour = "black"),
+  axis.text.x = element_text(hjust = 1, angle = 30, size = 6, colour = "black"),
   axis.text.y = element_text(size = 6, colour = "black"),
   legend.background = element_blank(),
   legend.key = element_blank(),
@@ -120,7 +120,7 @@ asterisk_df <- data.frame(
 # Plot
 box_plot <- ggplot(counts, aes(x = Genotype, y = Number, fill = Genotype)) +
   geom_boxplot(width = 0.3, outlier.color = NA, alpha = 0.7) +
-  geom_jitter(position = position_jitter(width = 0), size = 3, alpha = 0.3) +
+  geom_jitter(position = position_jitter(width = 0), size = 1, alpha = 0.3) +
   scale_fill_manual(values = colors) +
   main_theme +
   ylab("Number of pink nodules/plant") +
