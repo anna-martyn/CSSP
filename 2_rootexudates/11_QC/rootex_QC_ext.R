@@ -27,7 +27,11 @@
 setwd(dirname(rstudioapi::getSourceEditorContext()$path))
 
 # Load required packages -------------------------------------------------------
-library(tidyverse)
+library(dplyr)
+library(tidyr)
+library(readr)
+library(stringr)
+library(ggplot2)
 library(cowplot)
 
 # Settings ---------------------------------------------------------------------
@@ -115,7 +119,7 @@ aba <- tibble(line = readLines(lj_aba_file, encoding = "latin1")) %>%
 # Vanillin export: one row, one column per injection (incl. blanks and calibration
 # standards, which are removed by keeping only the injections of the D6-ABA file)
 van <- read.csv(lj_van_file, check.names = FALSE) %>%
-  dplyr::select(-Name, -Formula, -RT, -`m/z`) %>%
+  select(-Name, -Formula, -RT, -`m/z`) %>%
   pivot_longer(everything(), names_to = "injection", values_to = "area") %>%
   filter(injection %in% aba$injection) %>%
   mutate(standard = "vanillin")
@@ -161,7 +165,7 @@ stopifnot(length(sample_x) == length(hv_sample_ids))   # each sample injected on
 
 # CV of all compounds in the std2 injections (incl. excluded compounds)
 cv_all <- hv_all %>%
-  dplyr::select(Name, RT, all_of(inj_cols)) %>%
+  select(Name, RT, all_of(inj_cols)) %>%
   pivot_longer(-c(Name, RT), names_to = "injection", values_to = "area") %>%
   filter(str_detect(injection, hv_std_pattern)) %>%
   group_by(Name, RT) %>%
@@ -175,7 +179,7 @@ print(cv_all, n = Inf)
 # std2 injections of the compounds shown
 hv <- hv_all %>%
   filter(Name %in% hv_keep) %>%
-  dplyr::select(Name, all_of(inj_cols)) %>%
+  select(Name, all_of(inj_cols)) %>%
   pivot_longer(-Name, names_to = "injection", values_to = "area") %>%
   filter(str_detect(injection, hv_std_pattern)) %>%
   mutate(position = run_pos[injection],
@@ -194,7 +198,7 @@ bracket <- c(max(hv$position[hv$position < min(sample_x)]),
 hv %>%
   filter(position >= bracket[1], position <= bracket[2]) %>%
   mutate(rel = round(rel)) %>%
-  dplyr::select(compound, position, rel) %>%
+  select(compound, position, rel) %>%
   pivot_wider(names_from = position, values_from = rel, names_prefix = "inj_") %>%
   as.data.frame() %>% print(row.names = FALSE)
 
