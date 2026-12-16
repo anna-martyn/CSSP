@@ -201,13 +201,13 @@ make_bubble_plot <- function(da_all, asv_RA_wt, tax_bar){
       strip.switch.pad.grid = unit(0, "pt"),
       legend.text = element_text(size = 6, color = "black"),
       legend.title = element_text(size = 6, color = "black"),
-      legend.key.size = unit(0.22, "cm"),
+      legend.key.size = unit(0.2, "cm"),
       legend.key = element_blank(),
-      legend.key.spacing.y = unit(0.2, "mm"),
+      legend.key.spacing.y = unit(0.1, "mm"),
       panel.grid = element_blank(),
       panel.spacing = unit(0.1, "cm"),
       plot.margin = margin(0, 0, 1, 1),
-      legend.margin = margin(0, 0, 1, 0),
+      legend.margin = margin(0, 0, -5, 0),
       legend.box.spacing = unit(0, "pt"),
       legend.frame = element_rect(colour = "grey60", linewidth = 0.5)
     )
