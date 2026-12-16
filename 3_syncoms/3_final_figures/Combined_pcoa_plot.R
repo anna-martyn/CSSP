@@ -99,12 +99,22 @@ cpcoa_plot <- ggplot(pcoa_point, aes(x = PCo1, y = PCo2, color = Genotype)) +
   main_theme +
   theme(
     plot.title = element_text(face = "bold", size = 6, hjust = 0),
-    legend.text = element_markdown(size = 6, color = "black"),
+    legend.text = element_markdown(
+      size = 6,
+      color = "black",
+      margin = margin(l = 1, r = 0.2, unit = "mm")
+    ),
     strip.text = element_text(size = 6, colour = "black", face = "bold"),
     strip.placement = "outside",
     axis.title.x = element_text(size = 6, colour = "black"),
     axis.title.y = element_text(size = 6, colour = "black"),
+    legend.position = "bottom",
     legend.key.size = unit(0.25, "cm"),
+    legend.title = element_text(size = 6, colour = "black"),
+    legend.margin = margin(0, 0, 0, 0),
+    legend.box.spacing = unit(0, "pt"),
+    legend.key = element_blank(),
+    # legend.spacing.key.x = unit(0, "mm"),
     plot.margin = margin(2, 2, 1, 1, unit = "pt"),
     strip.switch.pad.grid = unit(0, "pt")
   ) +

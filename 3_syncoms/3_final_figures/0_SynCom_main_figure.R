@@ -20,7 +20,7 @@ p_pcoa <- readRDS("1_rds_files/Plot_PCoA_matched.rds")
 p_da <- readRDS("1_rds_files/bubble_plot.rds")
 
 # Panels A and B: shoot fresh weight and PCoA ----------------------------------
-gt_lgd <- get_legend(p_fw)
+gt_lgd <- get_legend(p_pcoa)
 
 pAB <- plot_grid(
   p_fw + theme(legend.position = "none"),

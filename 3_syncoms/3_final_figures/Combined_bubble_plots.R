@@ -123,7 +123,7 @@ order_color <- order_color[Order %in% order_levels]
 # the order the layers introduce them, so WT (added next) ends up on top.
 make_bubble_plot <- function(da_all, asv_RA_wt, tax_bar){
   p_da_w <- ggplot(mapping = aes(x = ASVid, y = column)) +
-    geom_point(data = da_all, aes(fill = DA), shape = 21, size = 1.75) +
+    geom_point(data = da_all, aes(fill = DA), shape = 21, size = 1.5) +
     scale_fill_manual(
       name = "Relative abundance\nmutant vs. WT",
       values = da_colors,
@@ -201,12 +201,12 @@ make_bubble_plot <- function(da_all, asv_RA_wt, tax_bar){
       strip.switch.pad.grid = unit(0, "pt"),
       legend.text = element_text(size = 6, color = "black"),
       legend.title = element_text(size = 6, color = "black"),
-      legend.key.size = unit(0.2, "cm"),
+      legend.key.size = unit(0.24, "cm"),
       legend.key = element_blank(),
       legend.key.spacing.y = unit(0.1, "mm"),
       panel.grid = element_blank(),
       panel.spacing = unit(0.1, "cm"),
-      plot.margin = margin(0, 0, 1, 1),
+      plot.margin = margin(0, 0, 3, 1),
       legend.margin = margin(0, 0, -5, 0),
       legend.box.spacing = unit(0, "pt"),
       legend.frame = element_rect(colour = "grey60", linewidth = 0.5)
