@@ -2,79 +2,51 @@
 options(warn = -1)
 rm(list = ls())
 
-# Setting working directory
+# Setting working directory (works both in RStudio and with Rscript)
 setwd(dirname(rstudioapi::getActiveDocumentContext()$path))
 
 # Loading packages
-pkg <- c("ggplot2", "cowplot", "ggpubr", "ggtext")
+pkg <- c("ggplot2", "patchwork", "ggh4x", "ggtext", "ggpubr", "grid", "cowplot")
 for(pk in pkg){
   library(pk, character.only = TRUE)
 }
 
-# loading plots
-p1 <- readRDS("1_rds_files/Plot_shootfw_boxplot.rds")
-p2 <- readRDS("1_rds_files/Plot_PCoA_matched.rds")
-p3 <- readRDS("1_rds_files/Plot_RA_sign_orders.rds")
-p4 <- readRDS(
-  "../1_Lotus/8_DA_maaslin2/1_rds_files/LotusSynCom_DA_noNodule.rds"
-)
-p5 <- readRDS(
-  "../2_Hordeum/7_DA_maaslin2/1_rds_files/HordeumSynCom_DA_noNodule.rds"
-)
-lgd <- readRDS("../2_Hordeum/7_DA_maaslin2/1_rds_files/legend.rds")
+# Running combined scripts and loading plots -----------------------------------
+source("Combined_boxplots.R")
+source("Combined_bubble_plots.R")
+source("Combined_pcoa_plot.R")
+p_fw <- readRDS("1_rds_files/Plot_shootfw_boxplot.rds")
+p_pcoa <- readRDS("1_rds_files/Plot_PCoA_matched.rds")
+p_da <- readRDS("1_rds_files/bubble_plot.rds")
 
-# Empty space
-p0 <- ggplot() +
-  geom_blank() +
-  theme_void() +
-  annotate(
-    "text",
-    x = 0.5,
-    y = 0.5,
-    label = "",
-    size = 6,
-    fontface = "bold",
-    hjust = 0.5,
-    vjust = 0.5
-  )
+# Panels A and B: shoot fresh weight and PCoA ----------------------------------
+gt_lgd <- get_legend(p_fw)
 
-row1 <- ggarrange(
-  p0, p1, p2,
-  ncol = 3,
-  widths = c(0.33, 0.2, 0.47),
-  labels = c("A","B","C"),
-  font.label = list(size = 8, color = "black", face = "bold"),
-  align = "v",
-  common.legend = TRUE,
-  legend = "bottom"
+pAB <- plot_grid(
+  p_fw + theme(legend.position = "none"),
+  p_pcoa + theme(legend.position = "none"),
+  labels = c("A", "B"),
+  label_size = 8,
+  label_fontface = "bold",
+  rel_widths = c(0.35, 0.65)
 )
 
-row2 <- plot_grid(
-  p3,
-  labels = "D",
+pAB <- plot_grid(pAB, gt_lgd, rel_heights = c(0.9, 0.1), ncol = 1)
+
+final_figure <- plot_grid(
+  pAB,
+  p_da,
+  rel_heights = c(0.4, 0.6),
+  ncol = 1,
+  labels = c("", "C"),
   label_size = 8,
   label_fontface = "bold"
 )
 
-row3 <- ggarrange(
-  p4,
-  p5,
-  nrow = 1,
-  labels = c("E", ""),
-  font.label = list(size = 8),
-  widths = c(0.6, 0.4),
-  align = "h"
+ggsave(
+  "Figure_6_SynCom.pdf",
+  final_figure,
+  width = 11,
+  height = 11,
+  units = "cm"
 )
-
-# Combining rows
-final_plot <- plot_grid(
-  row1,
-  row2,
-  row3,
-  lgd,
-  ncol = 1,
-  rel_heights = c(0.3, 0.24, 0.4, 0.06)
-)
-
-# Saving plot
-ggsave("Figure_6_SynCom.pdf", final_plot, width = 16, height = 20, units = "cm")

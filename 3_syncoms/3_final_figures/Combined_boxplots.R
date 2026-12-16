@@ -89,21 +89,25 @@ box_plot <- ggplot(
     size = 6 / .pt
   ) +
   scale_fill_manual(values = colors, labels = legend_labels) +
-  facet_grid(Host ~ dummy, scales = "free_y", switch = "y") +
+  # facet_grid(Host ~ dummy, scales = "free_y", switch = "y") +
+  facet_wrap(~ Host, scales = "free_y") +
   main_theme +
   ylab("Shoot fresh weight/plant (g)") +
   theme(
     legend.position = "bottom",
     plot.title = element_text(size = 6, face = "bold", hjust = 0.5),
-    strip.text.y = element_text(size = 6, face = "bold"),
-    strip.text.x = element_text(size = 6, color = "white"),
-    strip.background.x = element_rect(fill = "white"),
-    strip.placement = "outside",
+    strip.text = element_text(size = 6, face = "bold", colour = "black"),
     axis.title.x = element_blank(),
     legend.text = element_markdown(size = 6, colour = "black"),
     legend.title = element_text(size = 6, colour = "black"),
     axis.text.x = element_text(angle = 90, hjust = 1, size = 6),
-    axis.title.y = element_text(size = 6)
+    axis.title.y = element_text(size = 6),
+    legend.key.size = unit(0.3, "cm"),
+    legend.margin = margin(0, 0, 0, 0),
+    legend.box.spacing = unit(0, "pt"),
+    legend.key = element_blank(),
+    plot.margin = margin(2, 1, 1, 1, unit = "pt"),
+    strip.switch.pad.grid = unit(0, "pt")
   ) +
   scale_x_discrete(
     labels = c(

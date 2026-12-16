@@ -75,7 +75,7 @@ text_dt[, text := gsub("52", "52.0", text)]
 # Visualisation ----------------------------------------------------------------
 cpcoa_plot <- ggplot(pcoa_point, aes(x = PCo1, y = PCo2, color = Genotype)) +
   geom_point(size = 1, alpha = 0.7) +
-  facet_grid(Host ~ Compartment, switch = "y") +
+  facet_grid(Host ~ Compartment) +
   geom_segment(
     data = pcoa_point,
     aes(x = PCo1, y = PCo2, xend = seg_x, yend = seg_y, color = Genotype),
@@ -83,7 +83,8 @@ cpcoa_plot <- ggplot(pcoa_point, aes(x = PCo1, y = PCo2, color = Genotype)) +
   ) +
   geom_label(
     data = text_dt,
-    aes(x = -0.19, y = -0.255, label = text),
+    aes(x = 0.34, y = -0.24, label = text), # Right corner
+    # aes(x = -0.19, y = -0.24, label = text), # Left corner
     colour = "black",
     fill = "grey",
     alpha = 0.2,
@@ -103,7 +104,9 @@ cpcoa_plot <- ggplot(pcoa_point, aes(x = PCo1, y = PCo2, color = Genotype)) +
     strip.placement = "outside",
     axis.title.x = element_text(size = 6, colour = "black"),
     axis.title.y = element_text(size = 6, colour = "black"),
-    legend.key.size = unit(0.25, "cm")
+    legend.key.size = unit(0.25, "cm"),
+    plot.margin = margin(2, 2, 1, 1, unit = "pt"),
+    strip.switch.pad.grid = unit(0, "pt")
   ) +
   NULL
 

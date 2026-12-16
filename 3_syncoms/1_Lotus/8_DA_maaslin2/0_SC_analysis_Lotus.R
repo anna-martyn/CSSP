@@ -11,7 +11,9 @@ pkg <- c(
   "ggh4x",
   "dplyr",
   "tidyr",
-  "patchwork"
+  "patchwork",
+  "ggnewscale",
+  "scales"
 )
 for(pk in pkg){
   library(pk, character.only = TRUE)
@@ -257,6 +259,16 @@ asv_RA_wt$Compartment <- factor(
   levels = c("Rhizosphere", "Root", "Nodules")
 )
 
+asv_RA_wt <- asv_RA_wt %>% filter(ASVid %in% isolate_keep)
+
+asv_RA_wt$column <- "WT"
+asv_RA_wt$panel <- asv_RA_wt$Compartment
+asv_RA_wt$Host <- "Lotus"
+
+asv_RA_wt <- asv_RA_wt %>% filter(Compartment != "Nodules")
+
+write.csv(asv_RA_wt, "3_tables/asv_RA_wt_Lj.csv")
+
 ## Taxonomic color bar ---------------------------------------------------------
 colors <- read.table(
   "../../../0_files/Bacterial_order_colors.csv",
@@ -269,22 +281,11 @@ tax_bar <- asv_RA_wt %>%
   distinct(ASVid, order) %>% 
   filter(ASVid %in% isolate_keep)
 
-p_tax <- ggplot(tax_bar, aes(x = ASVid, y = 1, fill = order)) +
-  geom_tile() +
-  scale_fill_manual(values = colors$Color, breaks = colors$Order) +
-  theme_void() +
-  labs(fill = "Bacterial order") +
-  theme(
-    legend.position = "bottom",
-    legend.text = element_text(color = "black", size = 6),
-    legend.title = element_text(color = "black", size = 6),
-    legend.key.size = unit(0.25, 'cm'),
-    legend.key.spacing.y = unit(0, 'cm'),
-    plot.margin = margin(t = 0.25, r = 0, b = 0.25, l = 0, unit = "lines")
-    # plot.margin = margin(c(0.25, 0, 0.25, 0), unit = "lines")
-  ) +
-  guides(fill = guide_legend(title.position = "top", title.hjust = 0.5)) +
-  NULL
+tax_bar$column <- "Order"
+tax_bar$panel <- "Order"
+tax_bar$Host <- "Lotus"
+
+write.csv(tax_bar, "3_tables/tax_bar_Lj.csv")
 
 ## Bubble plot preparation -----------------------------------------------------
 # Long form with selected columns
@@ -337,233 +338,12 @@ da_all <- da_all %>%
 da_all$DA <- factor(da_all$DA, levels = c(-1, 0, 1))
 da_colors <- c("-1" = "darkblue", "0" = "white", "1" = "red")
 
-# Changing names for appropriate line breaks in plot
-da_all$Compartment[da_all$Compartment == "Rhizosphere"] <- "Rhizo-\nsphere"
-da_all$Compartment <- factor(
-  da_all$Compartment,
-  levels = c("Rhizo-\nsphere", "Root")
-)
-
 # Keep only ASVs that are DA in at least on mutant for display
 da_all <- da_all %>% filter(ASVid %in% isolate_keep)
 
-p_bubble <- ggplot(da_all, aes(x = ASVid, y = Genotype, fill = DA)) +
-  geom_point(shape = 21, size = 2, color = "black") +
-  scale_fill_manual(
-    values = da_colors,
-    labels = c("-1" = "Depleted", "0" = "Non-significant", "1" = "Enriched")
-  ) +
-  facet_grid(Compartment ~ ., scales = "free_x", switch = "y") +
-  labs(
-    fill = "Relative abundance mutant vs. WT",
-    y = "Differential abundance\nin mutants"
-  ) +
-  theme_bw() +
-  theme(
-    axis.text.x = element_text(
-      angle = 90,
-      hjust = 1,
-      vjust = 0.5,
-      size = 6,
-      color = "black"
-    ),
-    axis.title.x = element_blank(),
-    axis.title.y = element_text(color = "black", size = 6),
-    strip.placement = "outside",
-    strip.text.y.left = element_text(
-      color = "black",
-      size = 6,
-      hjust = 0.5,
-      face = "bold"
-    ),
-    axis.text.y = element_text(color = "black", size = 6),
-    legend.key.size = unit(0.25, 'cm'),
-    legend.key.spacing.y = unit(0, 'cm'),
-    legend.key.spacing.x = unit(0, 'cm'),
-    legend.justification = c(0.75, 0),
-    legend.text = element_text(color = "black", size = 6),
-    legend.title = element_text(color = "black", size = 6),
-    strip.background = element_rect(colour = NA),
-    plot.margin = margin(t = 0, r = 0, b = 0, l = 0, unit = "lines"),
-    panel.spacing = unit(0.4, "lines")
-  ) +
-  scale_y_discrete(
-    labels = c(
-      "symrk" = expression(italic("symrk")),
-      "ccamk" = expression(italic("ccamk")),
-      "nsp1" = expression(italic("nsp1")),
-      "nsp2" = expression(italic("nsp2"))
-    )
-  ) +
-  guides(fill = guide_legend(title.position = "top", title.hjust = 0.5)) +
-  NULL
+da_all$column <- da_all$Genotype
+da_all$panel <- da_all$Compartment
+da_all$Host <- "Lotus"
 
-## Mean RA bar plots -----------------------------------------------------------
-### All compartments -----------------------------------------------------------
+write.csv(da_all, "3_tables/da_all_Lj.csv")
 
-# Changing names for appropriate line breaks in plot
-asv_RA_wt$Compartment <- as.character(asv_RA_wt$Compartment)
-asv_RA_wt$Compartment[
-  asv_RA_wt$Compartment == "Rhizosphere"
-] <- "Rhizo-\nsphere"
-asv_RA_wt$Compartment[asv_RA_wt$Compartment == "Nodules"] <- "Nod-\nules"
-asv_RA_wt$Compartment <- factor(
-  asv_RA_wt$Compartment,
-  levels = c("Rhizo-\nsphere", "Root", "Nod-\nules")
-)
-
-# Keep only ASVs that are DA in at least on mutant for display
-asv_RA_wt <- asv_RA_wt %>% filter(ASVid %in% isolate_keep)
-
-p_RA <- ggplot(asv_RA_wt, aes(x = ASVid, y = mean_RA)) +
-  geom_bar(stat = "identity", fill = "grey50") +
-  facet_wrap(
-    ~Compartment,
-    ncol = 1,
-    scales = "free_y",
-    strip.position = "left",
-    space = "free_y"
-  ) +
-  labs(y = "Mean relative\nabundance in WT") +
-  scale_y_continuous(expand = c(0, 0)) +
-  theme_bw() +
-  ggtitle("Lotus") +
-  theme(
-    axis.text.x = element_blank(),
-    plot.title = element_text(color = "black", size = 6, face = "bold"),
-    axis.ticks.x = element_blank(),
-    axis.title.x = element_blank(),
-    axis.text.y = element_text(color = "black", size = 6),
-    axis.title.y = element_text(color = "black", size = 6),
-    strip.text = element_text(color = "black", size = 6, face = "bold"),
-    strip.placement = "outside",
-    strip.background = element_rect(colour = NA),
-    plot.margin = margin(t = 0, r = 0, b = 0, l = 0, unit = "lines"),
-    panel.spacing = unit(0.4, "lines")
-  ) +
-  force_panelsizes(cols = c(1, 1, 1), rows = c(1, 1, 0.7)) +
-  facetted_pos_scales(
-    y = list(
-      Compartment == "Nod-\nules" ~ scale_y_continuous(
-        breaks = c(0, 0.25, 0.5),
-        limits = c(0, 0.6),
-        expand = c(0, 0)
-      ),
-      Compartment == "Rhizo-\nsphere" ~ scale_y_continuous(
-        limits = c(0, 0.33),
-        expand = c(0, 0)
-      ),
-      Compartment == "Root" ~ scale_y_continuous(
-        limits = c(0, 0.33),
-        expand = c(0, 0)
-      )
-    )
-  ) +
-  NULL
-
-### No nodules -----------------------------------------------------------------
-
-# Filter out Nodules and rename Rhizo-\nsphere back to Rhizosphere again.
-# asv_RA_WT_no_nod <- asv_RA_WT %>%
-#   filter(Compartment != "Nod-\nules") %>%
-#   mutate(Compartment = recode(Compartment, "Rhizo-\nsphere" = "Rhizosphere"),
-#          Compartment = factor(Compartment, levels = c("Rhizosphere", "Root")))
-
-# Removing nodule samples and setting factor levels
-asv_RA_wt_no_nod <- asv_RA_wt %>%
-  filter(Compartment != "Nod-\nules") %>%
-  mutate(
-    Compartment = factor(Compartment, levels = c("Rhizo-\nsphere", "Root"))
-  )
-
-p_RA_no_nod <- ggplot(asv_RA_wt_no_nod, aes(x = ASVid, y = mean_RA)) +
-  geom_bar(stat = "identity", fill = "grey50") +
-  facet_wrap(
-    ~Compartment,
-    ncol = 1,
-    scales = "free_y",
-    strip.position = "left",
-    space = "free_y"
-  ) +
-  labs(y = "Mean relative\nabundance in WT") +
-  scale_y_continuous(expand = c(0, 0)) +
-  theme_bw() +
-  ggtitle("Lotus") +
-  theme(
-    axis.text.x = element_blank(),
-    plot.title = element_text(color = "black", size = 6, face = "bold"),
-    axis.ticks.x = element_blank(),
-    axis.title.x = element_blank(),
-    axis.text.y = element_text(color = "black", size = 6),
-    axis.title.y = element_text(color = "black", size = 6),
-    strip.text = element_text(color = "black", size = 6, face = "bold"),
-    strip.placement = "outside",
-    strip.background = element_rect(colour = NA),
-    plot.margin = margin(t = 0, r = 0, b = 0, l = 0, unit = "lines"),
-    panel.spacing = unit(0.4, "lines")
-  ) +
-  force_panelsizes(cols = c(1, 1), rows = c(1, 1)) +
-  facetted_pos_scales(
-    y = list(
-      Compartment == "Rhizo-\nsphere" ~ scale_y_continuous(
-        limits = c(0, 0.33),
-        expand = c(0, 0)
-      ),
-      Compartment == "Root" ~ scale_y_continuous(
-        limits = c(0, 0.33),
-        expand = c(0, 0)
-      )
-    )
-  )
-
-## Combining plots -------------------------------------------------------------
-
-# Removing individual legends from plots
-p_tax_clean <- p_tax + theme(legend.position = "none")
-# p_bubble_clean <- p_bubble + theme(legend.position = "none")
-
-# Combining plots vertically
-main_plot_all <- p_RA /
-  p_tax_clean /
-  (p_bubble + theme(legend.position = "none")) +
-  plot_layout(heights = c(0.55, 0.05, 0.4))
-
-main_plot_no_nod <- p_RA_no_nod /
-  p_tax_clean /
-  (p_bubble + theme(legend.position = "none")) +
-  plot_layout(heights = c(0.35, 0.05, 0.6))
-
-lgd_bubble <- ggpubr::get_legend(p_bubble)
-lgd_tax <- ggpubr::get_legend(p_tax, position = "bottom")
-lgd <- cowplot::plot_grid(lgd_tax, lgd_bubble, nrow = 1, rel_widths = c(0.7, 0.3))
-
-# Saving plots
-ggsave(
-  filename = "2_figures/LotusSynCom_DA_withNodule.pdf",
-  plot = main_plot_all,
-  width = 21,
-  height = 20,
-  units = "cm"
-)
-saveRDS(
-  object = main_plot_all,
-  file = "1_rds_files/LotusSynCom_DA_withNodule.rds"
-)
-
-ggsave(
-  filename = "2_figures/LotusSynCom_DA_noNodule.pdf",
-  plot = main_plot_no_nod,
-  width = 21,
-  height = 20,
-  units = "cm"
-)
-saveRDS(
-  object = main_plot_no_nod,
-  file = "1_rds_files/LotusSynCom_DA_noNodule.rds"
-)
-
-saveRDS(object = p_RA, file = "1_rds_files/p_RA_Lj_withNodule.rds")
-saveRDS(object = p_RA_no_nod, file = "1_rds_files/p_RA_Lj_noNodule.rds")
-saveRDS(object = p_tax_clean, file = "1_rds_files/p_tax_clean_Lj.rds")
-saveRDS(object = p_bubble, file = "1_rds_files/p_bubble_Lj.rds")
-saveRDS(object = lgd, file = "1_rds_files/legend.rds")
