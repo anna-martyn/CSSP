@@ -1,0 +1,3871 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="424.65277pt"
+   height="378.13797pt"
+   viewBox="0 0 424.65276 378.13796"
+   version="1.1"
+   id="svg423"
+   sodipodi:docname="Figure_S8_mod.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs423" />
+  <sodipodi:namedview
+     id="namedview423"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="pt"
+     inkscape:zoom="1.3705315"
+     inkscape:cx="282.00739"
+     inkscape:cy="283.46667"
+     inkscape:window-width="1392"
+     inkscape:window-height="970"
+     inkscape:window-x="0"
+     inkscape:window-y="25"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="g423">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="424.65277"
+       height="378.13797"
+       id="page423"
+       margin="0"
+       bleed="0"
+       inkscape:export-filename="Figure_S8_mod.pdf"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+  </sodipodi:namedview>
+  <g
+     class="svglite"
+     id="g423"
+     transform="translate(-0.54723294)">
+    <defs
+       id="defs1">
+      <style
+         type="text/css"
+         id="style1"><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+    </defs>
+    <rect
+       width="100%"
+       height="100%"
+       style="fill:#ffffff;stroke:none"
+       id="rect1"
+       x="0"
+       y="0" />
+    <defs
+       id="defs2">
+      <clipPath
+         id="cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=">
+        <rect
+           x="0"
+           y="0"
+           width="425.20001"
+           height="425.20001"
+           id="rect2" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g3"
+       transform="scale(1,0.88803089)">
+      <rect
+         x="3.2e-14"
+         y="5.6999998e-14"
+         width="425.20001"
+         height="425.20001"
+         style="fill:#ffffff;stroke:#ffffff;stroke-width:1.07"
+         id="rect3" />
+    </g>
+    <defs
+       id="defs4">
+      <clipPath
+         id="cpNDMuNzZ8MjAwLjM3fDE5LjYyfDYyLjE0">
+        <rect
+           x="43.759998"
+           y="19.620001"
+           width="156.60001"
+           height="42.52"
+           id="rect4" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpNDMuNzZ8MjAwLjM3fDE5LjYyfDYyLjE0)"
+       id="g28">
+      <rect
+         x="43.759998"
+         y="19.620001"
+         width="156.60001"
+         height="42.52"
+         style="fill:#ffffff;stroke:none;stroke-width:1.07"
+         id="rect5" />
+      <circle
+         cx="61.830002"
+         cy="60.209999"
+         r="0.88999999"
+         style="fill:#333333;fill-opacity:0.7;stroke:#333333;stroke-width:0.71;stroke-opacity:0.7"
+         id="circle5" />
+      <line
+         x1="61.830002"
+         y1="31.83"
+         x2="61.830002"
+         y2="22.620001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line5" />
+      <line
+         x1="61.830002"
+         y1="41.970001"
+         x2="61.830002"
+         y2="41.970001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line6" />
+      <polygon
+         points="66.35,41.97 66.35,31.83 57.32,31.83 57.32,41.97 "
+         style="fill:#a9c289;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon6" />
+      <line
+         x1="57.32"
+         y1="35.080002"
+         x2="66.349998"
+         y2="35.080002"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line7" />
+      <line
+         x1="91.949997"
+         y1="54.790001"
+         x2="91.949997"
+         y2="52.099998"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line8" />
+      <line
+         x1="91.949997"
+         y1="58.07"
+         x2="91.949997"
+         y2="59.98"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line9" />
+      <polygon
+         points="96.47,58.07 96.47,54.79 87.43,54.79 87.43,58.07 "
+         style="fill:#feda8b;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon9" />
+      <line
+         x1="87.43"
+         y1="57.689999"
+         x2="96.470001"
+         y2="57.689999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line10" />
+      <line
+         x1="122.06"
+         y1="49.57"
+         x2="122.06"
+         y2="48.25"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line11" />
+      <line
+         x1="122.06"
+         y1="57.919998"
+         x2="122.06"
+         y2="59.799999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line12" />
+      <polygon
+         points="126.58,57.92 126.58,49.57 117.55,49.57 117.55,57.92 "
+         style="fill:#fdb366;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon12" />
+      <line
+         x1="117.55"
+         y1="57.419998"
+         x2="126.58"
+         y2="57.419998"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line13" />
+      <circle
+         cx="152.17999"
+         cy="43.060001"
+         r="0.88999999"
+         style="fill:#333333;fill-opacity:0.7;stroke:#333333;stroke-width:0.71;stroke-opacity:0.7"
+         id="circle13" />
+      <circle
+         cx="152.17999"
+         cy="23.280001"
+         r="0.88999999"
+         style="fill:#333333;fill-opacity:0.7;stroke:#333333;stroke-width:0.71;stroke-opacity:0.7"
+         id="circle14" />
+      <line
+         x1="152.17999"
+         y1="34.650002"
+         x2="152.17999"
+         y2="34.650002"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line14" />
+      <line
+         x1="152.17999"
+         y1="37.110001"
+         x2="152.17999"
+         y2="37.110001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line15" />
+      <polygon
+         points="156.7,37.11 156.7,34.65 147.66,34.65 147.66,37.11 "
+         style="fill:#c0e4ef;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon15" />
+      <line
+         x1="147.66"
+         y1="36.939999"
+         x2="156.7"
+         y2="36.939999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line16" />
+      <line
+         x1="182.3"
+         y1="46.73"
+         x2="182.3"
+         y2="45.389999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line17" />
+      <line
+         x1="182.3"
+         y1="58.130001"
+         x2="182.3"
+         y2="59.900002"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line18" />
+      <polygon
+         points="186.81,58.13 186.81,46.73 177.78,46.73 177.78,58.13 "
+         style="fill:#6ea6cd;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon18" />
+      <line
+         x1="177.78"
+         y1="54.459999"
+         x2="186.81"
+         y2="54.459999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line19" />
+      <text
+         x="91.949997"
+         y="57.919998"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text19">*</text>
+      <text
+         x="91.949997"
+         y="57.919998"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text20">*</text>
+      <text
+         x="91.949997"
+         y="57.919998"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text21">*</text>
+      <text
+         x="91.949997"
+         y="57.919998"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text22">*</text>
+      <text
+         x="91.949997"
+         y="57.919998"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text23">*</text>
+      <text
+         x="122.06"
+         y="54.07"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text24">*</text>
+      <text
+         x="122.06"
+         y="54.07"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text25">*</text>
+      <text
+         x="122.06"
+         y="54.07"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text26">*</text>
+      <text
+         x="122.06"
+         y="54.07"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text27">*</text>
+      <text
+         x="122.06"
+         y="54.07"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text28">*</text>
+      <rect
+         x="43.759998"
+         y="19.620001"
+         width="156.60001"
+         height="42.52"
+         style="stroke:#333333;stroke-width:1.07"
+         id="rect28" />
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g29" />
+    <defs
+       id="defs29">
+      <clipPath
+         id="cpMjM2LjAxfDM5Mi42MXwxOS42Mnw2Mi4xNA==">
+        <rect
+           x="236.00999"
+           y="19.620001"
+           width="156.60001"
+           height="42.52"
+           id="rect29" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMjM2LjAxfDM5Mi42MXwxOS42Mnw2Mi4xNA==)"
+       id="g44">
+      <rect
+         x="236.00999"
+         y="19.620001"
+         width="156.60001"
+         height="42.52"
+         style="fill:#ffffff;stroke:none;stroke-width:1.07"
+         id="rect30" />
+      <line
+         x1="254.08"
+         y1="42.540001"
+         x2="254.08"
+         y2="36.360001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line30" />
+      <line
+         x1="254.08"
+         y1="53.41"
+         x2="254.08"
+         y2="56.709999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line31" />
+      <polygon
+         points="258.6,53.41 258.6,42.54 249.56,42.54 249.56,53.41 "
+         style="fill:#a9c289;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon31" />
+      <line
+         x1="249.56"
+         y1="48.450001"
+         x2="258.60001"
+         y2="48.450001"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line32" />
+      <line
+         x1="284.20001"
+         y1="32.880001"
+         x2="284.20001"
+         y2="27.32"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line33" />
+      <line
+         x1="284.20001"
+         y1="49.849998"
+         x2="284.20001"
+         y2="50.98"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line34" />
+      <polygon
+         points="288.71,49.85 288.71,32.88 279.68,32.88 279.68,49.85 "
+         style="fill:#feda8b;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon34" />
+      <line
+         x1="279.67999"
+         y1="42.099998"
+         x2="288.70999"
+         y2="42.099998"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line35" />
+      <line
+         x1="314.31"
+         y1="47.610001"
+         x2="314.31"
+         y2="41.689999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line36" />
+      <line
+         x1="314.31"
+         y1="52.43"
+         x2="314.31"
+         y2="57.639999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line37" />
+      <polygon
+         points="318.83,52.43 318.83,47.61 309.79,47.61 309.79,52.43 "
+         style="fill:#fdb366;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon37" />
+      <line
+         x1="309.79001"
+         y1="50.139999"
+         x2="318.82999"
+         y2="50.139999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line38" />
+      <line
+         x1="344.42999"
+         y1="40.900002"
+         x2="344.42999"
+         y2="39.560001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line39" />
+      <line
+         x1="344.42999"
+         y1="50.889999"
+         x2="344.42999"
+         y2="59.41"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line40" />
+      <polygon
+         points="348.94,50.89 348.94,40.9 339.91,40.9 339.91,50.89 "
+         style="fill:#c0e4ef;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon40" />
+      <line
+         x1="339.91"
+         y1="44.700001"
+         x2="348.94"
+         y2="44.700001"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line41" />
+      <circle
+         cx="374.54001"
+         cy="29.65"
+         r="0.88999999"
+         style="fill:#333333;fill-opacity:0.7;stroke:#333333;stroke-width:0.71;stroke-opacity:0.7"
+         id="circle41" />
+      <line
+         x1="374.54001"
+         y1="47.779999"
+         x2="374.54001"
+         y2="47.779999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line42" />
+      <line
+         x1="374.54001"
+         y1="59.650002"
+         x2="374.54001"
+         y2="60.209999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line43" />
+      <polygon
+         points="379.06,59.65 379.06,47.78 370.03,47.78 370.03,59.65 "
+         style="fill:#6ea6cd;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon43" />
+      <line
+         x1="370.03"
+         y1="56.639999"
+         x2="379.06"
+         y2="56.639999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line44" />
+      <rect
+         x="236.00999"
+         y="19.620001"
+         width="156.60001"
+         height="42.52"
+         style="stroke:#333333;stroke-width:1.07"
+         id="rect44" />
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g45" />
+    <defs
+       id="defs45">
+      <clipPath
+         id="cpNDMuNzZ8MjAwLjM3fDY3LjYyfDExMC4xNA==">
+        <rect
+           x="43.759998"
+           y="67.620003"
+           width="156.60001"
+           height="42.52"
+           id="rect45" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpNDMuNzZ8MjAwLjM3fDY3LjYyfDExMC4xNA==)"
+       id="g60">
+      <rect
+         x="43.759998"
+         y="67.620003"
+         width="156.60001"
+         height="42.52"
+         style="fill:#ffffff;stroke:none;stroke-width:1.07"
+         id="rect46" />
+      <line
+         x1="61.830002"
+         y1="91.580002"
+         x2="61.830002"
+         y2="88.739998"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line46" />
+      <line
+         x1="61.830002"
+         y1="96.709999"
+         x2="61.830002"
+         y2="100.02"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line47" />
+      <polygon
+         points="66.35,96.71 66.35,91.58 57.32,91.58 57.32,96.71 "
+         style="fill:#a9c289;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon47" />
+      <line
+         x1="57.32"
+         y1="96.339996"
+         x2="66.349998"
+         y2="96.339996"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line48" />
+      <line
+         x1="91.949997"
+         y1="80.050003"
+         x2="91.949997"
+         y2="70.230003"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line49" />
+      <line
+         x1="91.949997"
+         y1="96.800003"
+         x2="91.949997"
+         y2="97.410004"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line50" />
+      <polygon
+         points="96.47,96.8 96.47,80.05 87.43,80.05 87.43,96.8 "
+         style="fill:#feda8b;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon50" />
+      <line
+         x1="87.43"
+         y1="84.040001"
+         x2="96.470001"
+         y2="84.040001"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line51" />
+      <line
+         x1="122.06"
+         y1="92.730003"
+         x2="122.06"
+         y2="92.389999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line52" />
+      <line
+         x1="122.06"
+         y1="100.92"
+         x2="122.06"
+         y2="104.09"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line53" />
+      <polygon
+         points="126.58,100.92 126.58,92.73 117.55,92.73 117.55,100.92 "
+         style="fill:#fdb366;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon53" />
+      <line
+         x1="117.55"
+         y1="93.82"
+         x2="126.58"
+         y2="93.82"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line54" />
+      <line
+         x1="152.17999"
+         y1="98.220001"
+         x2="152.17999"
+         y2="97.910004"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line55" />
+      <line
+         x1="152.17999"
+         y1="102.62"
+         x2="152.17999"
+         y2="108.21"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line56" />
+      <polygon
+         points="156.7,102.62 156.7,98.22 147.66,98.22 147.66,102.62 "
+         style="fill:#c0e4ef;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon56" />
+      <line
+         x1="147.66"
+         y1="98.459999"
+         x2="156.7"
+         y2="98.459999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line57" />
+      <line
+         x1="182.3"
+         y1="97.919998"
+         x2="182.3"
+         y2="97.660004"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line58" />
+      <line
+         x1="182.3"
+         y1="100.74"
+         x2="182.3"
+         y2="101.27"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line59" />
+      <polygon
+         points="186.81,100.74 186.81,97.92 177.78,97.92 177.78,100.74 "
+         style="fill:#6ea6cd;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon59" />
+      <line
+         x1="177.78"
+         y1="98.720001"
+         x2="186.81"
+         y2="98.720001"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line60" />
+      <rect
+         x="43.759998"
+         y="67.620003"
+         width="156.60001"
+         height="42.52"
+         style="stroke:#333333;stroke-width:1.07"
+         id="rect60" />
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g61" />
+    <defs
+       id="defs61">
+      <clipPath
+         id="cpMjM2LjAxfDM5Mi42MXw2Ny42MnwxMTAuMTQ=">
+        <rect
+           x="236.00999"
+           y="67.620003"
+           width="156.60001"
+           height="42.52"
+           id="rect61" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMjM2LjAxfDM5Mi42MXw2Ny42MnwxMTAuMTQ=)"
+       id="g76">
+      <rect
+         x="236.00999"
+         y="67.620003"
+         width="156.60001"
+         height="42.52"
+         style="fill:#ffffff;stroke:none;stroke-width:1.07"
+         id="rect62" />
+      <line
+         x1="254.08"
+         y1="86.330002"
+         x2="254.08"
+         y2="81.449997"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line62" />
+      <line
+         x1="254.08"
+         y1="102.14"
+         x2="254.08"
+         y2="106.15"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line63" />
+      <polygon
+         points="258.6,102.14 258.6,86.33 249.56,86.33 249.56,102.14 "
+         style="fill:#a9c289;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon63" />
+      <line
+         x1="249.56"
+         y1="94.379997"
+         x2="258.60001"
+         y2="94.379997"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line64" />
+      <circle
+         cx="284.20001"
+         cy="75.419998"
+         r="0.88999999"
+         style="fill:#333333;fill-opacity:0.7;stroke:#333333;stroke-width:0.71;stroke-opacity:0.7"
+         id="circle64" />
+      <line
+         x1="284.20001"
+         y1="93.519997"
+         x2="284.20001"
+         y2="93.519997"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line65" />
+      <line
+         x1="284.20001"
+         y1="104.55"
+         x2="284.20001"
+         y2="108.21"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line66" />
+      <polygon
+         points="288.71,104.55 288.71,93.52 279.68,93.52 279.68,104.55 "
+         style="fill:#feda8b;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon66" />
+      <line
+         x1="279.67999"
+         y1="101.44"
+         x2="288.70999"
+         y2="101.44"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line67" />
+      <line
+         x1="314.31"
+         y1="90.379997"
+         x2="314.31"
+         y2="87.519997"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line68" />
+      <line
+         x1="314.31"
+         y1="99.75"
+         x2="314.31"
+         y2="102.03"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line69" />
+      <polygon
+         points="318.83,99.75 318.83,90.38 309.79,90.38 309.79,99.75 "
+         style="fill:#fdb366;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon69" />
+      <line
+         x1="309.79001"
+         y1="95.160004"
+         x2="318.82999"
+         y2="95.160004"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line70" />
+      <line
+         x1="344.42999"
+         y1="86.519997"
+         x2="344.42999"
+         y2="85.349998"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line71" />
+      <line
+         x1="344.42999"
+         y1="91.75"
+         x2="344.42999"
+         y2="96.830002"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line72" />
+      <polygon
+         points="348.94,91.75 348.94,86.52 339.91,86.52 339.91,91.75 "
+         style="fill:#c0e4ef;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon72" />
+      <line
+         x1="339.91"
+         y1="88.480003"
+         x2="348.94"
+         y2="88.480003"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line73" />
+      <line
+         x1="374.54001"
+         y1="87.489998"
+         x2="374.54001"
+         y2="82.330002"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line74" />
+      <line
+         x1="374.54001"
+         y1="96.25"
+         x2="374.54001"
+         y2="101.31"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line75" />
+      <polygon
+         points="379.06,96.25 379.06,87.49 370.03,87.49 370.03,96.25 "
+         style="fill:#6ea6cd;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon75" />
+      <line
+         x1="370.03"
+         y1="91.889999"
+         x2="379.06"
+         y2="91.889999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line76" />
+      <rect
+         x="236.00999"
+         y="67.620003"
+         width="156.60001"
+         height="42.52"
+         style="stroke:#333333;stroke-width:1.07"
+         id="rect76" />
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g77" />
+    <defs
+       id="defs77">
+      <clipPath
+         id="cpNDMuNzZ8MjAwLjM3fDExNS42MnwxNTguMTQ=">
+        <rect
+           x="43.759998"
+           y="115.62"
+           width="156.60001"
+           height="42.52"
+           id="rect77" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpNDMuNzZ8MjAwLjM3fDExNS42MnwxNTguMTQ=)"
+       id="g92">
+      <rect
+         x="43.759998"
+         y="115.62"
+         width="156.60001"
+         height="42.52"
+         style="fill:#ffffff;stroke:none;stroke-width:1.07"
+         id="rect78" />
+      <line
+         x1="61.830002"
+         y1="133.83"
+         x2="61.830002"
+         y2="131.95"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line78" />
+      <line
+         x1="61.830002"
+         y1="151.92"
+         x2="61.830002"
+         y2="152.92999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line79" />
+      <polygon
+         points="66.35,151.92 66.35,133.83 57.32,133.83 57.32,151.92 "
+         style="fill:#a9c289;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon79" />
+      <line
+         x1="57.32"
+         y1="147.67999"
+         x2="66.349998"
+         y2="147.67999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line80" />
+      <line
+         x1="91.949997"
+         y1="126.44"
+         x2="91.949997"
+         y2="117.82"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line81" />
+      <line
+         x1="91.949997"
+         y1="146.92"
+         x2="91.949997"
+         y2="154.12"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line82" />
+      <polygon
+         points="96.47,146.92 96.47,126.44 87.43,126.44 87.43,146.92 "
+         style="fill:#feda8b;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon82" />
+      <line
+         x1="87.43"
+         y1="127.32"
+         x2="96.470001"
+         y2="127.32"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line83" />
+      <circle
+         cx="122.06"
+         cy="154.17999"
+         r="0.88999999"
+         style="fill:#333333;fill-opacity:0.7;stroke:#333333;stroke-width:0.71;stroke-opacity:0.7"
+         id="circle83" />
+      <line
+         x1="122.06"
+         y1="125.23"
+         x2="122.06"
+         y2="124.3"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line84" />
+      <line
+         x1="122.06"
+         y1="135.42999"
+         x2="122.06"
+         y2="135.42999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line85" />
+      <polygon
+         points="126.58,135.43 126.58,125.23 117.55,125.23 117.55,135.43 "
+         style="fill:#fdb366;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon85" />
+      <line
+         x1="117.55"
+         y1="129.35001"
+         x2="126.58"
+         y2="129.35001"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line86" />
+      <line
+         x1="152.17999"
+         y1="137.55"
+         x2="152.17999"
+         y2="136.38"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line87" />
+      <line
+         x1="152.17999"
+         y1="155.73"
+         x2="152.17999"
+         y2="156.2"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line88" />
+      <polygon
+         points="156.7,155.73 156.7,137.55 147.66,137.55 147.66,155.73 "
+         style="fill:#c0e4ef;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon88" />
+      <line
+         x1="147.66"
+         y1="155.69"
+         x2="156.7"
+         y2="155.69"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line89" />
+      <line
+         x1="182.3"
+         y1="129.58"
+         x2="182.3"
+         y2="128.42999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line90" />
+      <line
+         x1="182.3"
+         y1="131.85001"
+         x2="182.3"
+         y2="132.75999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line91" />
+      <polygon
+         points="186.81,131.85 186.81,129.58 177.78,129.58 177.78,131.85 "
+         style="fill:#6ea6cd;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon91" />
+      <line
+         x1="177.78"
+         y1="131.21001"
+         x2="186.81"
+         y2="131.21001"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line92" />
+      <rect
+         x="43.759998"
+         y="115.62"
+         width="156.60001"
+         height="42.52"
+         style="stroke:#333333;stroke-width:1.07"
+         id="rect92" />
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g93" />
+    <defs
+       id="defs93">
+      <clipPath
+         id="cpMjM2LjAxfDM5Mi42MXwxMTUuNjJ8MTU4LjE0">
+        <rect
+           x="236.00999"
+           y="115.62"
+           width="156.60001"
+           height="42.52"
+           id="rect93" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMjM2LjAxfDM5Mi42MXwxMTUuNjJ8MTU4LjE0)"
+       id="g115">
+      <rect
+         x="236.00999"
+         y="115.62"
+         width="156.60001"
+         height="42.52"
+         style="fill:#ffffff;stroke:none;stroke-width:1.07"
+         id="rect94" />
+      <line
+         x1="254.08"
+         y1="144.00999"
+         x2="254.08"
+         y2="142.36"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line94" />
+      <line
+         x1="254.08"
+         y1="149.35001"
+         x2="254.08"
+         y2="156.2"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line95" />
+      <polygon
+         points="258.6,149.35 258.6,144.01 249.56,144.01 249.56,149.35 "
+         style="fill:#a9c289;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon95" />
+      <line
+         x1="249.56"
+         y1="145.81"
+         x2="258.60001"
+         y2="145.81"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line96" />
+      <line
+         x1="284.20001"
+         y1="133.17999"
+         x2="284.20001"
+         y2="132.77"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line97" />
+      <line
+         x1="284.20001"
+         y1="140.85001"
+         x2="284.20001"
+         y2="148.06"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line98" />
+      <polygon
+         points="288.71,140.85 288.71,133.18 279.68,133.18 279.68,140.85 "
+         style="fill:#feda8b;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon98" />
+      <line
+         x1="279.67999"
+         y1="135.88"
+         x2="288.70999"
+         y2="135.88"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line99" />
+      <line
+         x1="314.31"
+         y1="129.72"
+         x2="314.31"
+         y2="127.43"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line100" />
+      <line
+         x1="314.31"
+         y1="137.39"
+         x2="314.31"
+         y2="142.47"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line101" />
+      <polygon
+         points="318.83,137.39 318.83,129.72 309.79,129.72 309.79,137.39 "
+         style="fill:#fdb366;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon101" />
+      <line
+         x1="309.79001"
+         y1="133.09"
+         x2="318.82999"
+         y2="133.09"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line102" />
+      <circle
+         cx="344.42999"
+         cy="132.92999"
+         r="0.88999999"
+         style="fill:#333333;fill-opacity:0.7;stroke:#333333;stroke-width:0.71;stroke-opacity:0.7"
+         id="circle102" />
+      <line
+         x1="344.42999"
+         y1="136.63"
+         x2="344.42999"
+         y2="136.63"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line103" />
+      <line
+         x1="344.42999"
+         y1="138.71001"
+         x2="344.42999"
+         y2="138.97"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line104" />
+      <polygon
+         points="348.94,138.71 348.94,136.63 339.91,136.63 339.91,138.71 "
+         style="fill:#c0e4ef;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon104" />
+      <line
+         x1="339.91"
+         y1="138.24001"
+         x2="348.94"
+         y2="138.24001"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line105" />
+      <line
+         x1="374.54001"
+         y1="127.64"
+         x2="374.54001"
+         y2="124.34"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line106" />
+      <line
+         x1="374.54001"
+         y1="133.81"
+         x2="374.54001"
+         y2="138.12"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line107" />
+      <polygon
+         points="379.06,133.81 379.06,127.64 370.03,127.64 370.03,133.81 "
+         style="fill:#6ea6cd;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon107" />
+      <line
+         x1="370.03"
+         y1="130.56"
+         x2="379.06"
+         y2="130.56"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line108" />
+      <text
+         x="314.31"
+         y="131.95"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text108">*</text>
+      <text
+         x="314.31"
+         y="131.95"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text109">*</text>
+      <text
+         x="314.31"
+         y="131.95"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text110">*</text>
+      <text
+         x="314.31"
+         y="131.95"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text111">*</text>
+      <text
+         x="374.54001"
+         y="128.91"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text112"
+         transform="translate(0,1.5)">*</text>
+      <text
+         x="374.54001"
+         y="128.91"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text113"
+         transform="translate(0,1.5)">*</text>
+      <text
+         x="374.54001"
+         y="128.91"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text114"
+         transform="translate(0,1.5)">*</text>
+      <text
+         x="374.54001"
+         y="128.91"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text115"
+         transform="translate(0,1.5)">*</text>
+      <rect
+         x="236.00999"
+         y="115.62"
+         width="156.60001"
+         height="42.52"
+         style="stroke:#333333;stroke-width:1.07"
+         id="rect115" />
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g116" />
+    <defs
+       id="defs116">
+      <clipPath
+         id="cpNDMuNzZ8MjAwLjM3fDE2My42MnwyMDYuMTM=">
+        <rect
+           x="43.759998"
+           y="163.62"
+           width="156.60001"
+           height="42.52"
+           id="rect116" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpNDMuNzZ8MjAwLjM3fDE2My42MnwyMDYuMTM=)"
+       id="g131">
+      <rect
+         x="43.759998"
+         y="163.62"
+         width="156.60001"
+         height="42.52"
+         style="fill:#ffffff;stroke:none;stroke-width:1.07"
+         id="rect117" />
+      <line
+         x1="61.830002"
+         y1="180.34"
+         x2="61.830002"
+         y2="179.05"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line117" />
+      <line
+         x1="61.830002"
+         y1="199.82001"
+         x2="61.830002"
+         y2="204.2"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line118" />
+      <polygon
+         points="66.35,199.82 66.35,180.34 57.32,180.34 57.32,199.82 "
+         style="fill:#a9c289;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon118" />
+      <line
+         x1="57.32"
+         y1="198.46001"
+         x2="66.349998"
+         y2="198.46001"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line119" />
+      <line
+         x1="91.949997"
+         y1="181.03"
+         x2="91.949997"
+         y2="172.81"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line120" />
+      <line
+         x1="91.949997"
+         y1="201.64999"
+         x2="91.949997"
+         y2="203.63"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line121" />
+      <polygon
+         points="96.47,201.65 96.47,181.03 87.43,181.03 87.43,201.65 "
+         style="fill:#feda8b;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon121" />
+      <line
+         x1="87.43"
+         y1="184.69"
+         x2="96.470001"
+         y2="184.69"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line122" />
+      <line
+         x1="122.06"
+         y1="169.64"
+         x2="122.06"
+         y2="165.67999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line123" />
+      <line
+         x1="122.06"
+         y1="188.82001"
+         x2="122.06"
+         y2="201.89999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line124" />
+      <polygon
+         points="126.58,188.82 126.58,169.64 117.55,169.64 117.55,188.82 "
+         style="fill:#fdb366;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon124" />
+      <line
+         x1="117.55"
+         y1="170.85001"
+         x2="126.58"
+         y2="170.85001"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line125" />
+      <line
+         x1="152.17999"
+         y1="185.41"
+         x2="152.17999"
+         y2="185.02"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line126" />
+      <line
+         x1="152.17999"
+         y1="201.05"
+         x2="152.17999"
+         y2="201.34"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line127" />
+      <polygon
+         points="156.7,201.05 156.7,185.41 147.66,185.41 147.66,201.05 "
+         style="fill:#c0e4ef;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon127" />
+      <line
+         x1="147.66"
+         y1="199.81"
+         x2="156.7"
+         y2="199.81"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line128" />
+      <line
+         x1="182.3"
+         y1="177.37"
+         x2="182.3"
+         y2="173.73"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line129" />
+      <line
+         x1="182.3"
+         y1="183.57001"
+         x2="182.3"
+         y2="187.64"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line130" />
+      <polygon
+         points="186.81,183.57 186.81,177.37 177.78,177.37 177.78,183.57 "
+         style="fill:#6ea6cd;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon130" />
+      <line
+         x1="177.78"
+         y1="178.67"
+         x2="186.81"
+         y2="178.67"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line131" />
+      <rect
+         x="43.759998"
+         y="163.62"
+         width="156.60001"
+         height="42.52"
+         style="stroke:#333333;stroke-width:1.07"
+         id="rect131" />
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g132" />
+    <defs
+       id="defs132">
+      <clipPath
+         id="cpMjM2LjAxfDM5Mi42MXwxNjMuNjJ8MjA2LjEz">
+        <rect
+           x="236.00999"
+           y="163.62"
+           width="156.60001"
+           height="42.52"
+           id="rect132" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMjM2LjAxfDM5Mi42MXwxNjMuNjJ8MjA2LjEz)"
+       id="g147">
+      <rect
+         x="236.00999"
+         y="163.62"
+         width="156.60001"
+         height="42.52"
+         style="fill:#ffffff;stroke:none;stroke-width:1.07"
+         id="rect133" />
+      <line
+         x1="254.08"
+         y1="190.14999"
+         x2="254.08"
+         y2="185.05"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line133" />
+      <line
+         x1="254.08"
+         y1="194.5"
+         x2="254.08"
+         y2="197.92999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line134" />
+      <polygon
+         points="258.6,194.5 258.6,190.15 249.56,190.15 249.56,194.5 "
+         style="fill:#a9c289;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon134" />
+      <line
+         x1="249.56"
+         y1="192.60001"
+         x2="258.60001"
+         y2="192.60001"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line135" />
+      <line
+         x1="284.20001"
+         y1="173.86"
+         x2="284.20001"
+         y2="165.89999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line136" />
+      <line
+         x1="284.20001"
+         y1="182.99001"
+         x2="284.20001"
+         y2="184.5"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line137" />
+      <polygon
+         points="288.71,182.99 288.71,173.86 279.68,173.86 279.68,182.99 "
+         style="fill:#feda8b;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon137" />
+      <line
+         x1="279.67999"
+         y1="179.5"
+         x2="288.70999"
+         y2="179.5"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line138" />
+      <line
+         x1="314.31"
+         y1="182.92999"
+         x2="314.31"
+         y2="179.39999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line139" />
+      <line
+         x1="314.31"
+         y1="188.78999"
+         x2="314.31"
+         y2="192.94"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line140" />
+      <polygon
+         points="318.83,188.79 318.83,182.93 309.79,182.93 309.79,188.79 "
+         style="fill:#fdb366;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon140" />
+      <line
+         x1="309.79001"
+         y1="185.75"
+         x2="318.82999"
+         y2="185.75"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line141" />
+      <line
+         x1="344.42999"
+         y1="177.03"
+         x2="344.42999"
+         y2="176.06"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line142" />
+      <line
+         x1="344.42999"
+         y1="190.95"
+         x2="344.42999"
+         y2="191.91"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line143" />
+      <polygon
+         points="348.94,190.95 348.94,177.03 339.91,177.03 339.91,190.95 "
+         style="fill:#c0e4ef;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon143" />
+      <line
+         x1="339.91"
+         y1="183.99001"
+         x2="348.94"
+         y2="183.99001"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line144" />
+      <line
+         x1="374.54001"
+         y1="191.48"
+         x2="374.54001"
+         y2="187.89"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line145" />
+      <line
+         x1="374.54001"
+         y1="200.05"
+         x2="374.54001"
+         y2="204.2"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line146" />
+      <polygon
+         points="379.06,200.05 379.06,191.48 370.03,191.48 370.03,200.05 "
+         style="fill:#6ea6cd;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon146" />
+      <line
+         x1="370.03"
+         y1="195.67"
+         x2="379.06"
+         y2="195.67"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line147" />
+      <rect
+         x="236.00999"
+         y="163.62"
+         width="156.60001"
+         height="42.52"
+         style="stroke:#333333;stroke-width:1.07"
+         id="rect147" />
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g148" />
+    <defs
+       id="defs148">
+      <clipPath
+         id="cpNDMuNzZ8MjAwLjM3fDIxMS42MXwyNTQuMTM=">
+        <rect
+           x="43.759998"
+           y="211.61"
+           width="156.60001"
+           height="42.52"
+           id="rect148" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpNDMuNzZ8MjAwLjM3fDIxMS42MXwyNTQuMTM=)"
+       id="g167">
+      <rect
+         x="43.759998"
+         y="211.61"
+         width="156.60001"
+         height="42.52"
+         style="fill:#ffffff;stroke:none;stroke-width:1.07"
+         id="rect149" />
+      <circle
+         cx="61.830002"
+         cy="249.97"
+         r="0.88999999"
+         style="fill:#333333;fill-opacity:0.7;stroke:#333333;stroke-width:0.71;stroke-opacity:0.7"
+         id="circle149" />
+      <line
+         x1="61.830002"
+         y1="231.89"
+         x2="61.830002"
+         y2="223.28"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line149" />
+      <line
+         x1="61.830002"
+         y1="238.59"
+         x2="61.830002"
+         y2="238.59"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line150" />
+      <polygon
+         points="66.35,238.59 66.35,231.89 57.32,231.89 57.32,238.59 "
+         style="fill:#a9c289;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon150" />
+      <line
+         x1="57.32"
+         y1="233.81"
+         x2="66.349998"
+         y2="233.81"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line151" />
+      <line
+         x1="91.949997"
+         y1="225.22"
+         x2="91.949997"
+         y2="220.11"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line152" />
+      <line
+         x1="91.949997"
+         y1="237.47"
+         x2="91.949997"
+         y2="241.71001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line153" />
+      <polygon
+         points="96.47,237.47 96.47,225.22 87.43,225.22 87.43,237.47 "
+         style="fill:#feda8b;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon153" />
+      <line
+         x1="87.43"
+         y1="230.89999"
+         x2="96.470001"
+         y2="230.89999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line154" />
+      <line
+         x1="122.06"
+         y1="242.83"
+         x2="122.06"
+         y2="238.33"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line155" />
+      <line
+         x1="122.06"
+         y1="248.27"
+         x2="122.06"
+         y2="248.57001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line156" />
+      <polygon
+         points="126.58,248.27 126.58,242.83 117.55,242.83 117.55,248.27 "
+         style="fill:#fdb366;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon156" />
+      <line
+         x1="117.55"
+         y1="247.25999"
+         x2="126.58"
+         y2="247.25999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line157" />
+      <line
+         x1="152.17999"
+         y1="244.61"
+         x2="152.17999"
+         y2="244.41"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line158" />
+      <line
+         x1="152.17999"
+         y1="249"
+         x2="152.17999"
+         y2="250.32001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line159" />
+      <polygon
+         points="156.7,249 156.7,244.61 147.66,244.61 147.66,249 "
+         style="fill:#c0e4ef;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon159" />
+      <line
+         x1="147.66"
+         y1="248.44"
+         x2="156.7"
+         y2="248.44"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line160" />
+      <line
+         x1="182.3"
+         y1="245.39999"
+         x2="182.3"
+         y2="244.42"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line161" />
+      <line
+         x1="182.3"
+         y1="251.35001"
+         x2="182.3"
+         y2="252.2"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line162" />
+      <polygon
+         points="186.81,251.35 186.81,245.4 177.78,245.4 177.78,251.35 "
+         style="fill:#6ea6cd;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon162" />
+      <line
+         x1="177.78"
+         y1="247.42999"
+         x2="186.81"
+         y2="247.42999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line163" />
+      <text
+         x="182.3"
+         y="244.74001"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text163">*</text>
+      <text
+         x="182.3"
+         y="244.74001"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text164">*</text>
+      <text
+         x="182.3"
+         y="244.74001"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text165">*</text>
+      <text
+         x="182.3"
+         y="244.74001"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text166">*</text>
+      <text
+         x="182.3"
+         y="244.74001"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text167">*</text>
+      <rect
+         x="43.759998"
+         y="211.61"
+         width="156.60001"
+         height="42.52"
+         style="stroke:#333333;stroke-width:1.07"
+         id="rect167" />
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g168" />
+    <defs
+       id="defs168">
+      <clipPath
+         id="cpMjM2LjAxfDM5Mi42MXwyMTEuNjF8MjU0LjEz">
+        <rect
+           x="236.00999"
+           y="211.61"
+           width="156.60001"
+           height="42.52"
+           id="rect168" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMjM2LjAxfDM5Mi42MXwyMTEuNjF8MjU0LjEz)"
+       id="g183">
+      <rect
+         x="236.00999"
+         y="211.61"
+         width="156.60001"
+         height="42.52"
+         style="fill:#ffffff;stroke:none;stroke-width:1.07"
+         id="rect169" />
+      <line
+         x1="254.08"
+         y1="239.36"
+         x2="254.08"
+         y2="239.25999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line169" />
+      <line
+         x1="254.08"
+         y1="247.85001"
+         x2="254.08"
+         y2="249.23"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line170" />
+      <polygon
+         points="258.6,247.85 258.6,239.36 249.56,239.36 249.56,247.85 "
+         style="fill:#a9c289;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon170" />
+      <line
+         x1="249.56"
+         y1="243.39999"
+         x2="258.60001"
+         y2="243.39999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line171" />
+      <line
+         x1="284.20001"
+         y1="241.11"
+         x2="284.20001"
+         y2="234.03"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line172" />
+      <line
+         x1="284.20001"
+         y1="247.5"
+         x2="284.20001"
+         y2="252.2"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line173" />
+      <polygon
+         points="288.71,247.5 288.71,241.11 279.68,241.11 279.68,247.5 "
+         style="fill:#feda8b;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon173" />
+      <line
+         x1="279.67999"
+         y1="244.7"
+         x2="288.70999"
+         y2="244.7"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line174" />
+      <line
+         x1="314.31"
+         y1="229.64999"
+         x2="314.31"
+         y2="229.56"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line175" />
+      <line
+         x1="314.31"
+         y1="235.03"
+         x2="314.31"
+         y2="237.35001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line176" />
+      <polygon
+         points="318.83,235.03 318.83,229.65 309.79,229.65 309.79,235.03 "
+         style="fill:#fdb366;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon176" />
+      <line
+         x1="309.79001"
+         y1="231.97"
+         x2="318.82999"
+         y2="231.97"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line177" />
+      <line
+         x1="344.42999"
+         y1="238.89"
+         x2="344.42999"
+         y2="234.12"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line178" />
+      <line
+         x1="344.42999"
+         y1="242.28"
+         x2="344.42999"
+         y2="243.14999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line179" />
+      <polygon
+         points="348.94,242.28 348.94,238.89 339.91,238.89 339.91,242.28 "
+         style="fill:#c0e4ef;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon179" />
+      <line
+         x1="339.91"
+         y1="241.23"
+         x2="348.94"
+         y2="241.23"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line180" />
+      <line
+         x1="374.54001"
+         y1="236"
+         x2="374.54001"
+         y2="235.31"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line181" />
+      <line
+         x1="374.54001"
+         y1="239.58"
+         x2="374.54001"
+         y2="239.58"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line182" />
+      <polygon
+         points="379.06,239.58 379.06,236 370.03,236 370.03,239.58 "
+         style="fill:#6ea6cd;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon182" />
+      <line
+         x1="370.03"
+         y1="237.89999"
+         x2="379.06"
+         y2="237.89999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line183" />
+      <rect
+         x="236.00999"
+         y="211.61"
+         width="156.60001"
+         height="42.52"
+         style="stroke:#333333;stroke-width:1.07"
+         id="rect183" />
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g184" />
+    <defs
+       id="defs184">
+      <clipPath
+         id="cpNDMuNzZ8MjAwLjM3fDI1OS42MXwzMDIuMTM=">
+        <rect
+           x="43.759998"
+           y="259.60999"
+           width="156.60001"
+           height="42.52"
+           id="rect184" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpNDMuNzZ8MjAwLjM3fDI1OS42MXwzMDIuMTM=)"
+       id="g208">
+      <rect
+         x="43.759998"
+         y="259.60999"
+         width="156.60001"
+         height="42.52"
+         style="fill:#ffffff;stroke:none;stroke-width:1.07"
+         id="rect185" />
+      <line
+         x1="61.830002"
+         y1="272.39999"
+         x2="61.830002"
+         y2="272.22"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line185" />
+      <line
+         x1="61.830002"
+         y1="288.34"
+         x2="61.830002"
+         y2="291.47"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line186" />
+      <polygon
+         points="66.35,288.34 66.35,272.4 57.32,272.4 57.32,288.34 "
+         style="fill:#a9c289;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon186" />
+      <line
+         x1="57.32"
+         y1="284.17999"
+         x2="66.349998"
+         y2="284.17999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line187" />
+      <circle
+         cx="91.949997"
+         cy="261.91"
+         r="0.88999999"
+         style="fill:#333333;fill-opacity:0.7;stroke:#333333;stroke-width:0.71;stroke-opacity:0.7"
+         id="circle187" />
+      <line
+         x1="91.949997"
+         y1="283.19"
+         x2="91.949997"
+         y2="283.19"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line188" />
+      <line
+         x1="91.949997"
+         y1="291.66"
+         x2="91.949997"
+         y2="292.94"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line189" />
+      <polygon
+         points="96.47,291.66 96.47,283.19 87.43,283.19 87.43,291.66 "
+         style="fill:#feda8b;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon189" />
+      <line
+         x1="87.43"
+         y1="288.12"
+         x2="96.470001"
+         y2="288.12"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line190" />
+      <line
+         x1="122.06"
+         y1="289.03"
+         x2="122.06"
+         y2="287.44"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line191" />
+      <line
+         x1="122.06"
+         y1="291.85001"
+         x2="122.06"
+         y2="292.51999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line192" />
+      <polygon
+         points="126.58,291.85 126.58,289.03 117.55,289.03 117.55,291.85 "
+         style="fill:#fdb366;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon192" />
+      <line
+         x1="117.55"
+         y1="289.14001"
+         x2="126.58"
+         y2="289.14001"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line193" />
+      <line
+         x1="152.17999"
+         y1="297.12"
+         x2="152.17999"
+         y2="295.60999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line194" />
+      <line
+         x1="152.17999"
+         y1="299.53"
+         x2="152.17999"
+         y2="300.20001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line195" />
+      <polygon
+         points="156.7,299.53 156.7,297.12 147.66,297.12 147.66,299.53 "
+         style="fill:#c0e4ef;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon195" />
+      <line
+         x1="147.66"
+         y1="299.5"
+         x2="156.7"
+         y2="299.5"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line196" />
+      <line
+         x1="182.3"
+         y1="296.85999"
+         x2="182.3"
+         y2="296.51999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line197" />
+      <line
+         x1="182.3"
+         y1="297.98001"
+         x2="182.3"
+         y2="298.13"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line198" />
+      <polygon
+         points="186.81,297.98 186.81,296.86 177.78,296.86 177.78,297.98 "
+         style="fill:#6ea6cd;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon198" />
+      <line
+         x1="177.78"
+         y1="297.42999"
+         x2="186.81"
+         y2="297.42999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line199" />
+      <text
+         x="152.17999"
+         y="302.13"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text199">*</text>
+      <text
+         x="152.17999"
+         y="302.13"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text200">*</text>
+      <text
+         x="152.17999"
+         y="302.13"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text201">*</text>
+      <text
+         x="152.17999"
+         y="302.13"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text202">*</text>
+      <text
+         x="152.17999"
+         y="302.13"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text203">*</text>
+      <text
+         x="182.3"
+         y="303.04001"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text204">*</text>
+      <text
+         x="182.3"
+         y="303.04001"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text205">*</text>
+      <text
+         x="182.3"
+         y="303.04001"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text206">*</text>
+      <text
+         x="182.3"
+         y="303.04001"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text207">*</text>
+      <text
+         x="182.3"
+         y="303.04001"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text208">*</text>
+      <rect
+         x="43.759998"
+         y="259.60999"
+         width="156.60001"
+         height="42.52"
+         style="stroke:#333333;stroke-width:1.07"
+         id="rect208" />
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g209" />
+    <defs
+       id="defs209">
+      <clipPath
+         id="cpMjM2LjAxfDM5Mi42MXwyNTkuNjF8MzAyLjEz">
+        <rect
+           x="236.00999"
+           y="259.60999"
+           width="156.60001"
+           height="42.52"
+           id="rect209" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMjM2LjAxfDM5Mi42MXwyNTkuNjF8MzAyLjEz)"
+       id="g224">
+      <rect
+         x="236.00999"
+         y="259.60999"
+         width="156.60001"
+         height="42.52"
+         style="fill:#ffffff;stroke:none;stroke-width:1.07"
+         id="rect210" />
+      <line
+         x1="254.08"
+         y1="265.73999"
+         x2="254.08"
+         y2="264.92999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line210" />
+      <line
+         x1="254.08"
+         y1="286.20999"
+         x2="254.08"
+         y2="293.38"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line211" />
+      <polygon
+         points="258.6,286.21 258.6,265.74 249.56,265.74 249.56,286.21 "
+         style="fill:#a9c289;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon211" />
+      <line
+         x1="249.56"
+         y1="274.92001"
+         x2="258.60001"
+         y2="274.92001"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line212" />
+      <line
+         x1="284.20001"
+         y1="281.45999"
+         x2="284.20001"
+         y2="270.69"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line213" />
+      <line
+         x1="284.20001"
+         y1="289.60001"
+         x2="284.20001"
+         y2="300.20001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line214" />
+      <polygon
+         points="288.71,289.6 288.71,281.46 279.68,281.46 279.68,289.6 "
+         style="fill:#feda8b;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon214" />
+      <line
+         x1="279.67999"
+         y1="285.56"
+         x2="288.70999"
+         y2="285.56"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line215" />
+      <line
+         x1="314.31"
+         y1="283.56"
+         x2="314.31"
+         y2="280.69"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line216" />
+      <line
+         x1="314.31"
+         y1="288.29001"
+         x2="314.31"
+         y2="291.32999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line217" />
+      <polygon
+         points="318.83,288.29 318.83,283.56 309.79,283.56 309.79,288.29 "
+         style="fill:#fdb366;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon217" />
+      <line
+         x1="309.79001"
+         y1="285.89999"
+         x2="318.82999"
+         y2="285.89999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line218" />
+      <line
+         x1="344.42999"
+         y1="288.70001"
+         x2="344.42999"
+         y2="282.82001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line219" />
+      <line
+         x1="344.42999"
+         y1="294.82999"
+         x2="344.42999"
+         y2="295.53"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line220" />
+      <polygon
+         points="348.94,294.83 348.94,288.7 339.91,288.7 339.91,294.83 "
+         style="fill:#c0e4ef;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon220" />
+      <line
+         x1="339.91"
+         y1="292.63"
+         x2="348.94"
+         y2="292.63"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line221" />
+      <line
+         x1="374.54001"
+         y1="285.51999"
+         x2="374.54001"
+         y2="284.12"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line222" />
+      <line
+         x1="374.54001"
+         y1="289.29999"
+         x2="374.54001"
+         y2="292.04999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line223" />
+      <polygon
+         points="379.06,289.3 379.06,285.52 370.03,285.52 370.03,289.3 "
+         style="fill:#6ea6cd;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon223" />
+      <line
+         x1="370.03"
+         y1="287.17999"
+         x2="379.06"
+         y2="287.17999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line224" />
+      <rect
+         x="236.00999"
+         y="259.60999"
+         width="156.60001"
+         height="42.52"
+         style="stroke:#333333;stroke-width:1.07"
+         id="rect224" />
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g225" />
+    <defs
+       id="defs225">
+      <clipPath
+         id="cpNDMuNzZ8MjAwLjM3fDMwNy42MXwzNTAuMTM=">
+        <rect
+           x="43.759998"
+           y="307.60999"
+           width="156.60001"
+           height="42.52"
+           id="rect225" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpNDMuNzZ8MjAwLjM3fDMwNy42MXwzNTAuMTM=)"
+       id="g240">
+      <rect
+         x="43.759998"
+         y="307.60999"
+         width="156.60001"
+         height="42.52"
+         style="fill:#ffffff;stroke:none;stroke-width:1.07"
+         id="rect226" />
+      <circle
+         cx="61.830002"
+         cy="315.5"
+         r="0.88999999"
+         style="fill:#333333;fill-opacity:0.7;stroke:#333333;stroke-width:0.71;stroke-opacity:0.7"
+         id="circle226" />
+      <line
+         x1="61.830002"
+         y1="329.69"
+         x2="61.830002"
+         y2="329.69"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line226" />
+      <line
+         x1="61.830002"
+         y1="335.95999"
+         x2="61.830002"
+         y2="340.92001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line227" />
+      <polygon
+         points="66.35,335.96 66.35,329.69 57.32,329.69 57.32,335.96 "
+         style="fill:#a9c289;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon227" />
+      <line
+         x1="57.32"
+         y1="330.19"
+         x2="66.349998"
+         y2="330.19"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line228" />
+      <line
+         x1="91.949997"
+         y1="323.32001"
+         x2="91.949997"
+         y2="316.64001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line229" />
+      <line
+         x1="91.949997"
+         y1="337.76999"
+         x2="91.949997"
+         y2="345.09"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line230" />
+      <polygon
+         points="96.47,337.77 96.47,323.32 87.43,323.32 87.43,337.77 "
+         style="fill:#feda8b;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon230" />
+      <line
+         x1="87.43"
+         y1="326.37"
+         x2="96.470001"
+         y2="326.37"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line231" />
+      <line
+         x1="122.06"
+         y1="332.76999"
+         x2="122.06"
+         y2="332.67001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line232" />
+      <line
+         x1="122.06"
+         y1="340.57999"
+         x2="122.06"
+         y2="343.85001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line233" />
+      <polygon
+         points="126.58,340.58 126.58,332.77 117.55,332.77 117.55,340.58 "
+         style="fill:#fdb366;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon233" />
+      <line
+         x1="117.55"
+         y1="338.84"
+         x2="126.58"
+         y2="338.84"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line234" />
+      <line
+         x1="152.17999"
+         y1="331.54999"
+         x2="152.17999"
+         y2="327.32001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line235" />
+      <line
+         x1="152.17999"
+         y1="336.94"
+         x2="152.17999"
+         y2="339.39001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line236" />
+      <polygon
+         points="156.7,336.94 156.7,331.55 147.66,331.55 147.66,336.94 "
+         style="fill:#c0e4ef;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon236" />
+      <line
+         x1="147.66"
+         y1="333.32999"
+         x2="156.7"
+         y2="333.32999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line237" />
+      <line
+         x1="182.3"
+         y1="335.17999"
+         x2="182.3"
+         y2="327.29001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line238" />
+      <line
+         x1="182.3"
+         y1="344.14001"
+         x2="182.3"
+         y2="348.19"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line239" />
+      <polygon
+         points="186.81,344.14 186.81,335.18 177.78,335.18 177.78,344.14 "
+         style="fill:#6ea6cd;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon239" />
+      <line
+         x1="177.78"
+         y1="337.51999"
+         x2="186.81"
+         y2="337.51999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line240" />
+      <rect
+         x="43.759998"
+         y="307.60999"
+         width="156.60001"
+         height="42.52"
+         style="stroke:#333333;stroke-width:1.07"
+         id="rect240" />
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g241" />
+    <defs
+       id="defs241">
+      <clipPath
+         id="cpMjM2LjAxfDM5Mi42MXwzMDcuNjF8MzUwLjEz">
+        <rect
+           x="236.00999"
+           y="307.60999"
+           width="156.60001"
+           height="42.52"
+           id="rect241" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMjM2LjAxfDM5Mi42MXwzMDcuNjF8MzUwLjEz)"
+       id="g267">
+      <rect
+         x="236.00999"
+         y="307.60999"
+         width="156.60001"
+         height="42.52"
+         style="fill:#ffffff;stroke:none;stroke-width:1.07"
+         id="rect242" />
+      <line
+         x1="254.08"
+         y1="321.04999"
+         x2="254.08"
+         y2="312.06"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line242" />
+      <line
+         x1="254.08"
+         y1="331.51999"
+         x2="254.08"
+         y2="334.82001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line243" />
+      <polygon
+         points="258.6,331.52 258.6,321.05 249.56,321.05 249.56,331.52 "
+         style="fill:#a9c289;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon243" />
+      <line
+         x1="249.56"
+         y1="327.23001"
+         x2="258.60001"
+         y2="327.23001"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line244" />
+      <circle
+         cx="284.20001"
+         cy="348.19"
+         r="0.88999999"
+         style="fill:#333333;fill-opacity:0.7;stroke:#333333;stroke-width:0.71;stroke-opacity:0.7"
+         id="circle244" />
+      <line
+         x1="284.20001"
+         y1="334.44"
+         x2="284.20001"
+         y2="333.81"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line245" />
+      <line
+         x1="284.20001"
+         y1="338.45999"
+         x2="284.20001"
+         y2="338.45999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line246" />
+      <polygon
+         points="288.71,338.46 288.71,334.44 279.68,334.44 279.68,338.46 "
+         style="fill:#feda8b;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon246" />
+      <line
+         x1="279.67999"
+         y1="334.92999"
+         x2="288.70999"
+         y2="334.92999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line247" />
+      <line
+         x1="314.31"
+         y1="342.54999"
+         x2="314.31"
+         y2="340.79999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line248" />
+      <line
+         x1="314.31"
+         y1="344.48999"
+         x2="314.31"
+         y2="344.60999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line249" />
+      <polygon
+         points="318.83,344.49 318.83,342.55 309.79,342.55 309.79,344.49 "
+         style="fill:#fdb366;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon249" />
+      <line
+         x1="309.79001"
+         y1="343.79001"
+         x2="318.82999"
+         y2="343.79001"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line250" />
+      <circle
+         cx="344.42999"
+         cy="343.44"
+         r="0.88999999"
+         style="fill:#333333;fill-opacity:0.7;stroke:#333333;stroke-width:0.71;stroke-opacity:0.7"
+         id="circle250" />
+      <line
+         x1="344.42999"
+         y1="344.87"
+         x2="344.42999"
+         y2="344.87"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line251" />
+      <line
+         x1="344.42999"
+         y1="345.64999"
+         x2="344.42999"
+         y2="346.29999"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line252" />
+      <polygon
+         points="348.94,345.65 348.94,344.87 339.91,344.87 339.91,345.65 "
+         style="fill:#c0e4ef;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon252" />
+      <line
+         x1="339.91"
+         y1="345.39001"
+         x2="348.94"
+         y2="345.39001"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line253" />
+      <line
+         x1="374.54001"
+         y1="344.51001"
+         x2="374.54001"
+         y2="342.66"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line254" />
+      <line
+         x1="374.54001"
+         y1="346.35001"
+         x2="374.54001"
+         y2="346.85001"
+         style="stroke:#333333;stroke-width:0.64;stroke-linecap:butt"
+         id="line255" />
+      <polygon
+         points="379.06,346.35 379.06,344.51 370.03,344.51 370.03,346.35 "
+         style="fill:#6ea6cd;fill-opacity:0.7;stroke:#333333;stroke-width:0.64;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon255" />
+      <line
+         x1="370.03"
+         y1="345.64999"
+         x2="379.06"
+         y2="345.64999"
+         style="stroke:#333333;stroke-width:1.28;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line256" />
+      <text
+         x="314.31"
+         y="345.16"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text256">*</text>
+      <text
+         x="314.31"
+         y="345.16"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text257">*</text>
+      <text
+         x="314.31"
+         y="345.16"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text258">*</text>
+      <text
+         x="314.31"
+         y="345.16"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text259">*</text>
+      <text
+         x="344.42999"
+         y="347.79999"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text260">*</text>
+      <text
+         x="344.42999"
+         y="347.79999"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text261">*</text>
+      <text
+         x="344.42999"
+         y="347.79999"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text262">*</text>
+      <text
+         x="344.42999"
+         y="347.79999"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text263">*</text>
+      <text
+         x="374.54001"
+         y="347.01999"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text264">*</text>
+      <text
+         x="374.54001"
+         y="347.01999"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text265">*</text>
+      <text
+         x="374.54001"
+         y="347.01999"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text266">*</text>
+      <text
+         x="374.54001"
+         y="347.01999"
+         text-anchor="middle"
+         style="font-size:20px;font-family:Arimo"
+         textLength="7.7800002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text267">*</text>
+      <rect
+         x="236.00999"
+         y="307.60999"
+         width="156.60001"
+         height="42.52"
+         style="stroke:#333333;stroke-width:1.07"
+         id="rect267" />
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g268" />
+    <defs
+       id="defs268">
+      <clipPath
+         id="cpNDMuNzZ8MjAwLjM3fDUuNDh8MTkuNjI=">
+        <rect
+           x="43.759998"
+           y="5.48"
+           width="156.60001"
+           height="14.15"
+           id="rect268" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpNDMuNzZ8MjAwLjM3fDUuNDh8MTkuNjI=)"
+       id="g269">
+      <rect
+         x="43.759998"
+         y="5.48"
+         width="156.60001"
+         height="14.15"
+         style="fill:#d9d9d9;stroke:none;stroke-width:1.07"
+         id="rect269" />
+      <text
+         x="122.06"
+         y="14.62"
+         text-anchor="middle"
+         style="font-weight:bold;font-size:6px;font-family:Arimo"
+         textLength="16.360001"
+         lengthAdjust="spacingAndGlyphs"
+         id="text269">Lotus</text>
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g270" />
+    <defs
+       id="defs270">
+      <clipPath
+         id="cpMjM2LjAxfDM5Mi42MXw1LjQ4fDE5LjYy">
+        <rect
+           x="236.00999"
+           y="5.48"
+           width="156.60001"
+           height="14.15"
+           id="rect270" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMjM2LjAxfDM5Mi42MXw1LjQ4fDE5LjYy)"
+       id="g271">
+      <rect
+         x="236.00999"
+         y="5.48"
+         width="156.60001"
+         height="14.15"
+         style="fill:#d9d9d9;stroke:none;stroke-width:1.07"
+         id="rect271" />
+      <text
+         x="314.31"
+         y="14.62"
+         text-anchor="middle"
+         style="font-weight:bold;font-size:6px;font-family:Arimo"
+         textLength="26.34"
+         lengthAdjust="spacingAndGlyphs"
+         id="text271">Hordeum</text>
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g272" />
+    <defs
+       id="defs272">
+      <clipPath
+         id="cpMzkyLjYxfDQxOS43MnwxOS42Mnw2Mi4xNA==">
+        <rect
+           x="392.60999"
+           y="19.620001"
+           width="27.110001"
+           height="42.52"
+           id="rect272" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMzkyLjYxfDQxOS43MnwxOS42Mnw2Mi4xNA==)"
+       id="g273">
+      <rect
+         x="392.60999"
+         y="19.620001"
+         width="27.110001"
+         height="42.52"
+         style="fill:#d9d9d9;stroke:none;stroke-width:1.07"
+         id="rect273" />
+      <text
+         transform="rotate(90,181.61,222.49)"
+         text-anchor="middle"
+         style="font-weight:bold;font-size:6px;font-family:Arimo"
+         textLength="26.719999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text273">Alkaloids</text>
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g274" />
+    <defs
+       id="defs274">
+      <clipPath
+         id="cpMzkyLjYxfDQxOS43Mnw2Ny42MnwxMTAuMTQ=">
+        <rect
+           x="392.60999"
+           y="67.620003"
+           width="27.110001"
+           height="42.52"
+           id="rect274" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMzkyLjYxfDQxOS43Mnw2Ny42MnwxMTAuMTQ=)"
+       id="g276">
+      <rect
+         x="392.60999"
+         y="67.620003"
+         width="27.110001"
+         height="42.52"
+         style="fill:#d9d9d9;stroke:none;stroke-width:1.07"
+         id="rect275" />
+      <text
+         transform="rotate(90,159.23,248.11)"
+         text-anchor="middle"
+         style="font-weight:bold;font-size:6px;font-family:Arimo"
+         textLength="35.720001"
+         lengthAdjust="spacingAndGlyphs"
+         id="text275">Amino acids</text>
+      <text
+         transform="rotate(90,155.99,244.87)"
+         text-anchor="middle"
+         style="font-weight:bold;font-size:6px;font-family:Arimo"
+         textLength="39.080002"
+         lengthAdjust="spacingAndGlyphs"
+         id="text276"> and Peptides</text>
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g277" />
+    <defs
+       id="defs277">
+      <clipPath
+         id="cpMzkyLjYxfDQxOS43MnwxMTUuNjJ8MTU4LjE0">
+        <rect
+           x="392.60999"
+           y="115.62"
+           width="27.110001"
+           height="42.52"
+           id="rect277" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMzkyLjYxfDQxOS43MnwxMTUuNjJ8MTU4LjE0)"
+       id="g279">
+      <rect
+         x="392.60999"
+         y="115.62"
+         width="27.110001"
+         height="42.52"
+         style="fill:#d9d9d9;stroke:none;stroke-width:1.07"
+         id="rect278" />
+      <text
+         transform="rotate(90,135.23,272.11)"
+         text-anchor="middle"
+         style="font-weight:bold;font-size:6px;font-family:Arimo"
+         textLength="26.360001"
+         lengthAdjust="spacingAndGlyphs"
+         id="text278">Carbohy-</text>
+      <text
+         transform="rotate(90,131.99,268.87)"
+         text-anchor="middle"
+         style="font-weight:bold;font-size:6px;font-family:Arimo"
+         textLength="18.030001"
+         lengthAdjust="spacingAndGlyphs"
+         id="text279">drates</text>
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g280" />
+    <defs
+       id="defs280">
+      <clipPath
+         id="cpMzkyLjYxfDQxOS43MnwxNjMuNjJ8MjA2LjEz">
+        <rect
+           x="392.60999"
+           y="163.62"
+           width="27.110001"
+           height="42.52"
+           id="rect280" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMzkyLjYxfDQxOS43MnwxNjMuNjJ8MjA2LjEz)"
+       id="g281">
+      <rect
+         x="392.60999"
+         y="163.62"
+         width="27.110001"
+         height="42.52"
+         style="fill:#d9d9d9;stroke:none;stroke-width:1.07"
+         id="rect281" />
+      <text
+         transform="rotate(90,109.61,294.49)"
+         text-anchor="middle"
+         style="font-weight:bold;font-size:6px;font-family:Arimo"
+         textLength="31.41"
+         lengthAdjust="spacingAndGlyphs"
+         id="text281">Fatty acids</text>
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g282" />
+    <defs
+       id="defs282">
+      <clipPath
+         id="cpMzkyLjYxfDQxOS43MnwyMTEuNjF8MjU0LjEz">
+        <rect
+           x="392.60999"
+           y="211.61"
+           width="27.110001"
+           height="42.52"
+           id="rect282" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMzkyLjYxfDQxOS43MnwyMTEuNjF8MjU0LjEz)"
+       id="g283">
+      <rect
+         x="392.60999"
+         y="211.61"
+         width="27.110001"
+         height="42.52"
+         style="fill:#d9d9d9;stroke:none;stroke-width:1.07"
+         id="rect283" />
+      <text
+         transform="rotate(90,85.615,318.485)"
+         text-anchor="middle"
+         style="font-weight:bold;font-size:6px;font-family:Arimo"
+         textLength="33.41"
+         lengthAdjust="spacingAndGlyphs"
+         id="text283">Polyketides</text>
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g284" />
+    <defs
+       id="defs284">
+      <clipPath
+         id="cpMzkyLjYxfDQxOS43MnwyNTkuNjF8MzAyLjEz">
+        <rect
+           x="392.60999"
+           y="259.60999"
+           width="27.110001"
+           height="42.52"
+           id="rect284" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMzkyLjYxfDQxOS43MnwyNTkuNjF8MzAyLjEz)"
+       id="g287">
+      <rect
+         x="392.60999"
+         y="259.60999"
+         width="27.110001"
+         height="42.52"
+         style="fill:#d9d9d9;stroke:none;stroke-width:1.07"
+         id="rect285" />
+      <text
+         transform="rotate(90,64.855,345.725)"
+         text-anchor="middle"
+         style="font-weight:bold;font-size:6px;font-family:Arimo"
+         textLength="31.719999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text285">Shikimates</text>
+      <text
+         transform="rotate(90,61.615,342.485)"
+         text-anchor="middle"
+         style="font-weight:bold;font-size:6px;font-family:Arimo"
+         textLength="34.060001"
+         lengthAdjust="spacingAndGlyphs"
+         id="text286">and Phenyl-</text>
+      <text
+         transform="rotate(90,58.375,339.245)"
+         text-anchor="middle"
+         style="font-weight:bold;font-size:6px;font-family:Arimo"
+         textLength="32.720001"
+         lengthAdjust="spacingAndGlyphs"
+         id="text287">propanoids</text>
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g288" />
+    <defs
+       id="defs288">
+      <clipPath
+         id="cpMzkyLjYxfDQxOS43MnwzMDcuNjF8MzUwLjEz">
+        <rect
+           x="392.60999"
+           y="307.60999"
+           width="27.110001"
+           height="42.52"
+           id="rect288" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMzkyLjYxfDQxOS43MnwzMDcuNjF8MzUwLjEz)"
+       id="g289">
+      <rect
+         x="392.60999"
+         y="307.60999"
+         width="27.110001"
+         height="42.52"
+         style="fill:#d9d9d9;stroke:none;stroke-width:1.07"
+         id="rect289" />
+      <text
+         transform="rotate(90,37.615,366.485)"
+         text-anchor="middle"
+         style="font-weight:bold;font-size:6px;font-family:Arimo"
+         textLength="31.950001"
+         lengthAdjust="spacingAndGlyphs"
+         id="text289">Terpenoids</text>
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MjUuMjB8MC4wMHw0MjUuMjA=)"
+       id="g422">
+      <polyline
+         points="61.83,352.87 61.83,350.13 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline289" />
+      <polyline
+         points="91.95,352.87 91.95,350.13 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline290" />
+      <polyline
+         points="122.06,352.87 122.06,350.13 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline291" />
+      <polyline
+         points="152.18,352.87 152.18,350.13 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline292" />
+      <polyline
+         points="182.30,352.87 182.30,350.13 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline293" />
+      <text
+         transform="rotate(-90,214.145,150.245)"
+         style="font-size:6px;font-family:Arimo"
+         textLength="9.3299999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text293">WT</text>
+      <text
+         transform="rotate(-90,232.28,138.78)"
+         style="font-style:italic;font-size:6px;font-family:Arimo"
+         textLength="16"
+         lengthAdjust="spacingAndGlyphs"
+         id="text294">symrk</text>
+      <text
+         transform="rotate(-90,248.305,124.095)"
+         style="font-style:italic;font-size:6px;font-family:Arimo"
+         textLength="17.34"
+         lengthAdjust="spacingAndGlyphs"
+         id="text295">ccamk</text>
+      <text
+         transform="rotate(-90,260.855,107.235)"
+         style="font-style:italic;font-size:6px;font-family:Arimo"
+         textLength="13.03"
+         lengthAdjust="spacingAndGlyphs"
+         id="text296">nsp1</text>
+      <text
+         transform="rotate(-90,275.93,92.16)"
+         style="font-style:italic;font-size:6px;font-family:Arimo"
+         textLength="13.03"
+         lengthAdjust="spacingAndGlyphs"
+         id="text297">nsp2</text>
+      <polyline
+         points="254.08,352.87 254.08,350.13 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline297" />
+      <polyline
+         points="284.20,352.87 284.20,350.13 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline298" />
+      <polyline
+         points="314.31,352.87 314.31,350.13 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline299" />
+      <polyline
+         points="344.43,352.87 344.43,350.13 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline300" />
+      <polyline
+         points="374.54,352.87 374.54,350.13 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline301" />
+      <text
+         transform="rotate(-90,310.27,54.12)"
+         style="font-size:6px;font-family:Arimo"
+         textLength="9.3299999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text301">WT</text>
+      <text
+         transform="rotate(-90,328.405,42.655)"
+         style="font-style:italic;font-size:6px;font-family:Arimo"
+         textLength="16"
+         lengthAdjust="spacingAndGlyphs"
+         id="text302">symrk</text>
+      <text
+         transform="rotate(-90,344.425,27.975)"
+         style="font-style:italic;font-size:6px;font-family:Arimo"
+         textLength="17.34"
+         lengthAdjust="spacingAndGlyphs"
+         id="text303">ccamk</text>
+      <text
+         transform="rotate(-90,356.98,11.11)"
+         style="font-style:italic;font-size:6px;font-family:Arimo"
+         textLength="13.03"
+         lengthAdjust="spacingAndGlyphs"
+         id="text304">nsp1</text>
+      <text
+         transform="rotate(-90,372.05,-3.96)"
+         style="font-style:italic;font-size:6px;font-family:Arimo"
+         textLength="13.03"
+         lengthAdjust="spacingAndGlyphs"
+         id="text305">nsp2</text>
+      <text
+         x="231.08"
+         y="52.959999"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text306">1.2e+05</text>
+      <text
+         x="231.08"
+         y="41.43"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text307">1.4e+05</text>
+      <text
+         x="231.08"
+         y="29.91"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text308">1.6e+05</text>
+      <polyline
+         points="233.27,50.89 236.01,50.89 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline308" />
+      <polyline
+         points="233.27,39.37 236.01,39.37 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline309" />
+      <polyline
+         points="233.27,27.84 236.01,27.84 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline310" />
+      <text
+         x="231.08"
+         y="109.45"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text310">6.0e+04</text>
+      <text
+         x="231.08"
+         y="97.709999"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text311">8.0e+04</text>
+      <text
+         x="231.08"
+         y="85.980003"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text312">1.0e+05</text>
+      <text
+         x="231.08"
+         y="74.25"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text313">1.2e+05</text>
+      <polyline
+         points="233.27,107.38 236.01,107.38 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline313" />
+      <polyline
+         points="233.27,95.65 236.01,95.65 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline314" />
+      <polyline
+         points="233.27,83.92 236.01,83.92 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline315" />
+      <polyline
+         points="233.27,72.18 236.01,72.18 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline316" />
+      <text
+         x="231.08"
+         y="154.53"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text316">1.0e+04</text>
+      <text
+         x="231.08"
+         y="146.92"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text317">1.5e+04</text>
+      <text
+         x="231.08"
+         y="139.31"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text318">2.0e+04</text>
+      <text
+         x="231.08"
+         y="131.7"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text319">2.5e+04</text>
+      <text
+         x="231.08"
+         y="124.09"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text320">3.0e+04</text>
+      <polyline
+         points="233.27,152.46 236.01,152.46 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline320" />
+      <polyline
+         points="233.27,144.85 236.01,144.85 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline321" />
+      <polyline
+         points="233.27,137.24 236.01,137.24 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline322" />
+      <polyline
+         points="233.27,129.63 236.01,129.63 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline323" />
+      <polyline
+         points="233.27,122.02 236.01,122.02 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline324" />
+      <text
+         x="231.08"
+         y="207.48"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="25.23"
+         lengthAdjust="spacingAndGlyphs"
+         id="text324">5.00e+05</text>
+      <text
+         x="231.08"
+         y="198.59"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="25.23"
+         lengthAdjust="spacingAndGlyphs"
+         id="text325">7.50e+05</text>
+      <text
+         x="231.08"
+         y="189.71001"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="25.23"
+         lengthAdjust="spacingAndGlyphs"
+         id="text326">1.00e+06</text>
+      <text
+         x="231.08"
+         y="180.82001"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="25.23"
+         lengthAdjust="spacingAndGlyphs"
+         id="text327">1.25e+06</text>
+      <text
+         x="231.08"
+         y="171.92999"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="25.23"
+         lengthAdjust="spacingAndGlyphs"
+         id="text328">1.50e+06</text>
+      <polyline
+         points="233.27,205.42 236.01,205.42 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline328" />
+      <polyline
+         points="233.27,196.53 236.01,196.53 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline329" />
+      <polyline
+         points="233.27,187.64 236.01,187.64 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline330" />
+      <polyline
+         points="233.27,178.75 236.01,178.75 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline331" />
+      <polyline
+         points="233.27,169.87 236.01,169.87 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline332" />
+      <text
+         x="231.08"
+         y="249.55"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text332">1.0e+04</text>
+      <text
+         x="231.08"
+         y="241.53999"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text333">1.5e+04</text>
+      <text
+         x="231.08"
+         y="233.53999"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text334">2.0e+04</text>
+      <text
+         x="231.08"
+         y="225.53"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text335">2.5e+04</text>
+      <text
+         x="231.08"
+         y="217.53"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text336">3.0e+04</text>
+      <polyline
+         points="233.27,247.48 236.01,247.48 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline336" />
+      <polyline
+         points="233.27,239.47 236.01,239.47 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline337" />
+      <polyline
+         points="233.27,231.47 236.01,231.47 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline338" />
+      <polyline
+         points="233.27,223.46 236.01,223.46 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline339" />
+      <polyline
+         points="233.27,215.46 236.01,215.46 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline340" />
+      <text
+         x="231.08"
+         y="303.73001"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text340">3.0e+04</text>
+      <text
+         x="231.08"
+         y="293.56"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text341">6.0e+04</text>
+      <text
+         x="231.08"
+         y="283.39001"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text342">9.0e+04</text>
+      <text
+         x="231.08"
+         y="273.23001"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text343">1.2e+05</text>
+      <text
+         x="231.08"
+         y="263.06"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text344">1.5e+05</text>
+      <polyline
+         points="233.27,301.66 236.01,301.66 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline344" />
+      <polyline
+         points="233.27,291.49 236.01,291.49 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline345" />
+      <polyline
+         points="233.27,281.33 236.01,281.33 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline346" />
+      <polyline
+         points="233.27,271.16 236.01,271.16 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline347" />
+      <polyline
+         points="233.27,260.99 236.01,260.99 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline348" />
+      <text
+         x="231.08"
+         y="344.82001"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text348">5.0e+04</text>
+      <text
+         x="231.08"
+         y="332.20999"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text349">1.0e+05</text>
+      <text
+         x="231.08"
+         y="319.60001"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text350">1.5e+05</text>
+      <polyline
+         points="233.27,342.76 236.01,342.76 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline350" />
+      <polyline
+         points="233.27,330.14 236.01,330.14 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline351" />
+      <polyline
+         points="233.27,317.53 236.01,317.53 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline352" />
+      <text
+         x="38.830002"
+         y="53.830002"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="25.23"
+         lengthAdjust="spacingAndGlyphs"
+         id="text352">7.50e+05</text>
+      <text
+         x="38.830002"
+         y="43.209999"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="25.23"
+         lengthAdjust="spacingAndGlyphs"
+         id="text353">8.50e+05</text>
+      <text
+         x="38.830002"
+         y="32.580002"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="25.23"
+         lengthAdjust="spacingAndGlyphs"
+         id="text354">9.50e+05</text>
+      <text
+         x="38.830002"
+         y="21.950001"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="25.23"
+         lengthAdjust="spacingAndGlyphs"
+         id="text355">1.05e+06</text>
+      <polyline
+         points="41.02,51.77 43.76,51.77 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline355" />
+      <polyline
+         points="41.02,41.14 43.76,41.14 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline356" />
+      <polyline
+         points="41.02,30.51 43.76,30.51 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline357" />
+      <polyline
+         points="41.02,19.89 43.76,19.89 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline358" />
+      <text
+         x="38.830002"
+         y="109.61"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="16.879999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text358">3e+05</text>
+      <text
+         x="38.830002"
+         y="102.82"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="16.879999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text359">4e+05</text>
+      <text
+         x="38.830002"
+         y="96.019997"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="16.879999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text360">5e+05</text>
+      <text
+         x="38.830002"
+         y="89.230003"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="16.879999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text361">6e+05</text>
+      <text
+         x="38.830002"
+         y="82.43"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="16.879999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text362">7e+05</text>
+      <text
+         x="38.830002"
+         y="75.639999"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="16.879999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text363">8e+05</text>
+      <polyline
+         points="41.02,107.55 43.76,107.55 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline363" />
+      <polyline
+         points="41.02,100.75 43.76,100.75 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline364" />
+      <polyline
+         points="41.02,93.96 43.76,93.96 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline365" />
+      <polyline
+         points="41.02,87.16 43.76,87.16 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline366" />
+      <polyline
+         points="41.02,80.37 43.76,80.37 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline367" />
+      <polyline
+         points="41.02,73.57 43.76,73.57 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline368" />
+      <text
+         x="38.830002"
+         y="151.60001"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text368">4.0e+05</text>
+      <text
+         x="38.830002"
+         y="140.75999"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text369">8.0e+05</text>
+      <text
+         x="38.830002"
+         y="129.92"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text370">1.2e+06</text>
+      <text
+         x="38.830002"
+         y="119.08"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text371">1.6e+06</text>
+      <polyline
+         points="41.02,149.53 43.76,149.53 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline371" />
+      <polyline
+         points="41.02,138.69 43.76,138.69 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline372" />
+      <polyline
+         points="41.02,127.86 43.76,127.86 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline373" />
+      <polyline
+         points="41.02,117.02 43.76,117.02 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline374" />
+      <text
+         x="38.830002"
+         y="202.36"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="16.879999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text374">1e+06</text>
+      <text
+         x="38.830002"
+         y="189.46001"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="16.879999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text375">2e+06</text>
+      <text
+         x="38.830002"
+         y="176.57001"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="16.879999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text376">3e+06</text>
+      <polyline
+         points="41.02,200.30 43.76,200.30 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline376" />
+      <polyline
+         points="41.02,187.40 43.76,187.40 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline377" />
+      <polyline
+         points="41.02,174.50 43.76,174.50 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline378" />
+      <text
+         x="38.830002"
+         y="245.36"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="16.879999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text378">2e+04</text>
+      <text
+         x="38.830002"
+         y="232.22"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="16.879999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text379">4e+04</text>
+      <text
+         x="38.830002"
+         y="219.08"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="16.879999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text380">6e+04</text>
+      <polyline
+         points="41.02,243.29 43.76,243.29 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline380" />
+      <polyline
+         points="41.02,230.15 43.76,230.15 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline381" />
+      <polyline
+         points="41.02,217.02 43.76,217.02 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline382" />
+      <text
+         x="38.830002"
+         y="295.12"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text382">3.0e+05</text>
+      <text
+         x="38.830002"
+         y="284.23001"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text383">6.0e+05</text>
+      <text
+         x="38.830002"
+         y="273.34"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text384">9.0e+05</text>
+      <text
+         x="38.830002"
+         y="262.45001"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="21.889999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text385">1.2e+06</text>
+      <polyline
+         points="41.02,293.05 43.76,293.05 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline385" />
+      <polyline
+         points="41.02,282.17 43.76,282.17 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline386" />
+      <polyline
+         points="41.02,271.28 43.76,271.28 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline387" />
+      <polyline
+         points="41.02,260.39 43.76,260.39 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline388" />
+      <text
+         x="38.830002"
+         y="344.12"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="16.879999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text388">4e+04</text>
+      <text
+         x="38.830002"
+         y="332.20999"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="16.879999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text389">6e+04</text>
+      <text
+         x="38.830002"
+         y="320.29999"
+         text-anchor="end"
+         style="font-size:6px;font-family:Arimo"
+         textLength="16.879999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text390">8e+04</text>
+      <polyline
+         points="41.02,342.06 43.76,342.06 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline390" />
+      <polyline
+         points="41.02,330.14 43.76,330.14 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline391" />
+      <polyline
+         points="41.02,318.23 43.76,318.23 "
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline392" />
+      <text
+         transform="rotate(-90,97.245,87.635)"
+         text-anchor="middle"
+         style="font-size:6px;font-family:Arimo"
+         textLength="22.379999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text393">Intensity</text>
+    </g>
+  </g>
+</svg>
