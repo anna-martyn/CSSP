@@ -90,6 +90,7 @@ main_theme <- theme(
 )
 
 # Setting factor levels
+design[Compartment == "Nodules", Compartment := "Nod-\nules"]
 design[, ":="(
   Genotype = factor(
     Genotype,
@@ -97,7 +98,7 @@ design[, ":="(
   ),
   Compartment = factor(
     Compartment,
-    levels = c("Rhizosphere", "Root", "Nodules")
+    levels = c("Rhizosphere", "Root", "Nod-\nules")
   )
 )]
 

@@ -64,7 +64,7 @@ row1 <- plot_grid(
   nrow = 1,
   labels = c("A", "B", "C"),
   label_size = 8,
-  rel_widths = c(0.3, 0.25, 0.45)
+  rel_widths = c(0.3, 0.2, 0.5)
 )
 
 row2 <- plot_grid(

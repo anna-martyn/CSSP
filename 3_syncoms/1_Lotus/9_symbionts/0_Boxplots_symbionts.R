@@ -199,7 +199,6 @@ box_plot <- ggplot(df_plot, aes(x = Compartment, y = RA, fill = Genotype)) +
     linewidth = 0.3,
     alpha = 0.7
   ) +
-  geom_jitter(position = position_jitter(width = 0), size = 1, alpha = 0.3) +
   geom_jitter(
     position = position_jitterdodge(jitter.width = 0, dodge.width = 0.8),
     size = 1,

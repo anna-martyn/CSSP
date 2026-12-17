@@ -120,7 +120,7 @@ asterisk_df <- data.frame(
 # Plot
 box_plot <- ggplot(counts, aes(x = Genotype, y = Number, fill = Genotype)) +
   geom_boxplot(width = 0.3, outlier.color = NA, alpha = 0.7) +
-  geom_jitter(position = position_jitter(width = 0), size = 1, alpha = 0.3) +
+  geom_jitter(position = position_jitter(height = 0), size = 1, alpha = 0.3) +
   scale_fill_manual(values = colors) +
   main_theme +
   ylab("Number of pink nodules/plant") +
